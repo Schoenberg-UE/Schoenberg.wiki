@@ -14,6 +14,7 @@
   * `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`_[ediarum.Base]_
   * `<hi rendition="#uu">` _[ediarum.Base]_
   * gepunktete Unterstreichung: `<hi rendition="#ud">` 
+  * strichlierte Unterstreichung: `<hi rendition="#uda">` 
 * Einkreisungen: `rendition="#circle` 
 * "Einkastelungen": `rendition="#rectangle`
 * kursiv: `<hi rendition="#i">` _[ediarum.Base]_
@@ -168,16 +169,18 @@ Unterführungszeichen:
 ```
 <choice>
      <orig>" "</orig>
-     <reg>Bei den</reg>
+     <reg type"show">Bei den</reg>
 </choice> 
 ```
 _[ediarum.Base]_
 
-Instrumente und andere Sach
+Instrumente 
 
-`<rs type="term" key="item.1">Trompete</rs>`
+`<choice>
+<orig>[Abkürzung aus Brieftext]</orig>
+<reg>[Normalisierte Schreibweise]</reg>
+</choice>`
 
-Mit Referenz auf das Sachbegriffregister.
 
 ### Position
 Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werden. 
@@ -193,13 +196,20 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 ### Stempel und Briefköpfe
 
-* `<stamp>` für alle Stempel und Vordrucke
+* `<stamp>` für alle Stempel und Vordrucke, ein `<stamp>` für einen Zusammenhängenden Block
 * `<stamp sameAs="#stamp.1">` für Adressstempel und Briefköpfe; 
+* Autorergänzungen innerhalb eines `<stamp>` = `<seg hand="author">`
 
-### Anrede 
+### Opener 
 
-ggf. in erste Textzeile integrieren: `<p><seg type="salute">Lieber Herr Direktor</seg> I. ich habe bereits an [...]<p>`
+* Bei   der   Kodierung   von   Adressen   werden   im   Brieftext   die   Elemente `<adress>   und   `<adressline>`  verwendet   (bei   den   Stempeln/Vordrucken vorerst nicht!)
+* Bei Adressen mit mehreren Ortsangaben wird nur die genaueste Angabe mit dem Ortsregister verknüpft
+* `<salute>` Wenn Brieftext ohne Zeilenumbruch an die Anrede anschließt, den ersten Absatz `<p>` mit dem Attribut `@rendition = „#inline“` versehen
 
+### Closer
+
+* Zeilenumbrüche explizit mittels `<lb/>` kodieren. Wenn   der   <closer>   ohne   Umbruch   an   den   vorhergehenden   Brieftext
+anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#inline“`versehen
 
 ### 2 Briefe in einem Dokument
 angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
