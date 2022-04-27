@@ -71,7 +71,7 @@ _[ediarum.Base]_
 ### Normalisierte Schreibung
 ```
 <choice>
-  <orig>Clarinette</expan>
+  <orig>Clar.</orig>
   <reg>Klarinette</reg>
 </choice>
 ```
@@ -173,14 +173,6 @@ Unterführungszeichen:
 </choice> 
 ```
 _[ediarum.Base]_
-
-Instrumente 
-
-`<choice>
-<orig>[Abkürzung aus Brieftext]</orig>
-<reg>[Normalisierte Schreibweise]</reg>
-</choice>`
-
 
 ### Position
 Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werden. 
