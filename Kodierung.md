@@ -68,15 +68,7 @@ von author, addressee, person, unknow
 ```
 _[ediarum.Base]_
 
-### Normalisierte Schreibung
-```
-<choice>
-  <orig>Clar.</orig>
-  <reg>Klarinette</reg>
-</choice>
-```
-_[ediarum.Base]_
- 
+
 ### Listen
 
 * Über `@type` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
@@ -165,7 +157,15 @@ Auflösung:
 ```
 _[ediarum.Base]_
 
-Unterführungszeichen:
+### Normalisierte Schreibung
+```
+<choice>
+  <orig>Clar.</orig>
+  <reg>Klarinette</reg>
+</choice>
+```
+_[ediarum.Base]_
+ Unterführungszeichen:
 ```
 <choice>
      <orig>" "</orig>
