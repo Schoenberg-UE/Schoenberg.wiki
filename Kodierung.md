@@ -172,7 +172,7 @@ _[ediarum.Base]_
 ```
 <choice>
      <orig>" "</orig>
-     <reg type"show">Bei den</reg>
+     <reg type="show">Bei den</reg>
 </choice> 
 ```
 _[ediarum.Base]_
