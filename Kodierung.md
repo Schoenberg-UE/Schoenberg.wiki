@@ -97,7 +97,7 @@ _[ediarum.Base]_
 
 ### Einbindung der Musiknotationen als Bilder
 ```
-<figure hand="#Schönberg" facs="1914_06_03_23854/note_example/note_example1.jpg">
+<figure hand="p_1234" facs="1914_06_03_23854/note_example/note_example1.jpg">
   <figDesc>Notenbeispiel</figDesc>
 </figure>
 ```
