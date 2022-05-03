@@ -187,12 +187,12 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 ### Handgeschriebene Anmerkung
 
-* `<note place="left" hand="#Schönberg" type="handwritten">` _[ediarum.Base]_
+* `<note place="left" hand="p_1234" type="handwritten">` _[ediarum.Base]_
 
 ### Stempel und Briefköpfe
 
 * `<stamp>` für alle Stempel und Vordrucke, ein `<stamp>` für einen Zusammenhängenden Block
-* `<stamp sameAs="#stamp.1">` für Adressstempel und Briefköpfe gemäß Stempelregister
+* `<stamp sameAs="stamp.1">` für Adressstempel und Briefköpfe gemäß Stempelregister
 * Autorergänzungen innerhalb eines `<stamp>` = `<seg hand="author">`
 
 ### Opener 
