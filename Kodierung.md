@@ -196,12 +196,12 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 * Bei   der   Kodierung   von   Adressen   werden   im   Brieftext   die   Elemente `<adress>   und   `<adressline>`  verwendet   (bei   den   Stempeln/Vordrucken vorerst nicht!)
 * Bei Adressen mit mehreren Ortsangaben wird nur die genaueste Angabe mit dem Ortsregister verknüpft
-* `<salute>` Wenn Brieftext ohne Zeilenumbruch an die Anrede anschließt, den ersten Absatz `<p>` mit dem Attribut `@rendition = „#inline“` versehen
+* `<salute>` als Begrüßung steht _zwischen _`<opener>` und dem ersten `<p>`. Wenn Brieftext ohne Zeilenumbruch an die Anrede anschließt, den ersten Absatz `<p>` mit dem Attribut `@rendition = „#inline“` versehen. 
 
 ### Closer
 
-* Zeilenumbrüche explizit mittels `<lb/>` kodieren. Wenn   der   <closer>   ohne   Umbruch   an   den   vorhergehenden   Brieftext
-anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#inline“`versehen
+* `<salute>` als Verabschiedung steht _im _`<closer>`. Zeilenumbrüche explizit mittels `<lb/>` kodieren. Wenn   der   <closer>   ohne   Umbruch   an   den   vorhergehenden   Brieftext
+anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#inline“`versehen.
 
 ### 2 Briefe in einem Dokument
 angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
