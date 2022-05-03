@@ -5,6 +5,7 @@
 ### Konzerte/Veranstaltungen
 
 * In der Veranstaltung gegebene Werke nennen, die im Brief thematisiert sind + ggf. andere von Schönberg; (?) = unsichere Angabe.
+
 Bsp:
 "11. Februar 1904, Wien, Festsaal des Niederösterreichischen Gewerbevereins, Ansorge-Verein
 Aus: Sechs Lieder für eine mittlere Singstimme und Klavier op. 3
