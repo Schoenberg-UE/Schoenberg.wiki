@@ -1,6 +1,6 @@
 ### Datumsangaben
 
-* Kodierung direkt im Brieftext mit `<date>`, Zusatzinformationen ggf. im Kommentar, Ausnahme Daten anderer Briefe (Ihr Schreiben vom…), „heute“
+* Kodierung direkt im Brieftext mit `<date>`, Zusatzinformationen ggf. im Kommentar. Ausnahmen (Daten anderer Briefe ["Ihr Schreiben vom…"], „heute“) werden nicht ausgezeichnet.
 
 ### Konzerte/Veranstaltungen
 
