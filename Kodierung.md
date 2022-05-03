@@ -192,7 +192,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 ### Stempel und Briefköpfe
 
 * `<stamp>` für alle Stempel und Vordrucke, ein `<stamp>` für einen Zusammenhängenden Block
-* `<stamp sameAs="#stamp.1">` für Adressstempel und Briefköpfe; 
+* `<stamp sameAs="#stamp.1">` für Adressstempel und Briefköpfe gemäß Stempelregister
 * Autorergänzungen innerhalb eines `<stamp>` = `<seg hand="author">`
 
 ### Opener 
