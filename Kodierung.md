@@ -55,7 +55,7 @@ _[ediarum.Base]_
 * Über den ursprünglichen Text: `<add place="across">` _[ediarum.Base]_
 
 von author, addressee, person, unknow
-* `<add place="above" hand="#Hoffmann">` 
+* `<add place="above" hand="p_1234">` 
 
 ### Lesbarkeit
 
