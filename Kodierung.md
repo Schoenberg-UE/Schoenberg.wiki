@@ -205,7 +205,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 * `<salute>` als Verabschiedung steht _im _`<closer>`. Zeilenumbrüche explizit mittels `<lb/>` kodieren. Wenn   der   `<closer>`   ohne   Umbruch   an   den   vorhergehenden   Brieftext
 anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#inline“`versehen.
-* Unterschrift `<signed>` _[ediarum.Base]_
+* Unterschrift `<signed>` _[ediarum.Base]_ anschließender Zeilenumbruch manuell
 
 ### 2 Briefe in einem Dokument
 angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
