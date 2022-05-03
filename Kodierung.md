@@ -8,6 +8,7 @@
 * Sachbegriffe:
 * Wenn nicht der Name selbst im Text auftaucht, sondern ein Platzhalter ("mein Monodram", "Herr Direktor") wird auf den betreffenden Registereintrag
 über die "Anapher"-Funktion von Ediarum verwiesen `<rs @type="person" key="p_1538">`
+* Präzise zu Klären ist noch: Was wird wann ausgezeichnet (Orte/Namen in Adressen, in Anreden etc.)
 
 ### Hervorhebungen
 
