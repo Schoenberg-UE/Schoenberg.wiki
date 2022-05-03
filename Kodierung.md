@@ -197,7 +197,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 ### Opener 
 
-* Bei   der   Kodierung   von   Adressen   werden   im   Brieftext   die   Elemente `<adress>   und   `<adressline>`  verwendet   (bei   den   Stempeln/Vordrucken vorerst nicht!)
+* Bei   der   Kodierung   von   Adressen   werden   im   Brieftext   die   Elemente `<adress>`   und   `<adressline>`  verwendet   (bei   den   Stempeln/Vordrucken vorerst nicht!)
 * Bei Adressen mit mehreren Ortsangaben wird nur die genaueste Angabe mit dem Ortsregister verknüpft
 * `<salute>` als Begrüßung steht _zwischen _`<opener>` und dem ersten `<p>`. Wenn Brieftext ohne Zeilenumbruch an die Anrede anschließt, den ersten Absatz `<p>` mit dem Attribut `@rendition = „#inline“` versehen. 
 
