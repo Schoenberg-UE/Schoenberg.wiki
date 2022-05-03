@@ -32,4 +32,7 @@ Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Resta
 Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea)</ref>.
 Erscheinungsdatum Restauflage (U.E. 2993): 7. Oktober 1910.</note></seg>`
 
+### Externe Briefe
 
+Bsp:
+`(<ref @target="link">ASCC 1234</ref>)`
