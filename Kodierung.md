@@ -200,7 +200,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 ### Closer
 
-* `<salute>` als Verabschiedung steht _im _`<closer>`. Zeilenumbrüche explizit mittels `<lb/>` kodieren. Wenn   der   <closer>   ohne   Umbruch   an   den   vorhergehenden   Brieftext
+* `<salute>` als Verabschiedung steht _im _`<closer>`. Zeilenumbrüche explizit mittels `<lb/>` kodieren. Wenn   der   `<closer>`   ohne   Umbruch   an   den   vorhergehenden   Brieftext
 anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#inline“`versehen.
 
 ### 2 Briefe in einem Dokument
