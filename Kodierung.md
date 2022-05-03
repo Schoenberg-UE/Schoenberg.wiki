@@ -6,6 +6,8 @@
 * Ortsname: `<placeName key="place.1.1">Wien</placeName>` [ediarum.Base]     
 * Werktitel: `<bibl sameAs="werke.31">Komm, Gott, Schöpfer, Heiliger Geist</bibl>` [ediarum.Base]
 * Sachbegriffe:
+* Wenn nicht der Name selbst im Text auftaucht, sondern ein Platzhalter ("mein Monodram", "Herr Direktor") wird auf den betreffenden Registereintrag
+über die "Anapher"-Funktion von Ediarum verwiesen (`<rs @type="person" key="p_1538">`)
 
 ### Hervorhebungen
 
