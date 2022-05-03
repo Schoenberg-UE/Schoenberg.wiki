@@ -93,7 +93,7 @@ _[ediarum.Base]_
 * `<milestone unit="section" rendition="#hr"/>` _[ediarum.Base]_
 
 ### Vorgedruckt
-* `<hi rendition="#mPrint">` _[ediarum.Base]_
+* `<hi rendition="#mPrint">` _[ediarum.Base]_ !! das gibt es nicht mehr, oder?
 
 ### Einbindung der Musiknotationen als Bilder
 ```
