@@ -214,6 +214,13 @@ anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#i
 ### 2 Briefe in einem Dokument
 angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
 
+
+### Mehrere AutorInnen
+
+* Falls sich einzelne Briefteile klar den verschiedenen Schreiberhänden zuordnen lassen, wird der Brief aufgeteilt
+`<div @hand="p_1234">`
+
+
 ### Header
 
 * titleStmt 
