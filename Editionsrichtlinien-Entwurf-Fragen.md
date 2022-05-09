@@ -17,3 +17,9 @@
 ### Textverlust
 
 * unleserliche/unbekannte Worte und Daten werden mit "[?]"  als Platzhalter versehen
+
+### Umbrüche/Absätze
+
+*Zeilenumbrüche werden in jedem Fall wiedergegeben
+* mehrere Leerzeilen werden zu einer einzigen Leerzeile (?)
+* Absätze werden kodiert, Einzüge nicht
