@@ -35,3 +35,7 @@ Erscheinungsdatum Restauflage (U.E. 2993): 7. Oktober 1910.</note></seg>`
 
 Bsp:
 ` Arnold Schönberg an Ferruccio Busoni, 1. April 1920 (<ref @target="link">ASCC 1234</ref>)`
+
+### Sprache
+
+* Der Inhalt von Aufsätzen und Kritiken etc. wird im Präsens referiert („In der Neuen Freien Presse vom 11. März 1913 bespricht Richard Batka ...“)
