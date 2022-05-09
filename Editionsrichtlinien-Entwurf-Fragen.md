@@ -50,3 +50,11 @@
 
 * Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>erschlossen</note>`. Man könnte das im Brieftitel mit spitzen Klammern kenntlich machen?
 * Sind Ort oder Datum weder vorhanden noch erschließbar, steht in der Kopfleiste: „Ohne Datum“ bzw. „Ohne Ort“. [webansicht, nicht XML]
+
+
+
+### Was wird transkribiert?
+
+* Eintragungen eindeutig archivarischen Charakters von fremder Hand werden weder übertragen noch in der Textkritik nachgewiesen, sondern nur in der textkritischen Einleitung pauschal erwähnt. Ausnahmen können lediglich Vermerke sein, die auf interessante Details der Editionsgeschichte hinweisen.
+* Seitenzählung??
+* Poststempel, Telegrammkartenvordrucke, Werbung etc. werden ignoriert
