@@ -24,6 +24,7 @@
 6. Falsche Satzzeichen werden übernommen
 7. Fehlende Satzzeichen werden NICHT stillschweigend ergänzt, sondern als `<supplied>` ausgezeichet. Ausnahme: nach ")" braucht es keinen Punkt
 > up for debate, ob wir fehlende Punkte wirklich auszeichnen müssen
+8. Autographe Korrekturen fehlender Satzzeichen werden hingegen stillschweigend übernommen
 
 
 
