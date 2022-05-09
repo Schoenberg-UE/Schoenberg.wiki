@@ -12,14 +12,25 @@
 * dateline kann per `@rendition` rechtsbündig (#r), zentriert (#c) oder linksbündig (standard) gesetzt werden.
 
 
-### Groß/Kleinschreibung:
+### Rechtschreibung:
 
-* Im Zweifelsfall der Rechtschreibung entsprechend korrigieren ("d" vs. "D")
+* Grundsatzregeln
+1. Schreibweisen (alte Rechtschreibungen, idiomatische Fehler etc.) werden übernommen.
+ - "sic!" entfällt. (?)
+2. Sinnentstellende Fehler werden durch Herausgeberergänzung aufgelöst
+3. Im Zweifelsfall der modernen Rechtschreibung entsprechend entscheiden (Klein vs Großschreibung, ss vs ß)
+4. Stillschweigende Korrekturen gibt es nur in Typoskripten (Buchstabenrdeher, kLeinere Vershreiber) (?)
+5. öäü Striche werden stillschweigend ergänzt (?)
+6. Falsche Satzzeichen werden übernommen
+7. Fehlende Satzzeichen werden NICHT stillschweigend ergänzt, sondern als `<supplied>` ausgezeichet. Ausnahme: nach ")" braucht es keinen Punkt
+> up for debate, ob wir fehlende Punkte wirklich auszeichnen müssen
+
 
 
 ### Textverlust
 
-* Unleserliche/unbekannte Worte und Daten werden mit "[?]"  als Platzhalter versehen
+* Unleserliche/unbekannte Worte und Daten werden mit "[...]" als Platzhalter versehen
+* Herausgeberergänzungen in "[eckigen Klammern]"
 
 ### Umbrüche/Absätze
 
@@ -28,7 +39,7 @@
 * Absätze werden kodiert, Einzüge nicht
 
 
-## Metadaten
+### Metadaten
 
 * Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>erschlossen</note>`. Man könnte das im Brieftitel mit spitzen Klammern kenntlich machen?
 * Sind Ort oder Datum weder vorhanden noch erschließbar, steht in der Kopfleiste: „Ohne Datum“ bzw. „Ohne Ort“. [webansicht, nicht XML]
