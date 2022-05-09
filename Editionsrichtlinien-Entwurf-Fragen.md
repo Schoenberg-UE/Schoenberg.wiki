@@ -9,19 +9,26 @@
 ### Textposition
 
 * Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab (dateline, andere Ausnahmen?)
+* dateline kann per `@rendition` rechtsbündig (#r), zentriert (#c) oder linksbündig (standard) gesetzt werden.
 
 
 ### Groß/Kleinschreibung:
 
-* im Zweifelsfall der Rechtschreibung entsprechend korrigieren ("d" vs. "D")
+* Im Zweifelsfall der Rechtschreibung entsprechend korrigieren ("d" vs. "D")
 
 
 ### Textverlust
 
-* unleserliche/unbekannte Worte und Daten werden mit "[?]"  als Platzhalter versehen
+* Unleserliche/unbekannte Worte und Daten werden mit "[?]"  als Platzhalter versehen
 
 ### Umbrüche/Absätze
 
 * Zeilenumbrüche werden in jedem Fall wiedergegeben
-* mehrere Leerzeilen werden zu einer einzigen Leerzeile (?)
+* Mehrere Leerzeilen werden zu einer einzigen Leerzeile (?)
 * Absätze werden kodiert, Einzüge nicht
+
+
+## Metadaten
+
+* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>erschlossen</note>`. Man könnte das im Brieftitel mit spitzen Klammern kenntlich machen?
+* Sind Ort oder Datum weder vorhanden noch erschließbar, steht in der Kopfleiste: „Ohne Datum“ bzw. „Ohne Ort“. [webansicht, nicht XML]
