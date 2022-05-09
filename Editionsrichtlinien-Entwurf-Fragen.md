@@ -65,12 +65,14 @@
 ### Was wird transkribiert?
 
 * Eintragungen eindeutig archivarischen Charakters von fremder Hand werden weder übertragen noch in der Textkritik nachgewiesen, sondern nur in der textkritischen Einleitung pauschal erwähnt. Ausnahmen können lediglich Vermerke sein, die auf interessante Details der Editionsgeschichte hinweisen.
-* Seitenzählung??
+* Seitenzahlen nur im Einzelfall, bei Fragmenten o.ä.
 * Poststempel, Telegrammkartenvordrucke, Werbung etc. werden ignoriert
 * Sonderzeichen in Telegrammen: "+", "="
 * Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite
+* Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt. 
 
 
 ### diverses
 
 * Bei Postkarten werden folgende Begriffe verwendet: recto (=Adressseite) und verso (=Rückseite).
+* Echte Werktitel kursiv, Gattungsnamen nicht kursiv (das betrifft nur Kommentare, nicht den Brieftext)
