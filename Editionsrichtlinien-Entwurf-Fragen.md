@@ -9,7 +9,7 @@
 ### Textposition
 
 * Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab (dateline, andere Ausnahmen?)
-* dateline kann per `@rendition` rechtsbündig (#r), zentriert (#c) oder linksbündig (standard) gesetzt werden.
+* dateline kann per `@rendition` rechtsbündig (#r), zentriert (#c) oder linksbündig (standard) gesetzt werden
 
 
 ### Rechtschreibung:
@@ -32,11 +32,17 @@
 * Unleserliche/unbekannte Worte und Daten werden mit "[...]" als Platzhalter versehen
 * Herausgeberergänzungen in "[eckigen Klammern]"
 
+
+### Streichungen
+
+
+
 ### Umbrüche/Absätze
 
 * Zeilenumbrüche werden in jedem Fall wiedergegeben
 * Mehrere Leerzeilen werden zu einer einzigen Leerzeile (?)
 * Absätze werden kodiert, Einzüge nicht
+* Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert
 
 
 ### Metadaten
