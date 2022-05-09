@@ -6,7 +6,9 @@
 * Sollen wir mit Abkürzungen genauso verfahren? "P.T.", "d.h."
 * „%“ standardisiert mit spationiertem Abstand („7 %“) ???
 
+### Textposition
 
+* Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab (dateline, andere Ausnahmen?)
 
 
 ### Groß/Kleinschreibung:
