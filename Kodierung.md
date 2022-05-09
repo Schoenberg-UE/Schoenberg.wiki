@@ -36,6 +36,7 @@
 * Tilgung durch Streichung: `<del rendition="#s">` _[ediarum.Base]_
 * Tilgung durch Überschreibung: `<del rendition="#ow">` _[ediarum.Base]_
 * Tilgung durch Radieren: `<del rendition="#erased">` _[ediarum.Base]_
+* Streichungen von fremder Hand können mit `<del @hand>` ausgezeichnet werden
 
 ```
 <subst>
