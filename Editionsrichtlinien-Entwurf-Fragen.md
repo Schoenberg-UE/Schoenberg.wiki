@@ -20,6 +20,6 @@
 
 ### Umbrüche/Absätze
 
-*Zeilenumbrüche werden in jedem Fall wiedergegeben
+* Zeilenumbrüche werden in jedem Fall wiedergegeben
 * mehrere Leerzeilen werden zu einer einzigen Leerzeile (?)
 * Absätze werden kodiert, Einzüge nicht
