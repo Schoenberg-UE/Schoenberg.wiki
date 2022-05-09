@@ -24,8 +24,7 @@
 ### Rechtschreibung:
 
 * Grundsatzregeln
-1. Schreibweisen (alte Rechtschreibungen, idiomatische Fehler etc.) werden übernommen.
- - "sic!" entfällt. (?)
+1. Schreibweisen (alte Rechtschreibungen, idiomatische Fehler etc.) werden übernommen. "sic!" entfällt (?)
 2. Sinnentstellende Fehler werden durch Herausgeberergänzung aufgelöst
 3. Im Zweifelsfall der modernen Rechtschreibung entsprechend entscheiden (Klein vs Großschreibung, ss vs ß)
 4. Stillschweigende Korrekturen gibt es nur in Typoskripten (Buchstabenrdeher, kLeinere Vershreiber) (?)
