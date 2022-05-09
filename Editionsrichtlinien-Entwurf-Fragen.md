@@ -6,10 +6,19 @@
 * Sollen wir mit Abkürzungen genauso verfahren? "P.T.", "d.h."
 * „%“ standardisiert mit spationiertem Abstand („7 %“) ???
 
+### Sonderzeichen
+
+* Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
+* Geminationsstriche werden aufgelöst
+* Laut Buchrichtlinien wollen wir unabhängig von der Quelle typographische Anführungszeichen (= d.h.: überall die gleichen). Welche nehmen wir?
+* Trennungsstriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche als Halbgeviertstriche (`&#8194;` oder alt + 0150) wiedergegeben
+
+
 ### Textposition
 
 * Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab (dateline, andere Ausnahmen?)
 * dateline kann per `@rendition` rechtsbündig (#r), zentriert (#c) oder linksbündig (standard) gesetzt werden
+* zu klären wäre, ob wir wie in den Buch Richtlinien salute oder Unterschrift auch links/rechs/zentriert platzieren wollen
 
 
 ### Rechtschreibung:
@@ -58,3 +67,10 @@
 * Eintragungen eindeutig archivarischen Charakters von fremder Hand werden weder übertragen noch in der Textkritik nachgewiesen, sondern nur in der textkritischen Einleitung pauschal erwähnt. Ausnahmen können lediglich Vermerke sein, die auf interessante Details der Editionsgeschichte hinweisen.
 * Seitenzählung??
 * Poststempel, Telegrammkartenvordrucke, Werbung etc. werden ignoriert
+* Sonderzeichen in Telegrammen: "+", "="
+* Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite
+
+
+### diverses
+
+* Bei Postkarten werden folgende Begriffe verwendet: recto (=Adressseite) und verso (=Rückseite).
