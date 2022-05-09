@@ -36,6 +36,11 @@ Erscheinungsdatum Restauflage (U.E. 2993): 7. Oktober 1910.</note></seg>`
 Bsp:
 ` Arnold Schönberg an Ferruccio Busoni, 1. April 1920 (<ref @target="link">ASCC 1234</ref>)`
 
-### Sprache
+### Sprache/Formulierungen
 
 * Der Inhalt von Aufsätzen und Kritiken etc. wird im Präsens referiert („In der Neuen Freien Presse vom 11. März 1913 bespricht Richard Batka ...“)
+* Monate und Jahreszahlen werden im Kommentar immer vollständig ausgeschrieben, z. B. 
+„3. April 1911“ statt 3.4.11, auch „1914–1924“ statt „1914-24“.
+* Seitenzahlen: S. 241–244 [nicht 241–44].
+* Bände des Briefwechsels der Wiener Schule werden nach folgendem Muster zitiert: „BWS, Bd. 3/I, Nr. 155, S. 204 f.“
+
