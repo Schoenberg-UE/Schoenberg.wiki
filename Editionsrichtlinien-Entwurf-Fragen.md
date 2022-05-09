@@ -1,3 +1,18 @@
-* In Daten und Abkürzungen werden Leerzeichen standardmäßig ergänzt: "12. 5. 1924", "P. T."
+### Leerzeichen:
+
+* „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
+* Ebenso Datumsangaben: "12.5.1913"
+* Sollen wir mit Abkürzungen genauso verfahren? "P.T.", "d.h."
+* „%“ standardisiert mit spationiertem Abstand („7 %“) ???
+
+
+
+
+### Groß/Kleinschreibung:
+
+* im Zweifelsfall der Rechtschreibung entsprechend korrigieren ("d" vs. "D")
+
+
+### Textverlust
 
 * unleserliche/unbekannte Worte und Daten werden mit "[?]"  als Platzhalter versehen
