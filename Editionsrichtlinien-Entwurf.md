@@ -46,7 +46,11 @@
 * Herausgeberergänzungen in "[eckigen Klammern]"
 
 
-### Streichungen
+### Ergänzungen/Anmerkungen
+
+* Ergänzungen sind syntaktisch in den Text integriert: `<add @place="sublinear">` _bezieht sich auf die Zeile_
+* Anmerkungen sind syntaktisch autonom: `<note @place="mBottom">` _bezieht sich auf die Seite_
+* der Plan ist, Ergänzungen IM Text anzuzeigen und Anmerkungen im Randbereich
 
 
 
