@@ -23,7 +23,7 @@
 ### Rechtschreibung
 
 1. Einfach ausgezeichnet werden:
-* Autographe Korrekturen (mit `<del>` und `<add>`)
+* Autographe Korrekturen (mit `<subst><del/>` und `<add/>`)
 2. Korrigiert und ausgezeichnet werden:
 * sinnentstellende Fehler (mit `<choice><sic/><corr/>`)
 * fehlende Satzzeichen (mit `<supplied>`). _Ausnahme: nach ")" braucht es keinen Punkt. es steht zur Debatte, ob wir fehlende Punkte und Kommas wirklich auszeichnen müssen. vgl. 4.3_
