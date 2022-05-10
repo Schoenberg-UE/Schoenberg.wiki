@@ -25,7 +25,7 @@
 1. Einfach ausgezeichnet werden:
 * Autographe Korrekturen (mit `<del>` und `<add>`)
 2. Korrigiert und ausgezeichnet werden:
-* sinnentstellende Fehler
+* sinnentstellende Fehler (mit `<choice><sic/><corr/>`)
 * fehlende Satzzeichen (mit `<supplied>`). _Ausnahme: nach ")" braucht es keinen Punkt. es steht zur Debatte, ob wir fehlende Punkte und Kommas wirklich auszeichnen müssen. vgl. 2.3_
 3. Stillschweigend korrigiert/aufgelöst (ohne "sic") werden:
 * fehlende öäü Striche
