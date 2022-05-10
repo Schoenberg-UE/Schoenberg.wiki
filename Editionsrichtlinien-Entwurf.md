@@ -1,4 +1,4 @@
-### Leerzeichen:
+### Leerzeichen
 
 * „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
 * Genauso wie alle anderen Satzzeichen (Ausnahmen "-"?)
@@ -20,7 +20,7 @@
 * zu klären wäre, ob wir wie in den Buch Richtlinien salute oder Unterschrift auch links/rechs/zentriert platzieren wollen
 
 
-### Rechtschreibung:
+### Rechtschreibung
 
 1. Einfach ausgezeichnet werden:
 * Autographe Korrekturen (mit `<del>` und `<add>`)
