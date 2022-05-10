@@ -65,8 +65,8 @@
 
 ### Metadaten
 
-* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>erschlossen</note>`. Man könnte das im Brieftitel mit spitzen Klammern kenntlich machen?
-* Sind Ort oder Datum weder vorhanden noch erschließbar, steht in der Kopfleiste: „Ohne Datum“ bzw. „Ohne Ort“. [webansicht, nicht XML]
+* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>Datum erschlossen/Datum laut Poststempel/Ort erschlossen</note>`.
+* Wenn kein Datum ermittelbar, steht im Brieftitel: „Ohne Datum“.
 
 
 
@@ -74,7 +74,7 @@
 
 * Eintragungen eindeutig archivarischen Charakters von fremder Hand werden weder übertragen noch in der Textkritik nachgewiesen, sondern nur in der textkritischen Einleitung pauschal erwähnt. Ausnahmen können lediglich Vermerke sein, die auf interessante Details der Editionsgeschichte hinweisen.
 * Seitenzahlen nur im Einzelfall, bei Fragmenten o.ä.
-* Poststempel, Telegrammkartenvordrucke, Werbung etc. werden ignoriert
+* Poststempel, Telegrammkartenvordrucke, Werbung, **Eingangsstempel** etc. werden nicht transkribiert
 * Sonderzeichen in Telegrammen: "+", "="
 * Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite
 * Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt. 
