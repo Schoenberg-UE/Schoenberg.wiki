@@ -75,7 +75,7 @@
 * Eintragungen eindeutig archivarischen Charakters von fremder Hand werden weder übertragen noch in der Textkritik nachgewiesen, sondern nur in der textkritischen Einleitung pauschal erwähnt. Ausnahmen können lediglich Vermerke sein, die auf interessante Details der Editionsgeschichte hinweisen.
 * Seitenzahlen nur im Einzelfall, bei Fragmenten o.ä.
 * Poststempel, Telegrammkartenvordrucke, Werbung, **Eingangsstempel** etc. werden nicht transkribiert
-* Sonderzeichen in Telegrammen: "+", "="
+* Sonderzeichen in Telegrammen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite
 * Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt. 
 
