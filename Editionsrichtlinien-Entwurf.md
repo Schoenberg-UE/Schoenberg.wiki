@@ -36,6 +36,7 @@
 * alte Rechtschreibungen
 * idiomatische Fehler/Varianten
 * falsche Satzzeichen
+* Grammatikfehler
 * autographe Korrekturen fehlender Satzzeichen/Zeichenabstände
 
 
