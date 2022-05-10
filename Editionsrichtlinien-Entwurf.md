@@ -52,6 +52,7 @@
 * Anmerkungen sind syntaktisch autonom: `<note @place="mBottom">` _bezieht sich räumlich auf die Seite_
 * der Plan ist, Ergänzungen IM Text anzuzeigen und Anmerkungen im Randbereich (mit irgendeiner Form von Platzhalterzeichen/Markierung)
 * bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele (`<anchor>`) markiert und mittels `<note @target="xy">` angesteuert
+* Ergänzungen/Anmerkungen von fremder/Empfängerhand werden im Haupttext transkribiert, mit ´@hand="p_1234"´
 
 
 
@@ -77,12 +78,12 @@
 * Poststempel, Telegrammkartenvordrucke, Werbung, **Eingangsstempel** etc. werden nicht transkribiert
 * Sonderzeichen in Telegrammen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite
-* Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt. 
+* Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt.
 
 ### Brieftitel
 
-* Bei mehreren AutorInnen werden in den Metadaten alle einzeln kodiert, im Titel steht i.d.R. nur die UE als Autor ("Arnold Schönberg an UE...")
-* Bei wirklicher mehrfahautorschaft steht bei 2 autoren "a und B an UE", bei mehr als 2 "schönberg und dandere an UE"
+* "echte" Mehrfachautorschaft: bis zwei Autor/EmpfängerInnen stehen beide im Titel, bei mehr steht "XY und andere an UE"
+* Mehrfachautorschaft mit Beteiligung einer Organisation: nur die Organisation als Autor/Empfänger im Titel, konkreter Schreiber in den Metadaten
 
 ### Diverses
 
