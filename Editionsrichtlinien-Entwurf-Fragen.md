@@ -23,16 +23,20 @@
 
 ### Rechtschreibung:
 
-* Grundsatzregeln
-1. Schreibweisen (alte Rechtschreibungen, idiomatische Fehler etc.) werden übernommen. "sic!" entfällt (?)
-2. Sinnentstellende Fehler werden durch Herausgeberergänzung aufgelöst
-3. Im Zweifelsfall der modernen Rechtschreibung entsprechend entscheiden (Klein vs Großschreibung, ss vs ß)
-4. Stillschweigende Korrekturen gibt es nur in Typoskripten (Buchstabenrdeher, kLeinere Vershreiber) (?)
-5. öäü Striche werden stillschweigend ergänzt (?)
-6. Falsche Satzzeichen werden übernommen
-7. Fehlende Satzzeichen werden NICHT stillschweigend ergänzt, sondern als `<supplied>` ausgezeichet. Ausnahme: nach ")" braucht es keinen Punkt. es steht zur Debatte, ob wir fehlende Punkte und Kommas wirklich auszeichnen müssen
-8. Autographe Korrekturen fehlender Satzzeichen werden hingegen stillschweigend übernommen
-
+1. Einfach ausgezeichnet werden:
+* Autographe Korrekturen (mit `<del>` und `<add>`)
+2. Korrigiert und ausgezeichnet werden:
+* sinnentstellende Fehler
+* fehlende Satzzeichen (mit `<supplied>`). _Ausnahme: nach ")" braucht es keinen Punkt. es steht zur Debatte, ob wir fehlende Punkte und Kommas wirklich auszeichnen müssen. vgl. 2.3_
+3. Stillschweigend korrigiert (ohne "sic") werden:
+* fehlende öäü Striche
+* Buchstabenrdeher und kLeine Vershreiber in Typoskripten _(d.h. in Manuskripten nicht?)_
+* bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
+2. Unkommentiert übernommen werden:
+* alte Rechtschreibungen
+* idiomatische Fehler/Varianten
+* falsche Satzzeichen
+* autographe Korrekturen fehlender Satzzeichen/Zeichenabstände
 
 
 ### Textverlust
