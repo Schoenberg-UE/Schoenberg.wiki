@@ -30,7 +30,7 @@
 3. Stillschweigend korrigiert/aufgelöst (ohne "sic") werden:
 * fehlende öäü Striche
 * Geminationsstriche
-* Buchstabenrdeher und kLeine Vershreiber in Typoskripten _(d.h. in Manuskripten nicht?)_
+* Buchstabenrdeher und kLeine Vershreiber in Typoskripten. Bei Manuskripten auch, aber Achtung vor 4.2
 * bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
 4. Unkommentiert übernommen werden:
 * alte Rechtschreibungen
