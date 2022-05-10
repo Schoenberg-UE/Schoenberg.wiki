@@ -80,7 +80,7 @@
 * Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt. 
 
 
-### diverses
+### Diverses
 
-* Bei Postkarten werden folgende Begriffe verwendet: recto (=Adressseite) und verso (=Rückseite).
-* Echte Werktitel kursiv, Gattungsnamen nicht kursiv (das betrifft nur Kommentare, nicht den Brieftext)
+* Bei Postkarten werden folgende Begriffe verwendet: recto (= p.1 Adressseite, zuerst angezeigt und codiert) und verso (= p.2 Rückseite).
+* Auf Kursivierung von Werktiteln verzichten wir
