@@ -28,8 +28,9 @@
 2. Korrigiert und ausgezeichnet werden:
 * sinnentstellende Fehler
 * fehlende Satzzeichen (mit `<supplied>`). _Ausnahme: nach ")" braucht es keinen Punkt. es steht zur Debatte, ob wir fehlende Punkte und Kommas wirklich auszeichnen müssen. vgl. 2.3_
-3. Stillschweigend korrigiert (ohne "sic") werden:
+3. Stillschweigend korrigiert/aufgelöst (ohne "sic") werden:
 * fehlende öäü Striche
+* Geminationsstriche
 * Buchstabenrdeher und kLeine Vershreiber in Typoskripten _(d.h. in Manuskripten nicht?)_
 * bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
 4. Unkommentiert übernommen werden:
