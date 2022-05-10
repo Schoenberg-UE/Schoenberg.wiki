@@ -32,7 +32,7 @@
 * fehlende öäü Striche
 * Buchstabenrdeher und kLeine Vershreiber in Typoskripten _(d.h. in Manuskripten nicht?)_
 * bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
-2. Unkommentiert übernommen werden:
+4. Unkommentiert übernommen werden:
 * alte Rechtschreibungen
 * idiomatische Fehler/Varianten
 * falsche Satzzeichen
