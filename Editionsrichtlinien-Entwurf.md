@@ -1,15 +1,15 @@
 ### Leerzeichen
 
 * „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
-* Genauso wie alle anderen Satzzeichen (Ausnahmen "-"?)
+* Genauso wie alle anderen Satzzeichen (Ausnahmen "-")
 * Ebenso Datumsangaben: "12.5.1913"
-* Sollen wir mit Abkürzungen genauso verfahren? "P.T.", "d.h."
-* „%“ standardisiert mit spationiertem Abstand („7 %“) ???
+* Abkürzungen standardisiert "P. T.", "d. h."
+* „%“ standardisiert ohne Abstand ("5%")
 
 ### Sonderzeichen
 
 * Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
-* Laut Buchrichtlinien wollen wir unabhängig von der Quelle typographische Anführungszeichen (= d.h.: überall die gleichen). Welche nehmen wir?
+* Generell deutsche Anführungszeichen `&#8222;` `&#8220;`
 * Trennungsstriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben
 
 
@@ -59,7 +59,7 @@
 
 * Zeilenumbrüche werden in jedem Fall wiedergegeben
 * Leerzeilen zwischen Briefteilen und Absätzen werden nicht genau wiedergegeben, sondern in der Webansicht standardisiert  
-* Absätze werden kodiert, Einzüge nicht
+* Absätze werden kodiert, entweder mit Einzug oder mit Abstand (T?)
 * Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert
 
 
