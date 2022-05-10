@@ -9,7 +9,6 @@
 ### Sonderzeichen
 
 * Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
-* Geminationsstriche werden aufgelöst
 * Laut Buchrichtlinien wollen wir unabhängig von der Quelle typographische Anführungszeichen (= d.h.: überall die gleichen). Welche nehmen wir?
 * Trennungsstriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben
 
