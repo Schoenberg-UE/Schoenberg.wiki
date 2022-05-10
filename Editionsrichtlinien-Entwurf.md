@@ -15,9 +15,9 @@
 
 ### Textposition
 
-* Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab (dateline)
-* dateline kann per `@rendition` linksbündig (#l), zentriert (#c) oder rechtsbündig (standard) gesetzt werden
-* alle anderen Elemente sollen händisch quellengetreu positioniert werden
+* Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab:
+1. dateline kann per `@rendition` linksbündig (#l), zentriert (#c) oder rechtsbündig (standard) gesetzt werden
+2. andere Elemente sollen händisch quellengetreu positioniert werden: `<closer>`, `<dateline>`, `<salute>`, `<signed>`, `<stamp>`
 
 
 ### Rechtschreibung
@@ -26,7 +26,7 @@
 * Autographe Korrekturen (mit `<subst><del/>` und `<add/>`)
 2. Korrigiert und ausgezeichnet werden:
 * sinnentstellende Fehler (mit `<choice><sic/><corr/>`)
-* fehlende Satzzeichen (mit `<supplied>`). _Ausnahme: nach ")" braucht es keinen Punkt. es steht zur Debatte, ob wir fehlende Punkte und Kommas wirklich auszeichnen müssen. vgl. 4.3_
+* fehlende Satzzeichen werden nur dann ergänzt, wenn der Fehler sinnentstellend ist (mit `<supplied>´)
 3. Stillschweigend korrigiert/aufgelöst (ohne "sic") werden:
 * fehlende öäü Striche
 * Geminationsstriche
