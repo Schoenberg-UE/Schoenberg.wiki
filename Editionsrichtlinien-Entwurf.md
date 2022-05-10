@@ -79,6 +79,10 @@
 * Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite
 * Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt. 
 
+### Brieftitel
+
+* Bei mehreren AutorInnen werden in den Metadaten alle einzeln kodiert, im Titel steht i.d.R. nur die UE als Autor ("Arnold Schönberg an UE...")
+* Bei wirklicher mehrfahautorschaft steht bei 2 autoren "a und B an UE", bei mehr als 2 "schönberg und dandere an UE"
 
 ### Diverses
 
