@@ -59,7 +59,7 @@
 
 * Zeilenumbrüche werden in jedem Fall wiedergegeben
 * Leerzeilen zwischen Briefteilen und Absätzen werden nicht genau wiedergegeben, sondern in der Webansicht standardisiert  
-* Absätze werden kodiert, entweder mit Einzug oder mit Abstand (T?)
+* Absätze werden kodiert, Abstand statt Einzug
 * Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert
 
 
