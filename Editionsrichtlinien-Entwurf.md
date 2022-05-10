@@ -15,9 +15,9 @@
 
 ### Textposition
 
-* Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab (dateline, andere Ausnahmen?)
-* dateline kann per `@rendition` rechtsbündig (#r), zentriert (#c) oder linksbündig (standard) gesetzt werden
-* zu klären wäre, ob wir wie in den Buch Richtlinien salute oder Unterschrift auch links/rechs/zentriert platzieren wollen
+* Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab (dateline)
+* dateline kann per `@rendition` linksbündig (#l), zentriert (#c) oder rechtsbündig (standard) gesetzt werden
+* alle anderen Elemente sollen händisch quellengetreu positioniert werden
 
 
 ### Rechtschreibung
