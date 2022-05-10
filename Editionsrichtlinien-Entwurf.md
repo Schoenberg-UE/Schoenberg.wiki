@@ -31,7 +31,7 @@
 * fehlende öäü Striche
 * Geminationsstriche
 * Buchstabenrdeher und kLeine Vershreiber in Typoskripten. Bei Manuskripten auch, aber Achtung vor 4.2
-* bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
+* bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung bzw. Autorgewohnheit entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
 4. Unkommentiert übernommen werden:
 * alte Rechtschreibungen
 * idiomatische Fehler/Varianten
