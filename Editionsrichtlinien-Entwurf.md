@@ -1,10 +1,10 @@
 ### Leerzeichen
 
-* „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
+* „!“ und "%" erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“, "5%")
 * Genauso wie alle anderen Satzzeichen (Ausnahmen "-")
-* Ebenso Datumsangaben: "12.5.1913"
+* Datumsangaben werden originalgetreu wiedergegeben, unklare Leerzeichen werden zu "12.5.1913" standardisiert (bei anderen Schreibweisen immer Original)
 * Abkürzungen standardisiert "P. T.", "d. h."
-* „%“ standardisiert ohne Abstand ("5%")
+
 
 ### Sonderzeichen
 
