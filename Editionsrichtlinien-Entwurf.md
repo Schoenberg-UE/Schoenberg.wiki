@@ -26,7 +26,7 @@
 * Autographe Korrekturen (mit `<subst><del/>` und `<add/>`)
 2. Korrigiert und ausgezeichnet werden:
 * sinnentstellende Fehler (mit `<choice><sic/><corr/>`)
-* fehlende Satzzeichen werden nur dann ergänzt, wenn der Fehler sinnentstellend ist (mit `<supplied>´)
+* fehlende Satzzeichen werden nur dann ergänzt, wenn der Fehler sinnentstellend ist (mit ´<supplied>´)
 3. Stillschweigend korrigiert/aufgelöst (ohne "sic") werden:
 * fehlende öäü Striche
 * Geminationsstriche
