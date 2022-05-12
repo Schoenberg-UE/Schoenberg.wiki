@@ -34,7 +34,7 @@
 * bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung bzw. Autorgewohnheit entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
 4. Unkommentiert übernommen werden:
 * alte Rechtschreibungen
-* idiomatische Fehler/Varianten
+* idiomatische Fehler/Varianten (Bsp: "Synphonie")
 * falsche Satzzeichen
 * Grammatikfehler
 * autographe Korrekturen fehlender Satzzeichen/Zeichenabstände
