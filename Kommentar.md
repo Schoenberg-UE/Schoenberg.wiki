@@ -4,7 +4,7 @@
 
 ### Konzerte/Veranstaltungen
 
-* In der Veranstaltung gegebene Werke nennen, die im Brief thematisiert sind + ggf. andere von Schönberg; (?) = unsichere Angabe.
+* Das vollständige Programm soll wiedergegeben werden; (?) = unsichere Angabe.
 
 Bsp:
 ```
