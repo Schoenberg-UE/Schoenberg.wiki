@@ -1,6 +1,6 @@
 ### Leerzeichen
 
-* „!“ und „%“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“, „5%“)
+* „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
 * Genauso wie alle anderen Satzzeichen (Ausnahmen "-")
 * Datumsangaben werden originalgetreu wiedergegeben, unklare Leerzeichen werden zu "12.5.1913" standardisiert (bei anderen Schreibweisen immer Original)
 * Abkürzungen standardisiert "P. T.", "d. h."
@@ -8,6 +8,8 @@
 
 ### Sonderzeichen
 
+* Sonderzeichen und Symbole werden laut DIN 5008 mit Leerzeichen getrennt (weil sie als Stellvertreter für ausgeschriebene Wörter gelten):
+("5 %", "$ 200", "1.50 RM") !! d. h. % jetzt DOCH mit Leerzeichen!!
 * Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
 * Generell deutsche Anführungszeichen `&#8222;` `&#8220;`
 * Trennungsstriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben
