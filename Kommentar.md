@@ -4,7 +4,7 @@
 
 ### Konzerte/Veranstaltungen
 
-* Das vollständige Programm soll wiedergegeben werden; (?) = unsichere Angabe.
+* Das vollständige Programm soll wiedergegeben werden; (?) = unsichere Angabe. Schreibweise von Namen und Werken gemäß Register, nicht gemäß Programm.
 
 Bsp:
 ```
