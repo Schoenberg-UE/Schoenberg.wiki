@@ -100,3 +100,4 @@
 * Bei Postkarten werden folgende Begriffe verwendet: recto (= p.1 Adressseite, zuerst angezeigt und codiert) und verso (= p.2 Rückseite).
 * Auf Kursivierung von Werktiteln verzichten wir
 * Anapher Auszeichnung wird bei indirekten Personen- und Ortsangaben ("Herr Direktor", "in die Heimat") benutzt
+* Unterstreichungen in Unterschriften werden stillschweigend ignoriert
