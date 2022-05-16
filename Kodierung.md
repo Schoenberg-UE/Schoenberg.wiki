@@ -173,7 +173,7 @@ _[ediarum.Base]_
  Unterführungszeichen:
 ```
 <choice>
-     <orig>" "</orig>
+     <orig>&#12291;</orig>
      <reg type="show">Bei den</reg>
 </choice> 
 ```
