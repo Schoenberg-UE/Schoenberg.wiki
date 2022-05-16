@@ -271,7 +271,8 @@ Brieftitel, Projektteam
    </altIdentifier>
 </msIdentifier>
  ```              
-
+<sourceDesc>
+<listWit><witness><!-- [Kurztitel] + Zoterolink --></witness></listWit></sourceDesc>
 
 * Kategorisierung Korrespondenzstück
 Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste;
