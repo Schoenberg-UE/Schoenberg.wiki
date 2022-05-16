@@ -149,6 +149,7 @@ Abtrennung im Wort ohne Abtrennungszeichen: `<lb break="no"/>` _[ediarum.Base]_
 chars, words, lines, pages
 * Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>` _[ediarum.Base]_
 * Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>` _[ediarum.Base]_
+* !`<gap>` wird nur verwendet, wenn es absolut keine Anhaltspunkte für `<supplied>` gibt!
 
 ### Abkürzungen
 
