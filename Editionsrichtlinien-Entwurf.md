@@ -69,7 +69,7 @@
 
 ### Metadaten
 
-* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>Datum erschlossen/Datum laut Poststempel/Ort erschlossen</note>`.
+* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>Datum erschlossen/Datum laut Poststempel/Ort erschlossen (genaue Terminologie festlegen!)</note>`.
 * Wenn kein Datum ermittelbar, steht im Brieftitel: „Ohne Datum“.
 
 
