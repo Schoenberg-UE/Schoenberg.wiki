@@ -73,6 +73,13 @@
 * Wenn kein Datum ermittelbar, steht im Brieftitel: „Ohne Datum“.
 
 
+### Bezüge zwischen Briefen
+
+* direkte Bezüge auf vorangegangene/nachfolgende Briefe werden ausgezeichnet ("in Ihrem Schreiben vom 2.1."; "bitte antworten Sie sofort"; "Brief folgt") `<ref target="letter.1234">` !konkretes Schreiben! ist gemeint
+* konkret zuordnbare Textstellen in anderen Briefen werden ausgezeichnet
+1. wenn explizite Verweiszeichen auf Einzelstellen benutzt werden (Geidel)
+2. in Ausnahmefällen, wenn die Situation es aus anderen Gründen erfordert
+* implizit dialogische/intertextuelle Bezüge sind für Briefwechsel zu erwarten und werden NICHT jedesmal ausgezeichnet
 
 ### Was wird transkribiert?
 
