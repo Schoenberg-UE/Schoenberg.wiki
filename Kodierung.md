@@ -192,6 +192,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 * `<note place="left" hand="p_1234">` _[ediarum.Base]_ !über den Button, NICHT über die "Transkription gedruckter Texte" auszeichnen!
 * falls Einweisungszeichen vorhanden, wird es innerhalb des `<note>` Elements ausgezeichnet:
 `<note place="right" hand="#addressee"><metamark>1)</metamark> ja</note>`
+* #addressee/#author werden standardmäßig verwendet, es sei denn es kommen mehrere Personen infrage, dann die ID der betreffenden Person
 
 ### Stempel und Briefköpfe
 
