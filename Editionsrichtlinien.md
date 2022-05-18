@@ -9,7 +9,7 @@ Die digitale Edition des primären Korpus bietet Digitalisate, diplomatische Tra
 [Ediarum generell etc.]
 
 
-Die Kodierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im ediarum.BASE.manual aufgeführten TEI-konformen Kodierungen, die für die vorliegende Korrespondenz adaptiert und erweitert wurden.
+Die Kodierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Kodierungen, die für die vorliegende Korrespondenz adaptiert und erweitert wurden.
 
 ### Kodierung von Metadaten
 
