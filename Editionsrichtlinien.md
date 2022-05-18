@@ -58,31 +58,45 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 „source description“ `<sourceDesc>` dokumentiert die Überlieferung des Texts.
 Bestandshaltende Institution der edierten Quelle und Signatur laut Briefdatenbank des Arnold Schönberg Center (ASCC); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
-<sourceDesc>
-   <msDesc>
-      <msIdentifier>
-        <placeName key="place.15.12"><settlement>Washington, D.C.</settlement></placeName>
-        <institution ref="http://d-nb.info/gnd/35626-8">The Library of Congress</institution>
-        <repository>Music Division</repository>
-        <collection>Arnold Schoenberg Collection</collection>
-      <altIdentifier>
-        <placeName key="place.9.11"><settlement>Wien</settlement></placeName>
-        <institution ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</institution>
-        <idno type="signature">ASCC 23854</idno>
-        </altIdentifier>
-      </msIdentifier>
-   </msDesc> [...]
-
+<msDesc>
+ <msIdentifier>
+      <placeName key="place.15.12"><settlement>Washington, D.C.</settlement></placeName>
+      <institution ref="http://d-nb.info/gnd/35626-8">The Library of Congress</institution>
+      <repository>Music Division</repository>
+      <collection>Arnold Schoenberg Collection</collection>
+    <altIdentifier>
+      <placeName key="place.9.11"><settlement>Wien</settlement></placeName>
+      <institution ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</institution>
+      <idno type="signature">ASCC 23854</idno>
+     </altIdentifier>
+  </msIdentifier>
+</msDesc>
 ```
 Drucknachweis durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library):
 ```
-<sourceDesc> [...]
-   <listWit>
-     <witness>
-       <rs type="bibl" key="zotero-4528359-JTE8H4E2">Schönberg 2008</rs>
-     </witness>
-   </listWit>
-</sourceDesc>
+<listWit>
+  <witness>
+    <rs type="bibl" key="zotero-4528359-JTE8H4E2">Schönberg 2008</rs>
+  </witness>
+</listWit>
+```
+
+* Das Segment „profile description“ enthält korrespondenz-spezifische Angaben.
+
+Absender Name, Ort und Datum; Empfänger Name und Ort: 
+```
+<correspDesc>
+   <correspAction type="sent">
+      <persName key="p_3263">Schönberg, Arnold</persName>
+      <placeName key="place.2.15.1">Berlin, Charlottenstraße 18</placeName>
+      <date when="1913-07-08" cert="high"/>
+   </correspAction>
+   <correspAction type="received">
+       <persName key="p_1538">Hertzka, Emil</persName>
+       <orgName key="org.1">Universal-Edition</orgName>
+       <placeName key="place.9.11">Wien</placeName>
+   </correspAction> […]
+</correspDesc>
 ```
 
             
@@ -92,39 +106,3 @@ Drucknachweis durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliogr
 
 
 
-
-
-
-### Hervorhebungen
-
-* Fett: `<hi rendition="#b">` _[ediarum.Base]_
-* Unterstrichen: `<hi rendition="#u">` _[ediarum.Base]_
-  * `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`_[ediarum.Base]_
-  * `<hi rendition="#uu">` _[ediarum.Base]_
-  * gepunktete Unterstreichung: `<hi rendition="#ud">` 
-* Einkreisungen: `rendition="#circle` 
-* "Einkastelungen": `rendition="#rectangle`
-* kursiv: `<hi rendition="#i">` _[ediarum.Base]_
-* gesperrt: `<hi rendition="#g">` _[ediarum.Base]_
-* hochgestellt: `<hi rendition="#sup>` _[ediarum.Base]_
-* Anstreichung am Rand ohne spezifischen Ort: `<hi rendition="#mMM>` _[ediarum.Base]_
-* Anstreichung links am Rand: `<p rendition="#ll">` --> "line left"
-* Anstreichung rechts am Rand: `<p rendition="#rl">` --> "line right"
-* Doppelte Anstreichung links am Rand: `<p rendition="#lll">` --> "line line left"
-* Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">` --> "line line right"
-
-* Kombination mehrere Werte z.B.: `<hi rendition="#sup #u">`
-
-### Streichungen
-
-* Tilgung durch Streichung: `<del rendition="#s">` _[ediarum.Base]_
-* Tilgung durch Überschreibung: `<del rendition="#ow">` _[ediarum.Base]_
-* Tilgung durch Radieren: `<del rendition="#erased">` _[ediarum.Base]_
-
-```
-<subst>
-  <del rendition="#s">das</del> 
-  <add place="superlinear">etwas</add>
-</subst>
-```
-_[ediarum.Base]_
