@@ -98,6 +98,27 @@ Absender Name, Ort und Datum; Empfänger Name und Ort:
    </correspAction> […]
 </correspDesc>
 ```
+ggf. können Anmerkungen zum Brief eingefügt werden: 
+
+`<note>Dokument enthält den Antwortbrief von Arnold Schönberg an F. M. Geidel, 6. Juni 1914 (ASCC 23855)</note>`
+
+Korrespondenzzusammenhang des Briefes; chronologisch vorhergehender und nachfolgender Brief werden innerhalb der Edition verlinkt:
+```
+<correspContext>
+         <ref type="next" target="LINK">Brief vom 6. Juni 1914</ref>
+         <ref type="prev" target="LINK">Brief vom 14. Mai 1914</ref>
+</correspContext>
+```
+Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste; ggf. Differenzierung von Kopie oder Entwurf
+```
+<textClass>
+   <keywords>
+      <term>Brief</term>
+      <term>Kopie</term>
+   </keywords>
+</textClass>
+```
+
 
             
 
