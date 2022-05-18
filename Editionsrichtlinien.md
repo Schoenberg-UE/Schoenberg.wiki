@@ -118,12 +118,11 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Ansichtskarte
    </keywords>
 </textClass>
 ```
+### Textübertragung und Textdarstellung
 
+Die Transkription umfasst:
+das Manuskript des Verfassers/der Verfasser
+Korrekturen und Annotationen von Verfasser, Empfänger und in die Korrespondenz involvierter Dritter
+Vordrucke von Briefköpfen, Formularen und Stempel
 
-            
-
-
-
-
-
-
+Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Eigentümlichkeiten und Grammatikfehler, Schreibung von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und daraus resultierendem unverhältnismäßigen Aufwand begründet sind, werden vorgenommen.
