@@ -5,8 +5,59 @@ Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritisc
 Die heterogenen Quellen werden in ein primäres Korpus von Quellen direkten Austauschs (Briefe, Postkarten, Ansichtskarten, Kartenbriefe, Telegramme, Visitenkarten etc.) und ein sekundäres Korpus von anderen Quellen (Rechnungen, Verträge, Werbebroschüren, Konzertprogramme, Kritiken, Notizen, Drittbriefe etc.) gliedert. 
 Die digitale Edition des primären Korpus bietet Digitalisate, diplomatische Transkriptionen und Lesefassungen handschriftlicher Briefe und Typoskripte; das sekundäre Korpus wird in Form von Digitalisaten und emendierten Versionen relevanter Texte zur leichteren Lesbarkeit zur Verfügung gestellt.
 
-### Digitale Methodik 
+### Digitale Methodik allgemein
 [Ediarum generell etc.]
+
+
+Die Kodierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im ediarum.BASE.manual aufgeführten TEI-konformen Kodierungen, die für die vorliegende Korrespondenz adaptiert und erweitert wurden.
+
+### Kodierung von Metadaten
+
+Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die projektspezifisch für alle Dokumente weitgehend gleich lauten, sowie korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
+
+* Das Segment „file description“ <fileDesc> beschreibt das elektronische File bibliografisch.
+
+Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum
+```
+<titleStmt>
+   <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
+<titleStmt>
+```
+Namen und Position/Verantwortlichkeit der Projektmitarbeiter_innen
+```
+<respStmt>
+   <persName>
+      <forename>Therese</forename>
+      <surname>Muxeneder</surname>
+   </persName>
+   <resp>
+      <term>Projektleitung</term>
+      <term>Herausgeberschaft</term>
+   </resp>
+</respStmt> 
+```
+Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel, Herausgeberschaft
+```
+<publicationStmt>
+   <publisher ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</publisher>
+   <pubPlace key="place.9.11">Wien</pubPlace>
+   <publisher ref="http://d-nb.info/gnd/10060012-8">Wissenschaftszentrum Arnold
+                    Schönberg und die Wiener Schule an der Universität für Musik und darstellende
+                    Kunst Wien</publisher>
+    <availability>
+       <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+                        >Attribution-ShareAlike 4.0 International (CC BY-NC-SA) 4.0)</licence>
+    </availability>
+</publicationStmt>
+<seriesStmt>
+    <title>The Correspondence between Arnold Schönberg and his Publishers Universal-Edition and Verlag Dreililien. A Critical Hybrid Edition</title>
+       <editor>Therese Muxeneder</editor>
+       <editor>Katharina Bleier</editor>
+</seriesStmt>
+```
+
+            
+
 
 
 
