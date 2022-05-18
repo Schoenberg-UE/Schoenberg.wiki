@@ -1,4 +1,11 @@
-Die Editionsrichtlinien erläutern editorische Prinzipien der kritischen Hybrid-Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Verlag Dreililien.  
+Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Verlag Dreililien aus den Jahren 1902–1951. Innerhalb der Hybrid-Edition erfüllt die digitale Ausgabe schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung der gesamten erhaltenen und bekannten Quellen sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe sowie mit darüber hinaus weisenden kommentarrelevanten Quellen.
+
+### Edierte Textsorten
+ 
+Die heterogenen Quellen werden in der Edition in ein primäres Korpus von Quellen direkten Austauschs (Briefe, Postkarten, Ansichtskarten, Kartenbriefe, Telegramme, Visitenkarten etc.) und ein sekundäres Korpus von anderen Quellen (Rechnungen, Verträge, Werbebroschüren, Konzertprogramme, Kritiken, Notizen, Drittbriefe etc.) gliedert.  
+
+Die Online-Edition des primären Korpus bietet Digitalisate, diplomatische Transkriptionen und Lesefassungen handschriftlicher Briefe und Typoskripte; das sekundäre Korpus wird in Form von Digitalisaten und emendierten Versionen relevanter Texte zur leichteren Lesbarkeit zur Verfügung gestellt.
+
 
 
 
