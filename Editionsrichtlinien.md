@@ -147,8 +147,6 @@ Die oberste Gliederungsebene der Transkription ist die "text division", welche m
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "pagebreak"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" facs="xyz"/>` [check]
 
-mich überhaupt in <pb n="17v"/>völliger Unkunde lässest
-Ein Link zum Digitalisat wird im Attribut @facs (facsimile) notiert. Als Link werden im Regelfall nur Permalinks der bestandshaltenden Institution (Archiv oder Bibliothek) bzw. offizieller, übergeordneter Angebote (z. B. Gallica) verwendet
 
 Brief-spezifische Textstrukturen
 
