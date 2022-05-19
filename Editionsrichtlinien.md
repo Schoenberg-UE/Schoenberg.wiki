@@ -137,8 +137,9 @@ archivarische Zusätze
 
 Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Eigentümlichkeiten und Grammatikfehler, Schreibung von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und daraus resultierendem unverhältnismäßigen Aufwand begründet sind, werden vorgenommen. Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
 
-### Textstrukturen
+* Textstrukturen
 
-* Adressstempel und Briefköpfe
+Adressstempel und Briefköpfe  
+Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichenden Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit erfordern Kompromisse zwischen der Kodierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. 
 
-* Brief-spezifische Textstrukturen
+ Brief-spezifische Textstrukturen
