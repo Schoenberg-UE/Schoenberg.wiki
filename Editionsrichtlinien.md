@@ -18,7 +18,8 @@ Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die pr
 
 * Das Segment "file description" `<fileDesc>` beschreibt das elektronische File bibliografisch.
 
-Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum; ist das Schreibdatum unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch ? ersetzt, ist kein Datum eruierbar, lautet die Angabe "ohne Datum")
+Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum  
+Ist das Schreibdatum unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch ? ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, mehr als zwei werden unter "und andere" [et. al.?] zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
@@ -84,7 +85,8 @@ Drucknachweis durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliogr
 
 * Das Segment „profile description“ enthält korrespondenz-spezifische Metadaten.
 
-Absender Name, Ort und Datum; Empfänger Name und Ort: 
+Absender Name, Ort und Datum; Empfänger Name und Ort:  
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen kodiert.
 ```
 <correspDesc>
    <correspAction type="sent">
@@ -94,6 +96,7 @@ Absender Name, Ort und Datum; Empfänger Name und Ort:
    </correspAction>
    <correspAction type="received">
        <persName key="p_1538">Hertzka, Emil</persName>
+       <persName key="p_3067">Rothe, Betti</persName>
        <orgName key="org.1">Universal-Edition</orgName>
        <placeName key="place.9.11">Wien</placeName>
    </correspAction> […]
@@ -133,3 +136,9 @@ allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbem
 archivarische Zusätze 
 
 Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Eigentümlichkeiten und Grammatikfehler, Schreibung von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und daraus resultierendem unverhältnismäßigen Aufwand begründet sind, werden vorgenommen. Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
+
+### Textstrukturen
+
+* Adressstempel und Briefköpfe
+
+* Brief-spezifische Textstrukturen
