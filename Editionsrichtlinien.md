@@ -151,6 +151,15 @@ Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch ve
 
 Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt wird. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Kodierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
 
+Listen und listenartige Textteile werden mit dem Element "list" ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über @rendition="simple|bulleted|numbered"
+```
+<list rendition="simple">
+  <item>I. 6 Klavierstücke</item>
+  <item>II. Lied für Harm. Celesta u. Harfe</item>
+  <item>III. Pierrot lunaire.</item>
+</list>
+```
+
 
 Brief-spezifische Textstrukturen
 
