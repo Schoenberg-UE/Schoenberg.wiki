@@ -17,7 +17,7 @@ Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die pr
 
 * Das Segment „file description“ `<fileDesc>` beschreibt das elektronische File bibliografisch.
 
-Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum
+Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum (falls das Schreibdatum unbekannt ist, wird ein erschlossenes Datum angegeben, fehlende Daten werden durch ? ersetzt)
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
@@ -56,7 +56,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 </seriesStmt>
 ```
 „source description“ `<sourceDesc>` dokumentiert die Überlieferung des Texts.
-Bestandshaltende Institution der edierten Quelle und Signatur laut Briefdatenbank des Arnold Schönberg Center (ASCC); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
+Bestandshaltende Institution der edierten Quelle und Signatur laut Briefdatenbank des Arnold Schönberg Center (ASCC); die ASCC-Signatur wird als Identifikator für die digitale Edition übernommen:
 ```
 <msDesc>
  <msIdentifier>
@@ -81,7 +81,7 @@ Drucknachweis durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliogr
 </listWit>
 ```
 
-* Das Segment „profile description“ enthält korrespondenz-spezifische Angaben.
+* Das Segment „profile description“ enthält korrespondenz-spezifische Metadaten.
 
 Absender Name, Ort und Datum; Empfänger Name und Ort: 
 ```
@@ -109,7 +109,7 @@ Korrespondenzzusammenhang des Briefes; chronologisch vorhergehender und nachfolg
          <ref type="prev" target="LINK">Brief vom 14. Mai 1914</ref>
 </correspContext>
 ```
-Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste; ggf. Differenzierung von Kopie oder Entwurf
+Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf:
 ```
 <textClass>
    <keywords>
@@ -122,7 +122,7 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Ansichtskarte
 
 Die Transkription umfasst:
 das Manuskript des Verfassers/der Verfasser
-Korrekturen und Annotationen von Verfasser, Empfänger und in die Korrespondenz involvierter Dritter
+Korrekturen und Annotationen von Verfasser, Empfänger und in die Korrespondenz involvierten Dritten
 Vordrucke von Briefköpfen, Formularen und Stempel
 
 Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Eigentümlichkeiten und Grammatikfehler, Schreibung von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und daraus resultierendem unverhältnismäßigen Aufwand begründet sind, werden vorgenommen. Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
