@@ -145,7 +145,11 @@ allgemeine Textstrukturen
 
 Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` kodiert wird. Im selten Fall, dass ein Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div>` angefügt werden.
 
-Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "pagebreak"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" facs="xyz"/>` [check]
+Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "pagebreak"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [facs check]
+
+Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. 
+
+Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt wird. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Kodierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
 
 
 Brief-spezifische Textstrukturen
