@@ -99,7 +99,7 @@ Absender Name, Ort und Datum; Empfänger Name und Ort:
    </correspAction> […]
 </correspDesc>
 ```
-ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1234") sowie im Dokument enthaltene Antwortbriefe (z.B. angeklebter Brief), die über den Status von Annotationen hinausgehen 
+ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z.B. angeklebter Brief), die über den Status von Annotationen hinausgehen 
 
 `<note>Dokument enthält den Antwortbrief von Arnold Schönberg an F. M. Geidel, 6. Juni 1914 (ASCC 23855)</note>`
 
@@ -125,5 +125,6 @@ Die Transkription umfasst:
 das Manuskript des Verfassers/der Verfasser
 Korrekturen und Annotationen von Verfasser, Empfänger und in die Korrespondenz involvierten Dritten
 Vordrucke von Briefköpfen, Formularen und Stempel
+Nicht berücksichtigt werden archivarische und postalische Zusätze sowie Eingangs-/Beantwortet-Stempel
 
 Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Eigentümlichkeiten und Grammatikfehler, Schreibung von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und daraus resultierendem unverhältnismäßigen Aufwand begründet sind, werden vorgenommen. Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
