@@ -4,6 +4,7 @@ Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritisc
  
 Die heterogenen Quellen werden in ein primäres Korpus von Quellen direkten Austauschs (Briefe, Postkarten, Ansichtskarten, Kartenbriefe, Telegramme, Visitenkarten etc.) und ein sekundäres Korpus von anderen Quellen (Rechnungen, Verträge, Werbebroschüren, Konzertprogramme, Kritiken, Notizen, Drittbriefe etc.) gliedert. 
 Die digitale Edition des primären Korpus bietet Digitalisate, diplomatische Transkriptionen und Lesefassungen handschriftlicher Briefe und Typoskripte; das sekundäre Korpus wird in Form von Digitalisaten und emendierten Versionen relevanter Texte zur leichteren Lesbarkeit zur Verfügung gestellt.
+Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von Dritten, die Form und Status eines eigenständigen Schreibens aufweisen, werden als eigener Brief gewertet und behnadelt. 
 
 ### Digitale Methodik allgemein
 [Ediarum generell etc.]
@@ -15,9 +16,9 @@ Die Kodierung von Metadaten, Texten, Kommentaren und Registern basiert auf den i
 
 Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die projektspezifisch für alle Dokumente weitgehend gleich lauten, sowie korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 
-* Das Segment „file description“ `<fileDesc>` beschreibt das elektronische File bibliografisch.
+* Das Segment "file description" `<fileDesc>` beschreibt das elektronische File bibliografisch.
 
-Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum (falls das Schreibdatum unbekannt ist, wird ein erschlossenes Datum angegeben, fehlende Daten werden durch ? ersetzt)
+Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum; ist das Schreibdatum unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch ? ersetzt, ist kein Datum eruierbar, lautet die Angabe "ohne Datum")
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
@@ -55,7 +56,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
        <editor>Katharina Bleier</editor>
 </seriesStmt>
 ```
-„source description“ `<sourceDesc>` dokumentiert die Überlieferung des Texts.
+"source description" `<sourceDesc>` dokumentiert die Überlieferung des Texts.
 Bestandshaltende Institution der edierten Quelle und Signatur laut Briefdatenbank des Arnold Schönberg Center (ASCC); die ASCC-Signatur wird als Identifikator für die digitale Edition übernommen:
 ```
 <msDesc>
@@ -98,7 +99,7 @@ Absender Name, Ort und Datum; Empfänger Name und Ort:
    </correspAction> […]
 </correspDesc>
 ```
-ggf. können Anmerkungen zum Brief eingefügt werden: 
+ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1234") sowie im Dokument enthaltene Antwortbriefe (z.B. angeklebter Brief), die über den Status von Annotationen hinausgehen 
 
 `<note>Dokument enthält den Antwortbrief von Arnold Schönberg an F. M. Geidel, 6. Juni 1914 (ASCC 23855)</note>`
 
