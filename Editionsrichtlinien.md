@@ -160,6 +160,13 @@ Listen und listenartige Textteile werden mit dem Element "list" ausgezeichnet, L
 </list>
 ```
 
+Die Textausrichtung erfolgt standardmäßig linksbündig, Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet
+```
+zentriert: <p rendition="#c">
+rechts: <p rendition="#r">
+links: <p rendition="#l">
+```
+
 
 Brief-spezifische Textstrukturen
 
