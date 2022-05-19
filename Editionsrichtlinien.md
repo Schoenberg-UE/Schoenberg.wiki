@@ -167,6 +167,10 @@ rechts: <p rendition="#r">
 links: <p rendition="#l">
 ```
 
+Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort  (mTop, left, right, mBottom) und Urheber (author, addressee, eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
+Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichntet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
+
+
 
 Brief-spezifische Textstrukturen
 
