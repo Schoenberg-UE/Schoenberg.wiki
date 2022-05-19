@@ -4,7 +4,7 @@ Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritisc
  
 Die heterogenen Quellen werden in ein primäres Korpus von Quellen direkten Austauschs (Briefe, Postkarten, Ansichtskarten, Kartenbriefe, Telegramme, Visitenkarten etc.) und ein sekundäres Korpus von anderen Quellen (Rechnungen, Verträge, Werbebroschüren, Konzertprogramme, Kritiken, Notizen, Drittbriefe etc.) gliedert. 
 Die digitale Edition des primären Korpus bietet Digitalisate, diplomatische Transkriptionen und Lesefassungen handschriftlicher Briefe und Typoskripte; das sekundäre Korpus wird in Form von Digitalisaten und emendierten Versionen relevanter Texte zur leichteren Lesbarkeit zur Verfügung gestellt.
-Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von Dritten, die Form und Status eines eigenständigen Schreibens aufweisen, werden als eigener Brief gewertet und behnadelt. 
+Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von Dritten, die Form und Status eines eigenständigen Schreibens aufweisen, werden als eigener Brief gewertet und behandelt. 
 
 ### Digitale Methodik allgemein
 [Ediarum generell etc.]
@@ -106,8 +106,8 @@ ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, A
 Korrespondenzzusammenhang des Briefes; chronologisch vorhergehender und nachfolgender Brief werden innerhalb der Edition verlinkt:
 ```
 <correspContext>
-         <ref type="next" target="LINK">Brief vom 6. Juni 1914</ref>
-         <ref type="prev" target="LINK">Brief vom 14. Mai 1914</ref>
+         <ref type="next" target="letter.1234">Brief vom 6. Juni 1914</ref>
+         <ref type="prev" target="letter.1232">Brief vom 14. Mai 1914</ref>
 </correspContext>
 ```
 Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf:
