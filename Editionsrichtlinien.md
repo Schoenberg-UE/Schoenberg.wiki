@@ -132,11 +132,4 @@ Post- sowie Eingangs-/Beantwortet-Stempel
 allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
 archivarische Zusätze 
 
-Eintragungen eindeutig archivarischen Charakters von fremder Hand werden weder übertragen noch in der Textkritik nachgewiesen, sondern nur in der textkritischen Einleitung pauschal erwähnt. Ausnahmen können lediglich Vermerke sein, die auf interessante Details der Editionsgeschichte hinweisen.
-Seitenzahlen nur im Einzelfall, bei Fragmenten o.ä.
-Poststempel, Telegrammkartenvordrucke, Werbung, Eingangsstempel und deren Inhalt etc. werden nicht transkribiert
-Sonderzeichen in Telegrammen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
-Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in <figure><p> auf der Bildseite
-Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt.
-
 Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Eigentümlichkeiten und Grammatikfehler, Schreibung von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und daraus resultierendem unverhältnismäßigen Aufwand begründet sind, werden vorgenommen. Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
