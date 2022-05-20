@@ -242,4 +242,5 @@ Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche
 </closer>
 ```
 
-
+Postskriptum
+Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält mindestes einen Absatz. 
