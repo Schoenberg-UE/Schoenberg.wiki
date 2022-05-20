@@ -234,7 +234,7 @@ Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-ty
   <date when="1914-06-06">6./6.1914</date>
 </closer>
 ```
-Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition = „#inline“ versehen. Zeilenumbrüche innerhalb des  ´<closer>` werden mittels `</lb>` codiert.
+Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition = „#inline“ versehen. Zeilenumbrüche innerhalb des  ´<closer>`werden mittels `</lb>` codiert.
 ```
 <closer rendition="#inline">
    <salute>Ich empfehle mich mit bestem Gruß ergebenst</salute>
