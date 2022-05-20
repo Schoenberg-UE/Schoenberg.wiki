@@ -145,9 +145,11 @@ allgemeine Textstrukturen
 
 Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` kodiert wird. Im selten Fall, dass ein Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div>` angefügt werden.
 
-Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "pagebreak"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [facs check]
+Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [facs check]
 
-Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. 
+Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
+`<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
+
 
 Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt wird. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Kodierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
 
@@ -169,6 +171,10 @@ links: <p rendition="#l">
 
 Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort  (mTop, left, right, mBottom) und Urheber (author, addressee, eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
 Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichntet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
+
+[Notenbeispiele, Bilder]
+
+[Digitalisate]
 
 
 
