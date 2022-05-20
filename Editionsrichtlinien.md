@@ -178,9 +178,9 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metama
 
 **Brief-spezifische Textstrukturen**
 
-Briefanfang
-Adressstempel und Briefköpfe  
-Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit erfordern Kompromisse zwischen der Kodierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 75 [??] verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. .h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument kodiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierungsfragen relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreuen Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird.
+Der Briefanfang `<opener>`umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum und Anredeformel.  
+
+Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit erfordern Kompromisse zwischen der Kodierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 75 [??] verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. .h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument kodiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierungsfragen relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
 ``` 
 <stamp sameAS="stamp.17">
     <orgName key="org.1">Universal-Edition· A. G.</orgName><lb/>
@@ -192,6 +192,16 @@ Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind
         </location>
 </stamp>
 ``` 
+Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codiert.
+```
+<address>
+  <addrLine>Sr. Wolgeboren</addrLine>
+  <addrLine>Herrn Kapellmeister</addrLine>
+  <addrLine><persName key="p_3263">Arnold Schönberg</persName>,</addrLine>
+  <addrLine><placeName key="place.2.3">Berlin<placeName/>.</addrLine>
+</address>
+```
+ 
 
-
+<salute> als Begrüßung steht _zwischen _<opener> und dem ersten <p>. Wenn Brieftext ohne Zeilenumbruch an die Anrede anschließt, den ersten Absatz <p> mit dem Attribut @rendition = „#inline“ versehen.
 
