@@ -224,5 +224,22 @@ Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, w
  <salute>Geehrter Herr <rs type="person" key="p_1538">Direktor</rs>,</salute>
  <p rendition="#inline">
 ```
+Briefschluss
+Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-typisches Textstrukturelement ausgezeichnet. Der Briefschluss einhält eine Grußformel, Unterschrift des Verfassers und gegebenenfalls eine Datumszeile, wenn diese im Original am Briefende steht. 
+```
+<closer>
+  <salute>Hochachtungsvoll</salute>
+  <stamp>ppa. <orgName key="org.65">F. M. Geidel</orgName></stamp>
+  <signed><persName key="p_1206">Johannes Geidel</persName></signed>
+  <date when="1914-06-06">6./6.1914</date>
+</closer>
+```
+Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition = „#inline“ versehen. Zeilenumbrüche innerhalb des  ´<closer>` werden mittels `</lb>` codiert.
+```
+<closer rendition="#inline">
+   <salute>Ich empfehle mich mit bestem Gruß ergebenst</salute>
+   <lb/><signed><persName key="p_3263">Arnold Schönberg</persName></signed>
+</closer>
+```
 
 
