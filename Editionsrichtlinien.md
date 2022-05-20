@@ -201,7 +201,19 @@ Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codi
   <addrLine><placeName key="place.2.3">Berlin<placeName/>.</addrLine>
 </address>
 ```
- 
+Ist eine Datumszeile `<dateline>` am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die "dateline" wird standardmäßig rechtsbündig [??!!] angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
+```
+<dateline rendition="#c">
+  <placeName key="place.2.4.1">Halensee</placeName>, <date when="1905-06-15">15.VI.05</date>
+</dateline>
+```
+Die Datumszeile kann ebenfalls Stempel und vorgedruckte Textteile enthalten; in diesem Fall wird die Datumszeile als `<stamp>` codiert, die handschiftliche Einfügung als "segment", das dem Schreiber zugeordnet wird
+```
+<dateline>
+  <stamp>Wien, am <seg hand="#author"><date when="1902-04-16">16. April 1902</date>.</seg> 190</stamp>
+</dateline>
+```
+
 
 <salute> als Begrüßung steht _zwischen _<opener> und dem ersten <p>. Wenn Brieftext ohne Zeilenumbruch an die Anrede anschließt, den ersten Absatz <p> mit dem Attribut @rendition = „#inline“ versehen.
 
