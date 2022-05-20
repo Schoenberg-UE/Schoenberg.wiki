@@ -141,7 +141,7 @@ Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftex
 
 * Textstrukturen
 
-allgemeine Textstrukturen
+**allgemeine Textstrukturen**
 
 Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` kodiert wird. Im selten Fall, dass ein Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div>` angefügt werden.
 
@@ -176,10 +176,9 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metama
 
 [Digitalisate]
 
+**Brief-spezifische Textstrukturen**
 
-
-Brief-spezifische Textstrukturen
-
+Briefanfang
 Adressstempel und Briefköpfe  
 Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit erfordern Kompromisse zwischen der Kodierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 75 [??] verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. .h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument kodiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierungsfragen relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreuen Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird.
 ``` 
