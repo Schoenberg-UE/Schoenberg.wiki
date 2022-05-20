@@ -210,10 +210,19 @@ Ist eine Datumszeile `<dateline>` am Briefanfang vorhanden, wird diese transkrib
 Die Datumszeile kann ebenfalls Stempel und vorgedruckte Textteile enthalten; in diesem Fall wird die Datumszeile als `<stamp>` codiert, die handschiftliche Einfügung als "segment", das dem Schreiber zugeordnet wird
 ```
 <dateline>
-  <stamp>Wien, am <seg hand="#author"><date when="1902-04-16">16. April 1902</date>.</seg> 190</stamp>
+  <stamp>Wien, am <seg hand="#author"><date when="1902-04-16">16. April 1902</date>.</seg></stamp>
 </dateline>
 ```
+Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, wird in dieser Edition jedoch zwischen der Brieferöffnung und dem ersten Textabsatz eingefügt, um den unterschiedlichen Formatierungen als vom Haupttext abgesetzte Anrede bzw. in die erste Zeile integrierte Floskel (@rendition="inline") gerecht zu werden.
+```
+</opener>
+  <salute>Lieber Herr <persName key="p_3263">Schönberg</persName></salute>
+  <p>
+```
+```
+</opener>
+ <salute>Geehrter Herr <rs type="person" key="p_1538">Direktor</rs>,</salute>
+ <p rendition="#inline">
+```
 
-
-<salute> als Begrüßung steht _zwischen _<opener> und dem ersten <p>. Wenn Brieftext ohne Zeilenumbruch an die Anrede anschließt, den ersten Absatz <p> mit dem Attribut @rendition = „#inline“ versehen.
 
