@@ -293,4 +293,13 @@ Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und 
 ```
 Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. 
 
+**Textauszeichnung durch Herausgeber**
+
+Unlesbarer Text  
+Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen angegeben werden soll.  
+Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>`
+Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>`
+
+Unsichere Lesart
+<unclear reason="illegible|covered" cert="high|medium|low|unkown"> [ediarum.Base]
 
