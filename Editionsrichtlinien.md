@@ -299,7 +299,11 @@ Unlesbarer Text
 Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen angegeben werden soll.  
 Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>`
 Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>`
+Herausgeberergänzungen werden mit `<supplied>` Angabe der Wahrscheinlichkeit des Zutreffens mit "certainty" @cert="high|low" codiert. 
+`<salute>Sehr geehrt<supplied cert="high">er</supplied> Herr,</salute>`
 
 Unsichere Lesart
-<unclear reason="illegible|covered" cert="high|medium|low|unkown"> [ediarum.Base]
+`<unclear reason="illegible|covered" cert="high|medium|low|unkown">` [gap/supplied/unclear scheint mich noch nicht ganz eindeutig definiert]
+
+
 
