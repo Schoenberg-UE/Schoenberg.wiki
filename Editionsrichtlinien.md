@@ -150,7 +150,6 @@ Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "p
 Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
 
-
 Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt wird. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Kodierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
 
 Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über das Attribut @rendition="simple|bulleted|numbered"
@@ -249,7 +248,7 @@ Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält
 
 **Hervorhebungen**
 
-Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` kodiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen kodiert und angezeigt.
+Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` kodiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen kodiert und angezeigt. Unterstreichungen von Unterschriften werden nicht kodiert.
 
 Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position [beidseitig durch Kombination der beiden Werte?] kodiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:  
 Anstreichung links am Rand: `<p rendition="#ll">`
@@ -269,3 +268,26 @@ Fett: `<hi rendition="#b">` [verwenden wir das?]
 kursiv: `<hi rendition="#i">` [verwenden wir das?]
 
 Eine Kombination mehrere Werte kann ebenfalls erfolgen z.B.: `<hi rendition="#sup #u">`
+
+**Tilgung und Hinzufügungen**
+
+Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Autorkorrekturen und können durch das Attribut @hand="addressee|p_123|unknow" zeitgenössischen Bearbeitern zugeordnet werden.
+Tilgung durch Streichung: `<del rendition="#s">`
+Tilgung durch Überschreibung: `<del rendition="#ow">` 
+Tilgung durch Radieren: `<del rendition="#erased">` [kommt das vor?]  
+Hinzufügungen  
+Über der Zeile: `<add place="superlinear">`
+Unter der Zeile: `<add place="sublinear">`
+Innerhalb der Zeile: `<add place="intralinear">` 
+Rechts der Zeile: `<add place="right">`
+Links der Zeile: `<add place="left">`
+Über den ursprünglichen Text: `<add place="across">`
+
+Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und "addition" in einem "substitution"-Element zusammengefasst:
+```
+<subst>
+  <del rendition="#s">das</del> 
+  <add place="superlinear">etwas</add>
+</subst>
+```
+
