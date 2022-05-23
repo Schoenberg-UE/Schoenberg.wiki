@@ -251,26 +251,21 @@ Hervorhebungen
 
 Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` kodiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen kodiert und angezeigt.
 
-Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position [beidseitig?] kodiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:  
+Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position [beidseitig durch Kombination der beiden Werte?] kodiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:  
 Anstreichung links am Rand: `<p rendition="#ll">`
 Anstreichung rechts am Rand: `<p rendition="#rl">`
 Doppelte Anstreichung links am Rand: `<p rendition="#lll">`
 Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">`  
 Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: <hi rendition="#mMM> [??]
 
-Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` kodiert werden.
+Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen kodiert werden.
 
-Fett: <hi rendition="#b"> [haben wir das?]
+gesperrter Text: `<hi rendition="#g">`
 
+hochgestellt: `<hi rendition="#sup>`
 
+Fett: `<hi rendition="#b">` [verwenden wir das?]
 
+kursiv: `<hi rendition="#i">` [verwenden wir das?]
 
-
-kursiv: <hi rendition="#i"> [ediarum.Base]
-
-gesperrt: <hi rendition="#g"> [ediarum.Base]
-
-hochgestellt: <hi rendition="#sup> [ediarum.Base]
-
-
-Kombination mehrere Werte z.B.: <hi rendition="#sup #u">
+Eine Kombination mehrere Werte kann ebenfalls erfolgen z.B.: `<hi rendition="#sup #u">`
