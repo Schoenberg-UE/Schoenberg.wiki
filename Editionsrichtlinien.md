@@ -48,7 +48,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
                     Kunst Wien</publisher>
     <availability>
        <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"
-                        >Attribution-ShareAlike 4.0 International (CC BY-NC-SA) 4.0)</licence>
+                        >Attribution-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
     </availability>
 </publicationStmt>
 <seriesStmt>
@@ -153,7 +153,7 @@ Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch ve
 
 Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt wird. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Kodierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
 
-Listen und listenartige Textteile werden mit dem Element "list" ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über @rendition="simple|bulleted|numbered"
+Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über das Attribut @rendition="simple|bulleted|numbered"
 ```
 <list rendition="simple">
   <item>I. 6 Klavierstücke</item>
@@ -169,7 +169,7 @@ rechts: <p rendition="#r">
 links: <p rendition="#l">
 ```
 
-Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort  (mTop, left, right, mBottom) und Urheber (author, addressee, eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
+Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort (Attribut place="mTop|left|right|mBottom") und Urheber (@hand="author|addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
 Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichntet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
 
 [Notenbeispiele, Bilder]
@@ -180,7 +180,7 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metama
 
 Der Briefanfang `<opener>`umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum und Anredeformel.  
 
-Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit erfordern Kompromisse zwischen der Kodierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 75 [??] verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. .h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument kodiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierungsfragen relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
+Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Kodierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 75 [??] verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument kodiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
 ``` 
 <stamp sameAS="stamp.17">
     <orgName key="org.1">Universal-Edition· A. G.</orgName><lb/>
@@ -201,13 +201,13 @@ Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codi
   <addrLine><placeName key="place.2.3">Berlin<placeName/>.</addrLine>
 </address>
 ```
-Ist eine Datumszeile `<dateline>` am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die "dateline" wird standardmäßig rechtsbündig [??!!] angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
+Ist eine Datumszeile `<dateline>` am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die `<dateline>` wird standardmäßig rechtsbündig [??!!] angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
 ```
 <dateline rendition="#c">
   <placeName key="place.2.4.1">Halensee</placeName>, <date when="1905-06-15">15.VI.05</date>
 </dateline>
 ```
-Die Datumszeile kann ebenfalls Stempel und vorgedruckte Textteile enthalten; in diesem Fall wird die Datumszeile als `<stamp>` codiert, die handschiftliche Einfügung als "segment", das dem Schreiber zugeordnet wird
+Die Datumszeile kann ebenfalls Stempel und vorgedruckte Textteile enthalten; in diesem Fall wird die Datumszeile als `<stamp>` codiert, die handschriftliche Einfügung als "segment", das dem Schreiber zugeordnet wird
 ```
 <dateline>
   <stamp>Wien, am <seg hand="#author"><date when="1902-04-16">16. April 1902</date>.</seg></stamp>
@@ -234,7 +234,7 @@ Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-ty
   <date when="1914-06-06">6./6.1914</date>
 </closer>
 ```
-Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition = „#inline“ versehen. Zeilenumbrüche innerhalb des  ´<closer>`werden mittels `</lb>` codiert.
+Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition=„#inline“ versehen. Zeilenumbrüche innerhalb des  ´<closer>`werden mittels `</lb>` codiert.
 ```
 <closer rendition="#inline">
    <salute>Ich empfehle mich mit bestem Gruß ergebenst</salute>
