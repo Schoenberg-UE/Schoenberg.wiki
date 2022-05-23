@@ -351,4 +351,11 @@ Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten
      <reg type="show">Bei den</reg>
 </choice> 
 ```
-
+Korrektur
+Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Leseverständnis notwendig erscheint. Innerhalb des `<choice>`-Elementes wird die falsche Schreibweise mit `<sic>`, die korrigierte mit `<corr>` ausgezeichnet [verwenden wir cert?]
+```
+<choice>
+   <sic>to</sic>
+   <corr>too</corr>
+</choice>
+```
