@@ -291,4 +291,6 @@ Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und 
   <add place="superlinear">etwas</add>
 </subst>
 ```
+Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. 
+
 
