@@ -272,9 +272,10 @@ Eine Kombination mehrere Werte kann ebenfalls erfolgen z.B.: `<hi rendition="#su
 **Tilgung und Hinzufügungen**
 
 Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Autorkorrekturen und können durch das Attribut @hand="addressee|p_123|unknow" zeitgenössischen Bearbeitern zugeordnet werden.  
-Tilgung durch Streichung: `<del rendition="#s">`  
-Tilgung durch Überschreibung: `<del rendition="#ow">`  
-Tilgung durch Radieren: `<del rendition="#erased">` [kommt das vor?]    
+Tilgung  
+durch Streichung: `<del rendition="#s">`  
+durch Überschreibung: `<del rendition="#ow">`  
+durch Radieren: `<del rendition="#erased">` [kommt das vor?]    
 Hinzufügungen    
 Über der Zeile: `<add place="superlinear">`  
 Unter der Zeile: `<add place="sublinear">`  
