@@ -344,10 +344,10 @@ Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus G
 </choice>
 ```
 
-Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen kann. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen substituierten Wörter werden angezeigt.
+Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen kann. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen (Unicode &#12291;) substituierten Wörter werden angezeigt.
 ```
 <choice>
-     <orig>&#12291;</orig>
+     <orig>&#12291; &#12291;</orig>
      <reg type="show">Bei den</reg>
 </choice> 
 ```
