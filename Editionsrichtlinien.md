@@ -10,9 +10,9 @@ Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von 
 [Ediarum generell etc.]
 
 
-Die Kodierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Kodierungen, die für die vorliegende Korrespondenz adaptiert und erweitert wurden.
+Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Codierungen, die für die vorliegende Korrespondenz adaptiert und erweitert wurden.
 
-### Kodierung von Metadaten
+### Codierung von Metadaten
 
 Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die projektspezifisch für alle Dokumente weitgehend gleich lauten, sowie korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 
@@ -86,7 +86,7 @@ Drucknachweis durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliogr
 * Das Segment „profile description“ enthält korrespondenz-spezifische Metadaten.
 
 Absender Name, Ort und Datum; Empfänger Name und Ort:  
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen kodiert.
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert.
 ```
 <correspDesc>
    <correspAction type="sent">
@@ -124,7 +124,7 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, 
 ```
 [revisionDesc]
 
-### Textübertragung, Kodierung und Textdarstellung
+### Textübertragung, Codierung und Textdarstellung
 
 Die Transkription umfasst:  
 das Manuskript des Verfassers/der Verfasser  
@@ -143,14 +143,14 @@ Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftex
 
 **allgemeine Textstrukturen**
 
-Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` kodiert wird. Im selten Fall, dass ein Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div>` angefügt werden.
+Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im selten Fall, dass ein Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div>` angefügt werden.
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [facs check]
 
 Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
 
-Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt wird. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Kodierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
+Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt wird. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Codierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
 
 Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über das Attribut @rendition="simple|bulleted|numbered"
 ```
@@ -179,7 +179,7 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metama
 
 Der Briefanfang `<opener>`umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum und Anredeformel.  
 
-Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Kodierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 75 [??] verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument kodiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
+Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 75 [??] verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
 ``` 
 <stamp sameAS="stamp.17">
     <orgName key="org.1">Universal-Edition· A. G.</orgName><lb/>
@@ -248,16 +248,16 @@ Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält
 
 **Hervorhebungen**
 
-Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` kodiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen kodiert und angezeigt. Unterstreichungen von Unterschriften werden nicht kodiert.
+Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen codiert und angezeigt. Unterstreichungen von Unterschriften werden nicht codiert.
 
-Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position [beidseitig durch Kombination der beiden Werte?] kodiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:  
+Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position [beidseitig durch Kombination der beiden Werte?] codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:  
 Anstreichung links am Rand: `<p rendition="#ll">`
 Anstreichung rechts am Rand: `<p rendition="#rl">`
 Doppelte Anstreichung links am Rand: `<p rendition="#lll">`
 Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">`  
 Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: `<hi rendition="#mMM>` [??]
 
-Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen kodiert werden.
+Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen codiert werden.
 
 gesperrter Text: `<hi rendition="#g">`
 
@@ -311,6 +311,8 @@ Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit
  
 Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen und Symbole mit Abstand ("d. h.")
 
+Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert [das sollten wir vielleicht ändern, siehe BASE]
+
 Textauszeichnungen
 
 Unlesbarer Text    
@@ -321,7 +323,32 @@ Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegib
 Unsichere Lesart  
 `<unclear reason="illegible|covered" cert="high|medium|low|unkown">` 
 
-Herausgeberergänzungen werden mit `<supplied>` unter Angabe der Wahrscheinlichkeit des Zutreffens mit "certainty" @cert="high|low" codiert. 
+Herausgeberergänzungen von fehlenden Wörtern oder Buchstaben werden mit `<supplied>` unter Angabe der Wahrscheinlichkeit des Zutreffens mit "certainty" @cert="high|low" codiert und in eckigen Klammern angezeigt. Fehlende Satzzeichen werden nur ausnahmsweise ergänzt, wenn durch das Fehlen Lesefluss oder Textverständnis gestört werden.
 `<salute>Sehr geehrt<supplied cert="high">er</supplied> Herr,</salute>` [gap/supplied/unclear scheint mich noch nicht ganz eindeutig definiert]
 
+Abkürzungen  
+Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-Elements als "abbreviation" codiert, die Auflösung als "expansion". In der Transkription wird die originale Schreibweise angezeigt, die Auflösung erscheint als textkritische Anmerkung.
+```
+<choice>
+     <abbr>P.T.</abbr>
+     <expan>pleno titulo</expan>
+</choice>
+```
+Normalisierung
+
+Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus Gründen der technischen Weiterverarbeitung mit der normalisierten Instrumentenbezeichnungen codiert. Diese werden in der Webansicht nicht angezeigt. Die Codierung unterscheidet zwischen originaler Schreibweise und "regularization". 
+```
+<choice>
+  <orig>Clar.</orig>
+  <reg>Klarinette</reg>
+</choice>
+```
+
+Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen kann. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen substituierten Wörter werden angezeigt.
+```
+<choice>
+     <orig>&#12291;</orig>
+     <reg type="show">Bei den</reg>
+</choice> 
+```
 
