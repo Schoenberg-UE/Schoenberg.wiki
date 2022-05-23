@@ -271,17 +271,17 @@ Eine Kombination mehrere Werte kann ebenfalls erfolgen z.B.: `<hi rendition="#su
 
 **Tilgung und Hinzufügungen**
 
-Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Autorkorrekturen und können durch das Attribut @hand="addressee|p_123|unknow" zeitgenössischen Bearbeitern zugeordnet werden.
-Tilgung durch Streichung: `<del rendition="#s">`
-Tilgung durch Überschreibung: `<del rendition="#ow">` 
-Tilgung durch Radieren: `<del rendition="#erased">` [kommt das vor?]  
-Hinzufügungen  
-Über der Zeile: `<add place="superlinear">`
-Unter der Zeile: `<add place="sublinear">`
-Innerhalb der Zeile: `<add place="intralinear">` 
-Rechts der Zeile: `<add place="right">`
-Links der Zeile: `<add place="left">`
-Über den ursprünglichen Text: `<add place="across">`
+Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Autorkorrekturen und können durch das Attribut @hand="addressee|p_123|unknow" zeitgenössischen Bearbeitern zugeordnet werden.  
+Tilgung durch Streichung: `<del rendition="#s">`  
+Tilgung durch Überschreibung: `<del rendition="#ow">`  
+Tilgung durch Radieren: `<del rendition="#erased">` [kommt das vor?]    
+Hinzufügungen    
+Über der Zeile: `<add place="superlinear">`  
+Unter der Zeile: `<add place="sublinear">`  
+Innerhalb der Zeile: `<add place="intralinear">`   
+Rechts der Zeile: `<add place="right">` 
+Links der Zeile: `<add place="left">`  
+Über den ursprünglichen Text: `<add place="across">`  
 
 Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und "addition" in einem "substitution"-Element zusammengefasst:
 ```
