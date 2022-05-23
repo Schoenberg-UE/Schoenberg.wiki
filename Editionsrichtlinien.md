@@ -299,7 +299,7 @@ Stillschweigende Vereinheitlichungen
 
 Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben.
  
-Bindestrich (Minus) und Gedankenstrich (&#8211) werden unabhängig von originaler Abstand- und Zeichenlänge normalisiert.
+Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von originaler Abstand- und Zeichenlänge normalisiert.
 
 Geminationsstriche über m und n werden aufgelöst, Umlaut-Striche bzw. -Punkte über ü, ö und ä werden im Zweifelsfall an den Sprachgebrauch angepasst bzw. ergänzt.
 
