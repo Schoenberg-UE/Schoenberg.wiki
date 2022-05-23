@@ -303,7 +303,7 @@ Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von origin
 
 Geminationsstriche über m und n werden aufgelöst, Umlaut-Striche bzw. -Punkte über ü, ö und ä werden im Zweifelsfall an den Sprachgebrauch angepasst bzw. ergänzt.
 
-Als Anführungsstiche werden unabhängig von der Erscheinungsform im Original immer deutsche typographische verwendet. (Unicode &#8222 und &#8220)
+Als Anführungsstiche werden unabhängig von der Erscheinungsform im Original immer deutsche typographische verwendet (`&#8222;` und `&#8220;`).
 
 Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit wird die an anderer Stelle vom Schreiber bevorzugte, sofern eine solche nicht eindeutig feststellbar ist, die orthographisch korrekte Variante verwendet.
 
@@ -344,7 +344,7 @@ Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus G
 </choice>
 ```
 
-Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen kann. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen (Unicode &#12291;) substituierten Wörter werden angezeigt.
+Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen kann. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen (`&#12291;`) substituierten Wörter werden angezeigt.
 ```
 <choice>
      <orig>&#12291; &#12291;</orig>
