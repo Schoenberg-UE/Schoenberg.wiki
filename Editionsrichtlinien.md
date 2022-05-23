@@ -280,7 +280,7 @@ Hinzufügungen
 Über der Zeile: `<add place="superlinear">`  
 Unter der Zeile: `<add place="sublinear">`  
 Innerhalb der Zeile: `<add place="intralinear">`   
-Rechts der Zeile: `<add place="right">` 
+Rechts der Zeile: `<add place="right">`   
 Links der Zeile: `<add place="left">`  
 Über den ursprünglichen Text: `<add place="across">`  
 
