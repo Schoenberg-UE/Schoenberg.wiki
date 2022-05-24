@@ -396,7 +396,7 @@ In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die
 
 **Orte** 
  
-Das Ortsregister folgt einer hierarchischen Baumstruktur, welche die Zuordnung eines geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position in der Baumstruktur ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name `<placeName>`, Daten der geographischen Länge und Breite sowie einem Normdatenlink codiert.
+Das Ortsregister folgt einer hierarchischen Baumstruktur, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position in der Baumstruktur ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink codiert.
  ```
 <place xml:id="place.2.4" type="settlement">
             <placeName type="reg">Berlin-Wilmersdorf</placeName>
