@@ -132,7 +132,8 @@ Korrekturen und Annotationen von Verfasser, Empfänger und in die Korrespondenz 
 Vordrucke von Briefköpfen, korrespondenzspezifischen Formularen und Stempel  
 Bildunterschriften auf Ansichtskarten
 
-Nicht berücksichtigt werden:  
+Nicht berücksichtigt werden: 
+autographe Seitenzahlen 
 Post- sowie Eingangs-/Beantwortet-Stempel  
 allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
 archivarische Zusätze 
@@ -143,7 +144,7 @@ Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftex
 
 **allgemeine Textstrukturen**
 
-Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im selten Fall, dass ein Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div>` angefügt werden.
+Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im selten Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt für persönliche Nachrichten, die von UE-Mitarbeitern an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine in sich geschlossene Briefstruktur aufweisen.
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [facs check]
 
@@ -271,7 +272,7 @@ Eine Kombination mehrere Werte kann ebenfalls erfolgen z.B.: `<hi rendition="#su
 
 **Tilgung und Hinzufügungen**
 
-Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Autorkorrekturen und können durch das Attribut @hand="addressee|p_123|unknow" zeitgenössischen Bearbeitern zugeordnet werden.  
+Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den Autor und können durch das Attribut @hand="addressee|p_123|unknow" zeitgenössischen Bearbeitern zugeordnet werden.  
 Tilgung  
 durch Streichung: `<del rendition="#s">`  
 durch Überschreibung: `<del rendition="#ow">`  
