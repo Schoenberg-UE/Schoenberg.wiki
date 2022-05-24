@@ -309,14 +309,14 @@ Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit
 
 Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe (auch handschriftliche) Korrekturen fehlender Satzzeichen, Zeichenabstände.
  
-Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen und Symbole mit Abstand ("d. h.")
+Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen und Symbole mit Abstand ("d. h."), Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall normiert zu "12.5.1913".
 
 Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert [das sollten wir vielleicht ändern, siehe BASE]
 
 Textauszeichnungen
 
 Unlesbarer Text    
-Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen angegeben werden soll.  
+Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen angegeben werden soll. Die Darstellung erfolgt durch "[...]" und textkritische Anmerkung.
 Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>`
 Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>`
 
