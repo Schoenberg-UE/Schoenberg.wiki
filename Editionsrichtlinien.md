@@ -86,7 +86,7 @@ Drucknachweis durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliogr
 * Das Segment „profile description“ enthält korrespondenz-spezifische Metadaten.
 
 Absender Name, Ort und Datum; Empfänger Name und Ort:  
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert.
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten können sowohl als konkrete Daten mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefähre Zeiträume @notBefore @notAfter definiert werden.
 ```
 <correspDesc>
    <correspAction type="sent">
@@ -360,3 +360,12 @@ Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Lesev
    <corr>too</corr>
 </choice>
 ```
+### Auszeichnung von Textinhalten
+
+Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Orte, musikalische Werke und Schriften sowie Verweise den edierten Schriftstücken und Stellenkommentare
+ 
+Datumsangaben: `<date when="JJJJ-MM-TT" calendar="#Gregorian">` [check]
+
+sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugordnete ID identifiziert: `<persName key="p_1538">Emil Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
+
+### Register
