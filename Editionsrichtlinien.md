@@ -391,37 +391,7 @@ Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" c
 
 ### Register
 
-In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
-
-**Personen**
+In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
 
 
-```
-<person xml:id="p_1538">
-                    <idno type="uri">http://d-nb.info/gnd/116755121</idno>
-                    <idno type="uri">https://www.musiklexikon.ac.at/ml/musik_H/Hertzka_Ehepaar.xml</idno>
-                    <persName type="reg"
-                        ><surname>Hertzka</surname><forename>Emil</forename></persName>
-                    <birth><date when="1869-08-03">1869-08-03</date>
-                        <placeName>Pest</placeName></birth>
-                    <death><date when="1932-05-09">1932-05-09</date>
-                        <placeName>Wien</placeName></death>
-                    <occupation><term ref="http://www.wikidata.org/entity/Q222836"
-                            >Musikverleger</term></occupation>
-                    <affiliation key="org.1">Universal-Edition</affiliation>
-                    <note>Studierte Chemie, nebenbei auch Musikwissenschaft und Literatur an der
-                        Universität Wien, musste jedoch das Chemiestudium krankheitshalber aufgeben.
-                        1893 in den Musikverlag von <persName key="p_4066">Josef
-                            Weinberger</persName> eingetreten, wechselte 1901 in die soeben als
-                        Aktiengesellschaft gegründete <orgName key="org.1"
-                            >Universal-Edition</orgName>. Seit 1908 im Verwaltungsrat, wurde er
-                        zugleich offiziell zum geschäftsführenden Direktor des Verlages bestellt.
-                        Unter seiner Leitung führte die <orgName key="org.1">UE</orgName> nicht nur
-                        hochwertige Neuausgaben des klassisch-romantischen Repertoires im Programm,
-                        sondern etablierte sich als führender Verlag für zeitgenössische Musik.
-                        Aufgrund gesundheitlicher Probleme teilte Hertzka sich die Position des
-                        Direktors ab 1931 mit <persName key="p_1750">Alfred Kalmus</persName> und
-                            <persName key="p_4190">Hugo Winter</persName>.</note>
-                </person>
-```
- 
+
