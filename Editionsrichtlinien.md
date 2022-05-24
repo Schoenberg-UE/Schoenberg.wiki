@@ -393,5 +393,3 @@ Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" c
 
 In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
 
-
-
