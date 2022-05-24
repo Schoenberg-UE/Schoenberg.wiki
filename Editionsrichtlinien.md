@@ -393,3 +393,17 @@ Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" c
 
 In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
 
+
+**Orte** 
+ 
+Das Ortsregister folgt einer hierarchischen Baumstruktur, welche die Zuordnung eines geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position in der Baumstruktur ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name `<placeName>`, Daten der geographischen Länge und Breite sowie einem Normdatenlink codiert.
+ ```
+<place xml:id="place.2.4" type="settlement">
+            <placeName type="reg">Berlin-Wilmersdorf</placeName>
+            <placeName type="alt">Deutsch-Wilmersdorf</placeName>
+            <location>
+              <geo>52.4871152, 13.3203298</geo>
+            </location>
+            <idno type="uri">http://sws.geonames.org/2808473</idno>
+```
+
