@@ -362,10 +362,12 @@ Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Lesev
 ```
 ### Auszeichnung von Textinhalten
 
-Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Orte, musikalische Werke und Schriften sowie Verweise den edierten Schriftstücken und Stellenkommentare
+Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Orte, musikalische Werke und Schriften sowie Verweise zwischen den edierten Schriftstücken und Stellenkommentare
  
 Datumsangaben: `<date when="JJJJ-MM-TT" calendar="#Gregorian">` [check]
 
-sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugordnete ID identifiziert: `<persName key="p_1538">Emil Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
+sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
+
+Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs type=[wie?] key="org.178">Verein</rs>` Nennung 
 
 ### Register
