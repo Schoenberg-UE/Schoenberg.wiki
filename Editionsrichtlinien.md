@@ -370,6 +370,6 @@ sämtliche namentlich genannte Personen werden mit `<persName>` codiert und übe
 
 Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs type=[wie?] key="org.178">Verein</rs>` Nennung 
 
-Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird die kleinstmögliche Einheit codiert `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>
+Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird die kleinstmögliche Einheit codiert `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`
 
 ### Register
