@@ -377,6 +377,8 @@ musikalische Werke: `<bibl sameAS="werke.9">Drei Klavierstücke op. 11</bibl>`
 
 Schriften: `<bibl sameAS="schriften.1">Harmonielehre</bibl>`
 
+Diese Auszeichnungsarten werden nicht nur in den Brieftexten, sondern gleichlautend auch in Metadaten, Kommentaren und Registereinträgen verwendet.
+
 **Verweise**  
 [auf anderen Brief, auf Textstelle, auf Kommentar codierung check]
 
@@ -385,5 +387,41 @@ Schriften: `<bibl sameAS="schriften.1">Harmonielehre</bibl>`
 Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der online-Edition liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von links zu anderen verfügbaren Quellen und Datenbanken extensiv genutzt.
 
 Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" codiert, welches zwei Elemente umschließt: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element umgibt den Kommentarinhalt. 
-[Beispiel mit Link und PErs...]
+[Beispiel mit Link und Pers...]
+
 ### Register
+
+In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
+
+**Personen**
+
+
+```
+<person xml:id="p_1538">
+                    <idno type="uri">http://d-nb.info/gnd/116755121</idno>
+                    <idno type="uri">https://www.musiklexikon.ac.at/ml/musik_H/Hertzka_Ehepaar.xml</idno>
+                    <persName type="reg"
+                        ><surname>Hertzka</surname><forename>Emil</forename></persName>
+                    <birth><date when="1869-08-03">1869-08-03</date>
+                        <placeName>Pest</placeName></birth>
+                    <death><date when="1932-05-09">1932-05-09</date>
+                        <placeName>Wien</placeName></death>
+                    <occupation><term ref="http://www.wikidata.org/entity/Q222836"
+                            >Musikverleger</term></occupation>
+                    <affiliation key="org.1">Universal-Edition</affiliation>
+                    <note>Studierte Chemie, nebenbei auch Musikwissenschaft und Literatur an der
+                        Universität Wien, musste jedoch das Chemiestudium krankheitshalber aufgeben.
+                        1893 in den Musikverlag von <persName key="p_4066">Josef
+                            Weinberger</persName> eingetreten, wechselte 1901 in die soeben als
+                        Aktiengesellschaft gegründete <orgName key="org.1"
+                            >Universal-Edition</orgName>. Seit 1908 im Verwaltungsrat, wurde er
+                        zugleich offiziell zum geschäftsführenden Direktor des Verlages bestellt.
+                        Unter seiner Leitung führte die <orgName key="org.1">UE</orgName> nicht nur
+                        hochwertige Neuausgaben des klassisch-romantischen Repertoires im Programm,
+                        sondern etablierte sich als führender Verlag für zeitgenössische Musik.
+                        Aufgrund gesundheitlicher Probleme teilte Hertzka sich die Position des
+                        Direktors ab 1931 mit <persName key="p_1750">Alfred Kalmus</persName> und
+                            <persName key="p_4190">Hugo Winter</persName>.</note>
+                </person>
+```
+ 
