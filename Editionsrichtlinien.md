@@ -366,10 +366,15 @@ Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten,
  
 Datumsangaben: `<date when="JJJJ-MM-TT" calendar="#Gregorian">` [check]
 
+Personen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft  
 sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
 
 Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs type=[wie?] key="org.178">Verein</rs>` Nennung 
 
 Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird die kleinstmögliche Einheit codiert `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`
+
+musikalische Werke: `<bibl sameAS="werke.9">Drei Klavierstücke op. 11</bibl>`
+
+Schriften: `<bibl sameAS="schriften.1">Harmonielehre</bibl>`
 
 ### Register
