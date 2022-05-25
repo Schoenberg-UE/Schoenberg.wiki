@@ -407,7 +407,7 @@ Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und
   <placeName key="place.2.20.8">Leipzig, Karlstr. 10</placeName>
   <placeName key="place.9.11.6.24">Wien, Innere Stadt (I.), Karlsplatz 6</placeName> [...]
  </location>
- <note>Information zur UE</note> 
+ <note>[Information zur UE]</note> 
 </org>
 ```
 **Orte** 
@@ -422,4 +422,21 @@ Das Ortsregister weist eine hierarchische Baumstruktur auf, welche die Zuordnung
             </location>
             <idno type="uri">http://sws.geonames.org/2808473</idno>
 ```
+**Schriften**
 
+Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und [ergänzen laut Definition] hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis ([Krones 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. [check]
+```
+<bibl xml:id="schriften.1">
+  <author role="text">
+    <persName key="p_d1e70491">
+      <surname>Schönberg</surname>
+      <forename>Arnold</forename>
+    </persName>
+  </author>
+  <title>Harmonielehre</title>
+  <idno>ASSV 2.1.1.</idno>
+  <note><date when="1911">1911</date>
+    <bibl>VORABDRUCK des Kapitels "Über Oktaven- und Quintenparallelen" in: Die Musik 10, Nr. 2, zweites Oktoberheft 1910/1911), S. 96-105.</bibl>
+    <bibl>VORABDRUCK einer Textauswahl aus dem Kapitel "Über Oktaven- und Quintparallelen" [übersetzt von Wassily Kandinsky] im Katalog zur                         Internationalen Kunstausstellung "Salon 2" in Odessa (1910/1911), S. 16–18.</bibl> [...]
+  </note>                      
+```
