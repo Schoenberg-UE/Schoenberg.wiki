@@ -25,6 +25,7 @@ Erwartung op. 2/1 (UA), Schenk mir deinen goldenen Kamm op. 2/2 (UA)</p>
 
 
 ggf. Programm verlinken
+[Frage: wenn dasselbe Konzertprogramm an mehreren Daten wiederholt wird, wäre es wohl sinnvoll, das Programm nur 1mal wiederzugeben, oder?]
 
 ### Material
 
