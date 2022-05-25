@@ -393,10 +393,26 @@ Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" c
 
 In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
 
+**Organisationen**
 
+Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften. Jeder `<org>`-Eintrag wird mit einer @xml:id spezifiziert sowie mit einem Attribut @type versehen, welches die jeweilige Organisation als "ensemble", "theatre", "publisher", "agency", "association", "education", "business", "journal", "collectingsociety" und "other" definiert. Die Codierung sieht die Einbindung von Normdatenlinks, drei verschiedene Namenstypen, Standort(e) gemäß Ortsregister sowie ein `<note>`-Element für frei formulierte Angaben zur Organisation vor. Letztere werden optional nur für wesentliche Organisationen und für die Korrespondenz relevante Sachverhalte bereitgestellt.
+
+```
+<org xml:id="org.1" type="publisher">
+ <idno type="uri">http://d-nb.info/gnd/2045143-X</idno>
+ <orgName type="reg">Universal-Edition</orgName>
+ <orgName type="alt">Universal Edition</orgName>
+ <orgName type="acronym">UE</orgName>
+ <location>
+  <placeName key="place.2.20.8">Leipzig, Karlstr. 10</placeName>
+  <placeName key="place.9.11.6.24">Wien, Innere Stadt (I.), Karlsplatz 6</placeName> [...]
+ </location>
+ <note>Information zur UE</note> 
+</org>
+```
 **Orte** 
  
-Das Ortsregister folgt einer hierarchischen Baumstruktur, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position in der Baumstruktur ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink codiert.
+Das Ortsregister weist eine hierarchische Baumstruktur auf, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position in der Baumstruktur ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink codiert.
  ```
 <place xml:id="place.2.4" type="settlement">
             <placeName type="reg">Berlin-Wilmersdorf</placeName>
