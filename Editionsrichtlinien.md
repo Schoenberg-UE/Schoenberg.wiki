@@ -446,7 +446,37 @@ Das Ortsregister weist eine hierarchische Baumstruktur auf, welche die Zuordnung
 
 **Musikalische Werke**
 
-Das Register musikalischer Werke differenziert prinzipiell zwei Arten von Einträgen für Originalwerke und BEarbeitungen vor
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autoren wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird als Text inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des [Arnold Schönberg Werkverzeichnis?] ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird eine "reference" `<ref type="partOf" target="#werke.13"/>` zu verwandten Einträgen erstellt. Es folgen Entstehungsdatum bzw. -zeitraum sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben  `<bibl type="print">`.
+
+```
+<author role="composition">
+  <persName key="p_3263">
+    <surname>Schönberg</surname>
+    <forename>Arnold</forename>
+  </persName>
+</author>
+<author role="text">
+  <persName key="p_1228">
+    <surname>Giraud</surname>
+    <forename>Albert</forename>
+  </persName>
+</author>
+<author role="translation">
+  <persName key="p_1465">
+    <surname>Hartleben</surname>
+    <forename>Otto Erich</forename>
+  </persName>
+</author>
+<author role="arrangement">[ ]</author>
+<title>Pierrot lunaire. Dreimal sieben Gedichte aus Albert Girauds „Lieder des Pierrot Lunaire“ op. 21</title>
+<idno>ASW 21</idno>
+<ref type="partOf" target="#werke.xx"/>
+<date from="1912-03-12" to="1912-07-24"/> [nur code?]
+<note>
+  <bibl type="print">Originaldruck. Große Partitur. Universal-Edition Wien-Leipzig, U. E. 5334</bibl>
+   [...]                     
+</note>
+``` 
 
 **Schriften**
 
