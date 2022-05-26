@@ -395,10 +395,11 @@ In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die
 
 **Personen**
 
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel).  
 ```
 <person xml:id="p_1538">
   <idno type="uri">http://d-nb.info/gnd/116755121</idno>
-  <idno type="uri">https://www.musiklexikon.ac.at/ml/musik_H/Hertzka_Ehepaar.xml</idno>
+  <idno type="uri">https://musiklexikon.ac.at/0xc1aa5576_0x00025509</idno>
   <persName type="reg><surname>Hertzka</surname><forename>Emil</forename></persName>
   <persName type="alt" subtype="birthname">[   ]</persName>
   <persName type="alt" subtype="pseudonym">[   ]</persName>
@@ -410,6 +411,7 @@ In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die
   <occupation><term ref="http://www.wikidata.org/entity/Q222836">Musikverleger</term></occupation>
   <affiliation key="org.1">Universal-Edition</affiliation>
    <note>Studierte Chemie, nebenbei auch Musikwissenschaft und Literatur an der Universität Wien, musste jedoch das Chemiestudium krankheitshalber aufgeben. 1893 in den Musikverlag von <persName key="p_4066">Josef Weinberger</persName> eingetreten, wechselte 1901 in die soeben als Aktiengesellschaft gegründete <orgName key="org.1">Universal-Edition</orgName>. Seit 1908 im Verwaltungsrat, wurde er zugleich offiziell zum geschäftsführenden Direktor des Verlages bestellt. Unter seiner Leitung führte die <orgName key="org.1">UE</orgName> nicht nur hochwertige Neuausgaben des klassisch-romantischen Repertoires im Programm, sondern etablierte sich als führender Verlag für zeitgenössische Musik. Aufgrund gesundheitlicher Probleme teilte Hertzka sich die Position des Direktors ab 1931 mit <persName key="p_1750">Alfred Kalmus</persName> und <persName key="p_4190">Hugo Winter</persName>.</note>
+</person>
 ```
 **Organisationen**
 
@@ -433,12 +435,13 @@ Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und
 Das Ortsregister weist eine hierarchische Baumstruktur auf, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position in der Baumstruktur ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink codiert.
  ```
 <place xml:id="place.2.4" type="settlement">
-            <placeName type="reg">Berlin-Wilmersdorf</placeName>
-            <placeName type="alt">Deutsch-Wilmersdorf</placeName>
-            <location>
-              <geo>52.4871152, 13.3203298</geo>
-            </location>
-            <idno type="uri">http://sws.geonames.org/2808473</idno>
+  <placeName type="reg">Berlin-Wilmersdorf</placeName>
+  <placeName type="alt">Deutsch-Wilmersdorf</placeName>
+  <location>
+  <geo>52.4871152, 13.3203298</geo>
+  </location>
+  <idno type="uri">http://sws.geonames.org/2808473</idno>
+</place>
 ```
 
 **Musikalische Werke**
