@@ -294,9 +294,9 @@ Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und 
 ```
 Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. 
 
-**Textauszeichnung durch Herausgeber**
+*Textauszeichnung durch Herausgeber 
 
-Stillschweigende Vereinheitlichungen
+**Stillschweigende Vereinheitlichungen**
 
 Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben.
  
@@ -314,7 +314,7 @@ Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen 
 
 Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert [das sollten wir vielleicht ändern, siehe BASE]
 
-Textauszeichnungen
+**Textauszeichnungen**
 
 Unlesbarer Text    
 Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen angegeben werden soll. Die Darstellung erfolgt durch "[...]" und textkritische Anmerkung.
