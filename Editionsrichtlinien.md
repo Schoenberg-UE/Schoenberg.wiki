@@ -446,7 +446,7 @@ Das Ortsregister weist eine hierarchische Baumstruktur auf, welche die Zuordnung
 
 **Musikalische Werke**
 
-Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autoren wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird als Text inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des [Arnold Schönberg Werkverzeichnis?] ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird eine "reference" `<ref type="partOf" target="#werke.13"/>` zu verwandten Einträgen erstellt. Es folgen Entstehungsdatum bzw. -zeitraum sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben  `<bibl type="print">`.
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autoren wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird als Text inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des [Arnold Schönberg Werkverzeichnis?] ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird eine "reference" `<ref type="partOf" target="#werke.13"/>` zu verwandten Einträgen erstellt. Es folgen Entstehungsdatum bzw. -zeitraum, Link zum Werkeintrag in Werk- und Quellendatenbank des ASC, sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
 
 ```
 <author role="composition">
@@ -473,10 +473,26 @@ Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen f
 <ref type="partOf" target="#werke.xx"/>
 <date from="1912-03-12" to="1912-07-24"/> [nur code?]
 <note>
+  <bibl><title ref="[url]"/></bibl>
   <bibl type="print">Originaldruck. Große Partitur. Universal-Edition Wien-Leipzig, U. E. 5334</bibl>
    [...]                     
 </note>
 ``` 
+Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitpunkten als Einzelwerke komponierte Lieder zusammengestellt wurden oder Texte mehrerer Dichter vertont wurden, bedarf die Codierung von Liedern einer entsprechenden Anpassung. Im `<note>`-Elements gibt es hierfür einen weiteren Typ "bibliographic citation", versehen mit der Nummer des jeweiligen Liedes in der Sammlung, innerhalb dessen Titel, Entstehungszeit und Textautor des einzelnen Liedes hinterlegt werden. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
+
+```
+<note>
+ <bibl n="1"><title ref="[  ]">Erwartung</title>
+             <date when="1899-08-09">09.08.1899</date> 
+             Text: <persName role="text" key="p_842">Richard Dehmel</persName></bibl>
+ [...]
+ <bibl n="4"><title ref="[  ]">Waldsonne</title>
+             <date when="1900">1900</date> 
+             Text: <persName role="text">Johannes Schlaf</persName></bibl>
+ <bibl type="print">Verlag Dreililien Berlin 1903. Plattennummer 237</bibl>
+ [...]                       
+</note>
+```
 
 **Schriften**
 
