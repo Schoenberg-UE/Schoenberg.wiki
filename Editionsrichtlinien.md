@@ -294,7 +294,7 @@ Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und 
 ```
 Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. 
 
-*Textauszeichnung durch Herausgeber 
+* Textauszeichnung durch Herausgeber 
 
 **Stillschweigende Vereinheitlichungen**
 
