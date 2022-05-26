@@ -395,7 +395,7 @@ In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die
 
 **Personen**
 
-Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel).  
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Codiert werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` 
 ```
 <person xml:id="p_1538">
   <idno type="uri">http://d-nb.info/gnd/116755121</idno>
