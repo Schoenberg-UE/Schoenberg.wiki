@@ -395,7 +395,7 @@ In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die
 
 **Personen**
 
-Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Codiert werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` 
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Codiert werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst ebenfalls möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten, Kurzbiographien jedenfall
 ```
 <person xml:id="p_1538">
   <idno type="uri">http://d-nb.info/gnd/116755121</idno>
@@ -466,3 +466,5 @@ Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und [ergänz
   </note>
 </bibl>                      
 ```
+
+Diese Richtlinien sind Lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/)
