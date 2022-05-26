@@ -395,7 +395,7 @@ In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die
 
 **Personen**
 
-Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Codiert werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst ebenfalls möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten, Kurzbiographien werden jedenfalls nur für ausgewählte Personen bereitgestellt. 
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen können, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Codiert werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst ebenfalls möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten, Kurzbiographien werden jedenfalls nur für ausgewählte Personen bereitgestellt. 
 ```
 <person xml:id="p_1538">
   <idno type="uri">http://d-nb.info/gnd/116755121</idno>
@@ -446,6 +446,7 @@ Das Ortsregister weist eine hierarchische Baumstruktur auf, welche die Zuordnung
 
 **Musikalische Werke**
 
+Das Register musikalischer Werke differenziert prinzipiell zwei Arten von Einträgen für Originalwerke und BEarbeitungen vor
 
 **Schriften**
 
