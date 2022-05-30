@@ -58,7 +58,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 </seriesStmt>
 ```
 "source description" `<sourceDesc>` dokumentiert die Überlieferung des Texts:  
-Bestandshaltende Institution der edierten Quelle und Signatur laut Briefdatenbank des Arnold Schönberg Center (ASCC); die ASCC-Signatur wird als Identifikator für die digitale Edition übernommen:
+Bestandshaltende Institution der edierten Quelle und Signatur laut Briefdatenbank des Arnold Schönberg Center (ASCC); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
 <msDesc>
  <msIdentifier>
