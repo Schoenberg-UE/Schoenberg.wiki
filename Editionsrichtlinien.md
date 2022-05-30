@@ -19,7 +19,7 @@ Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die pr
 * Das Segment "file description" `<fileDesc>` beschreibt das elektronische File bibliografisch.
 
 Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum  
-Ist das Schreibdatum unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch ? ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, mehr als zwei werden unter "und andere" [et. al.?] zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben
+Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, mehr als zwei werden unter "und andere" [et. al.?] zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
