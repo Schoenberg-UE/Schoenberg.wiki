@@ -146,7 +146,7 @@ Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftex
 
 Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im selten Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine in sich geschlossene Briefstruktur aufweisen.
 
-Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [facs check]
+Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [wie genau lautet das?]
 
 Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
@@ -162,7 +162,7 @@ Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet,
 </list>
 ```
 
-Die Textausrichtung erfolgt standardmäßig linksbündig, Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet
+Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datum), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet
 ```
 zentriert: <p rendition="#c">
 rechts: <p rendition="#r">
@@ -180,7 +180,7 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metama
 
 Der Briefanfang `<opener>`umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum und Anredeformel.  
 
-Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 75 [??] verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
+Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre mitunter von den tei-Richtlinien abweichende Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und positioneller Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Schönbergs häufig verwendeten Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält 82 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
 ``` 
 <stamp sameAS="stamp.17">
     <orgName key="org.1">Universal-Edition· A. G.</orgName><lb/>
@@ -213,7 +213,7 @@ Die Datumszeile kann ebenfalls Stempel und vorgedruckte Textteile enthalten; in 
   <stamp>Wien, am <seg hand="#author"><date when="1902-04-16">16. April 1902</date>.</seg></stamp>
 </dateline>
 ```
-Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, wird in dieser Edition jedoch zwischen der Brieferöffnung und dem ersten Textabsatz eingefügt, um den unterschiedlichen Formatierungen als vom Haupttext abgesetzte Anrede bzw. in die erste Zeile integrierte Floskel (@rendition="inline") gerecht zu werden.
+Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, in dieser Edition jedoch zwischen der Brieferöffnung und dem ersten Textabsatz eingefügt, um den unterschiedlichen Formatierungen als vom Haupttext abgesetzte Anrede bzw. in die erste Zeile integrierte Floskel (@rendition="inline") gerecht zu werden.
 ```
 </opener>
   <salute>Lieber Herr <persName key="p_3263">Schönberg</persName></salute>
@@ -249,14 +249,14 @@ Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält
 
 **Hervorhebungen**
 
-Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen codiert und angezeigt. Unterstreichungen von Unterschriften werden nicht codiert.
+Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription ganz unterstrichen, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen codiert und angezeigt. Unterstreichungen von Unterschriften werden nicht codiert.
 
-Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position [beidseitig durch Kombination der beiden Werte?] codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:  
+Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:  
 Anstreichung links am Rand: `<p rendition="#ll">`
 Anstreichung rechts am Rand: `<p rendition="#rl">`
 Doppelte Anstreichung links am Rand: `<p rendition="#lll">`
 Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">`  
-Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: `<hi rendition="#ll>`
+Beidseitige Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: `<hi rendition="#ll #rl>`
 
 Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen codiert werden.
 
@@ -312,12 +312,12 @@ Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit
  
 Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen und Symbole mit Abstand ("d. h."), Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall normiert zu "12.5.1913".
 
-Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert [das sollten wir vielleicht ändern, siehe BASE]
+Wortwiederholungen am Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert.
 
 **Textauszeichnungen**
 
 Unlesbarer Text    
-Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen angegeben werden soll. Die Darstellung erfolgt durch "[...]" und textkritische Anmerkung.
+Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen/Wörter angegeben werden soll. Die Darstellung erfolgt durch "[...]" und textkritische Anmerkung.
 Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>`
 Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>`
 
@@ -325,7 +325,7 @@ Unsichere Lesart
 `<unclear reason="illegible|covered" cert="high|medium|low|unkown">` 
 
 Herausgeberergänzungen von fehlenden Wörtern oder Buchstaben werden mit `<supplied>` unter Angabe der Wahrscheinlichkeit des Zutreffens mit "certainty" @cert="high|low" codiert und in eckigen Klammern angezeigt. Fehlende Satzzeichen werden nur ausnahmsweise ergänzt, wenn durch das Fehlen Lesefluss oder Textverständnis gestört werden.
-`<salute>Sehr geehrt<supplied cert="high">er</supplied> Herr,</salute>` [gap/supplied/unclear scheint mich noch nicht ganz eindeutig definiert]
+`<salute>Sehr geehrt<supplied cert="high">er</supplied> Herr,</salute>`
 
 Abkürzungen  
 Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-Elements als "abbreviation" codiert, die Auflösung als "expansion". In der Transkription wird die originale Schreibweise angezeigt, die Auflösung erscheint als textkritische Anmerkung.
@@ -345,7 +345,7 @@ Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus G
 </choice>
 ```
 
-Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen kann. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen (`&#12291;`) substituierten Wörter werden angezeigt.
+Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen kann. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen (`&#12291;`) substituierten Wörter werden in eckigen Klammern angezeigt.
 ```
 <choice>
      <orig>&#12291; &#12291;</orig>
@@ -353,34 +353,38 @@ Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten
 </choice> 
 ```
 Korrektur
-Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Leseverständnis notwendig erscheint. Innerhalb des `<choice>`-Elementes wird die falsche Schreibweise mit `<sic>`, die korrigierte mit `<corr>` ausgezeichnet [verwenden wir cert?]
+Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Leseverständnis notwendig erscheint. Innerhalb des `<choice>`-Elementes wird die falsche Schreibweise mit `<sic>`, die korrigierte mit `<corr cert="high|medium|low">` ausgezeichnet.
 ```
 <choice>
    <sic>to</sic>
-   <corr>too</corr>
+   <corr cert="high">too</corr>
 </choice>
 ```
 ### Auszeichnung von Textinhalten
 
-Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Orte, musikalische Werke und Schriften sowie Verweise und Kommentare
+Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften sowie Verweise und Kommentare
  
-Datumsangaben: `<date when="JJJJ-MM-TT" calendar="#Gregorian">` [check]
+Datumsangaben: `<date when="JJJJ-MM-TT">`
 
-Personen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft  
-sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
+Personen, Organisationen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft  
+Sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
 
-Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs type=[wie?] key="org.178">Verein</rs>` Nennung 
+Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs
+                        type="org" key="org.178">Verein</rs>` Nennung 
 
-Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird die kleinstmögliche Einheit codiert `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`
+Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird nicht jeder Adressbestandteil codiert, sondern die jeweils die kleinstmögliche Einheit `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`
 
 musikalische Werke: `<bibl sameAS="werke.9">Drei Klavierstücke op. 11</bibl>`
 
 Schriften: `<bibl sameAS="schriften.1">Harmonielehre</bibl>`
 
-Diese Auszeichnungsarten werden nicht nur in den Brieftexten, sondern gleichlautend auch in Metadaten, Kommentaren und Registereinträgen verwendet.
+Diese Auszeichnungsarten werden nicht nur innerhalb der Brieftexte, sondern gleichlautend auch in Metadaten, Kommentaren und Registereinträgen verwendet.
 
 **Verweise**  
-[auf anderen Brief, auf Textstelle, auf Kommentar codierung check]
+Im Brieftext genannte Schreiben werden verlinkt `<ref target="letter.21762">Ihr gesch. Schreibens vom 30. d.</ref>`, es können aber auch Verweise auf konkrete Textstellen gesetzt werden Textstellen[auf anderen Brief, auf Textstelle, auf Kommentar codierung check]
+Verweisziel:
+`<anchor type="target" xml:id="start_yr2_k34_3tb"/>1<anchor type="target" xml:id="stop_yr2_k34_3tb"/>`
+Briefstelle, von der aus verwiesen wird: `<metamark target="letter.23855#start_yr2_k34_3tb">1.X</metamark>`             
 
 **Kommentar**
 
