@@ -74,7 +74,7 @@ Bestandshaltende Institution der edierten Quelle und Signatur laut Briefdatenban
   </msIdentifier>
 </msDesc>
 ```
-Drucknachweis durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library):
+Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen:
 ```
 <listWit>
   <witness>
@@ -113,7 +113,7 @@ Korrespondenzzusammenhang des Briefes; chronologisch vorhergehender und nachfolg
          <ref type="prev" target="letter.1232">Brief vom 14. Mai 1914</ref>
 </correspContext>
 ```
-Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf:
+Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf
 ```
 <textClass>
    <keywords>
@@ -122,7 +122,7 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, 
    </keywords>
 </textClass>
 ```
-[revisionDesc]
+Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekturen werden in der `<revisionDesc><change when="2021-09-07" who="PK">Datum korr.</change></revisionDesc>` dokumentiert
 
 ### Textübertragung, Codierung und Textdarstellung
 
