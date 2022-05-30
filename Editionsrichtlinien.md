@@ -381,17 +381,25 @@ Schriften: `<bibl sameAS="schriften.1">Harmonielehre</bibl>`
 Diese Auszeichnungsarten werden nicht nur innerhalb der Brieftexte, sondern gleichlautend auch in Metadaten, Kommentaren und Registereinträgen verwendet.
 
 **Verweise**  
-Im Brieftext genannte Schreiben werden verlinkt `<ref target="letter.21762">Ihr gesch. Schreibens vom 30. d.</ref>`, es können aber auch Verweise auf konkrete Textstellen gesetzt werden Textstellen[auf anderen Brief, auf Textstelle, auf Kommentar codierung check]
-Verweisziel:
-`<anchor type="target" xml:id="start_yr2_k34_3tb"/>1<anchor type="target" xml:id="stop_yr2_k34_3tb"/>`
-Briefstelle, von der aus verwiesen wird: `<metamark target="letter.23855#start_yr2_k34_3tb">1.X</metamark>`             
+Im Brieftext genannte Schreiben werden verlinkt `<ref target="letter.21762">Ihr gesch. Schreibens vom 30. d.</ref>`, es können aber auch Verweise auf konkrete Textstellen gesetzt werden  
+Verweisziel:  
+`<anchor type="target" xml:id="start_yr2_k34_3tb"/>1<anchor type="target" xml:id="stop_yr2_k34_3tb"/>`  
+Briefstelle, von der aus verwiesen wird:  `<metamark target="letter.23855#start_yr2_k34_3tb">1.X</metamark>`             
 
 **Kommentar**
 
 Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der online-Edition liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von links zu anderen verfügbaren Quellen und Datenbanken extensiv genutzt.
 
 Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" codiert, welches zwei Elemente umschließt: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element umgibt den Kommentarinhalt. 
-[Beispiel mit Link und Pers...]
+```
+<seg type="comment">
+ <orig>Das <orgName key="org.141">Rebner Quartett</orgName> wünscht
+ <lb/>mein <bibl sameAs="werke.26">Fismoll Quartett op. 10</bibl>
+ </orig>
+ <note xml:id="nuyw_2hw_3tb">Konzert im Haus von Dr. Theodor Baer, <placeName key="place.2.13">Frankfurt am Main</placeName>. Dort wurde jedoch <bibl sameAs="werke.13">Verklärte Nacht op. 4</bibl>gegeben <ref target="http://archive.schoenberg.at/letters/letters.php?id_letters=10090&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19">(ASCC 10090)</ref>.
+  </note>
+</seg>
+```
 
 ### Register
 
