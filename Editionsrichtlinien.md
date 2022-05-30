@@ -133,7 +133,7 @@ Vordrucke von Briefköpfen, korrespondenzspezifischen Formularen und Stempel
 Bildunterschriften auf Ansichtskarten
 
 Nicht berücksichtigt werden:  
-autographe Seitenzahlen 
+autographe Seitenzahlen  
 Post- sowie Eingangs-/Beantwortet-Stempel  
 allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
 archivarische Zusätze 
