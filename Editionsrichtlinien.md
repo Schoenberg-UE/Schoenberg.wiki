@@ -201,7 +201,7 @@ Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codi
   <addrLine><placeName key="place.2.3">Berlin<placeName/>.</addrLine>
 </address>
 ```
-Ist eine Datumszeile `<dateline>` am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die `<dateline>` wird standardmäßig rechtsbündig [??!!] angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
+Ist eine Datumszeile `<dateline>` am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die `<dateline>` wird standardmäßig rechtsbündig  angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
 ```
 <dateline rendition="#c">
   <placeName key="place.2.4.1">Halensee</placeName>, <date when="1905-06-15">15.VI.05</date>
@@ -256,7 +256,7 @@ Anstreichung links am Rand: `<p rendition="#ll">`
 Anstreichung rechts am Rand: `<p rendition="#rl">`
 Doppelte Anstreichung links am Rand: `<p rendition="#lll">`
 Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">`  
-Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: `<hi rendition="#mMM>` [??]
+Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: `<hi rendition="#ll>`
 
 Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen codiert werden.
 
