@@ -132,7 +132,7 @@ Korrekturen und Annotationen von Verfasser, Empfänger und in die Korrespondenz 
 Vordrucke von Briefköpfen, korrespondenzspezifischen Formularen und Stempel  
 Bildunterschriften auf Ansichtskarten
 
-Nicht berücksichtigt werden: 
+Nicht berücksichtigt werden:  
 autographe Seitenzahlen 
 Post- sowie Eingangs-/Beantwortet-Stempel  
 allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
