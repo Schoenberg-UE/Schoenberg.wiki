@@ -508,7 +508,7 @@ Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitp
 
 **Schriften**
 
-Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und und anderen in der Korrespondenz genannten Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis ([Krones 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
+Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und und anderen in der Korrespondenz genannten Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis ([Bungardt et. al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
 ```
 <bibl xml:id="schriften.1">
   <author role="text">
