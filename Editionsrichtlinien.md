@@ -102,7 +102,7 @@ Es werden sämtliche substanziell für das Schreiben relevante Personen und Inst
    </correspAction> […]
 </correspDesc>
 ```
-ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z.B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
+Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z.B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
 
 `<note>Dokument enthält den <ref target="letter.23855">Antwortbrief</ref> von Arnold Schönberg an F. M. Geidel, 6. Juni 1914</note>`
 
@@ -128,7 +128,7 @@ Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekt
 
 Die Transkription umfasst:  
 das Manuskript des Verfassers/der Verfasser  
-Korrekturen und Annotationen von Verfasser, Empfänger und in die Korrespondenz involvierten Dritten  
+Korrekturen und Annotationen von Verfasser, Empfänger sowie in die Korrespondenz involvierten Dritten  
 Vordrucke von Briefköpfen, korrespondenzspezifischen Formularen und Stempel  
 Bildunterschriften auf Ansichtskarten
 
@@ -151,7 +151,7 @@ Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "p
 Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
 
-Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt wird. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Codierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
+Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt bleibt. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Codierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
 
 Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über das Attribut @rendition="simple|bulleted|numbered"
 ```
