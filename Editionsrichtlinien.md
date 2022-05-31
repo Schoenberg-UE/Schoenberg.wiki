@@ -148,7 +148,7 @@ Die oberste Gliederungsebene der Transkription ist die "text division", welche m
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [wie genau lautet das?] Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert.
 
-Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
+Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet und durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
 
 Zeilenumbrüche durch das leere Element "line beginning" `<lb/>` markieren den Zeilenbeginn. Leerzeichen zwischen zwei Wörtern müssen daher vor dem Element eingefügt werden, damit die korrekte Darstellung in der Lesefassung gewahrt bleibt. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Codierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
