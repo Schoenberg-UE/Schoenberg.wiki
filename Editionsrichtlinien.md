@@ -19,7 +19,7 @@ Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die pr
 * Das Segment "file description" `<fileDesc>` beschreibt das elektronische File bibliografisch.
 
 Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum  
-Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, mehr als zwei werden unter "und andere" zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben
+Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, mehr als zwei werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
@@ -298,7 +298,7 @@ Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran 
 
 **Stillschweigende Vereinheitlichungen**
 
-Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben.
+Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben (siehe oben).
  
 Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von originaler Abstand- und Zeichenlänge normalisiert.
 
@@ -345,7 +345,7 @@ Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus G
 </choice>
 ```
 
-Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen kann. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen (`&#12291;`) substituierten Wörter werden in eckigen Klammern angezeigt.
+Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen können. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen (`&#12291;`) substituierten Wörter werden in eckigen Klammern angezeigt.
 ```
 <choice>
      <orig>&#12291; &#12291;</orig>
@@ -367,7 +367,7 @@ Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten,
 Datumsangaben: `<date when="JJJJ-MM-TT">`
 
 Personen, Organisationen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft  
-Sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
+Sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten eine Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
 
 Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs
                         type="org" key="org.178">Verein</rs>` Nennung 
@@ -388,7 +388,7 @@ Briefstelle, von der aus verwiesen wird:  `<metamark target="letter.23855#start_
 
 **Kommentar**
 
-Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der online-Edition liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von links zu anderen verfügbaren Quellen und Datenbanken extensiv genutzt.
+Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von links zu anderen verfügbaren Quellen und Datenbanken genutzt.
 
 Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" codiert, welches zwei Elemente umschließt: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element umgibt den Kommentarinhalt. 
 ```
@@ -403,11 +403,11 @@ Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" c
 
 ### Register
 
-In der online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
+In der Online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
 
 **Personen**
 
-Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen können, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Codiert werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst ebenfalls möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten, Kurzbiographien werden jedenfalls nur für ausgewählte Personen bereitgestellt. 
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen können, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Codiert werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst ebenfalls möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten; Kurzbiographien werden nur für ausgewählte Personen bereitgestellt. 
 ```
 <person xml:id="p_1538">
   <idno type="uri">http://d-nb.info/gnd/116755121</idno>
@@ -458,7 +458,7 @@ Das Ortsregister weist eine hierarchische Baumstruktur auf, welche die Zuordnung
 
 **Musikalische Werke**
 
-Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autoren wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird als Text inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des [Arnold Schönberg Werkverzeichnis?] ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird eine "reference" `<ref type="partOf" target="#werke.13"/>` zu verwandten Einträgen erstellt. Es folgen Entstehungsdatum bzw. -zeitraum, Link zum Werkeintrag in Werk- und Quellendatenbank des ASC, sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autoren wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird als Text inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird eine "reference" `<ref type="partOf" target="#werke.13"/>` zu verwandten Einträgen erstellt. Es folgen Entstehungsdatum bzw. -zeitraum, ein Link zum Werkeintrag in der Werk- und Quellendatenbank des ASC, sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
 
 ```
 <author role="composition">
@@ -490,7 +490,7 @@ Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen f
    [...]                     
 </note>
 ``` 
-Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitpunkten als Einzelwerke komponierte Lieder zusammengestellt wurden oder Texte mehrerer Dichter vertont wurden, bedarf die Codierung von Liedern einer entsprechenden Anpassung. Im `<note>`-Elements gibt es hierfür einen weiteren Typ "bibliographic citation", versehen mit der Nummer des jeweiligen Liedes in der Sammlung, innerhalb dessen Titel, Entstehungszeit und Textautor des einzelnen Liedes hinterlegt werden. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
+Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitpunkten als Einzelwerke komponierten Liedern zusammengestellt wurden oder Texte mehrerer Dichter vertont wurden, bedarf deren Codierung einer entsprechenden Anpassung. Im `<note>`-Elements gibt es hierfür einen weiteren Typ "bibliographic citation", versehen mit der Nummer des jeweiligen Liedes in der Sammlung, innerhalb dessen Titel, Entstehungszeit und Textautor des einzelnen Liedes hinterlegt werden. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
 
 ```
 <note>
@@ -508,7 +508,7 @@ Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitp
 
 **Schriften**
 
-Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und und anderen in der Korrespondenz genannten Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis ([Bungardt et. al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
+Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und anderen in der Korrespondenz genannten Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis ([Bungardt et al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
 ```
 <bibl xml:id="schriften.1">
   <author role="text">
