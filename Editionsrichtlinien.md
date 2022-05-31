@@ -1,16 +1,16 @@
-Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902–1951. Innerhalb der Hybrid-Edition erfüllt die digitale Ausgabe schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung der gesamten erhaltenen und bekannten Quellen sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe und mit darüber hinaus weisenden kommentarrelevanten Quellen.
+Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Innerhalb der Hybrid-Edition erfüllt die digitale Ausgabe schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung der Quellen sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe und darüber hinaus weisenden kommentarrelevanten Quellen.
 
 ### Edierte Textsorten
  
-Die heterogenen Quellen werden in ein primäres Korpus von Quellen direkten Austauschs (Briefe, Postkarten, Ansichtskarten, Kartenbriefe, Telegramme, Visitenkarten etc.) und ein sekundäres Korpus von anderen Quellen (Rechnungen, Verträge, Werbebroschüren, Konzertprogramme, Kritiken, Notizen, Drittbriefe etc.) gliedert. 
+Die heterogenen Dokumente werden in ein primäres Korpus von Quellen direkten Austauschs (Briefe, Postkarten, Ansichtskarten, Kartenbriefe, Telegramme, Visitenkarten etc.) und ein sekundäres Korpus von anderen Quellen (Rechnungen, Verträge, Werbebroschüren, Konzertprogramme, Kritiken, Notizen, Drittbriefe etc.) gegliedert. 
 Die digitale Edition des primären Korpus bietet Digitalisate, diplomatische Transkriptionen und Lesefassungen handschriftlicher Briefe und Typoskripte; das sekundäre Korpus wird in Form von Digitalisaten und emendierten Versionen relevanter Texte zur leichteren Lesbarkeit zur Verfügung gestellt.
-Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von Dritten, die Form und Status eines eigenständigen Schreibens aufweisen, werden als eigener Brief gewertet und behandelt. 
+Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von Dritten, die Form und Status eines eigenständigen Schreibens aufweisen, werden als eigene Briefe gewertet und behandelt. 
 
 ### Digitale Methodik allgemein
 [Ediarum generell etc.]
 
 
-Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Codierungen, die für die vorliegende Korrespondenz adaptiert und erweitert wurden.
+Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Codierungen, die für die gegenständliche Korrespondenz adaptiert und erweitert wurden.
 
 ### Codierung von Metadaten
 
@@ -19,7 +19,7 @@ Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die pr
 * Das Segment "file description" `<fileDesc>` beschreibt das elektronische File bibliografisch.
 
 Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum  
-Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, mehr als zwei werden unter "und andere" [et. al.?] zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben
+Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, mehr als zwei werden unter "und andere" zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
@@ -58,7 +58,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 </seriesStmt>
 ```
 "source description" `<sourceDesc>` dokumentiert die Überlieferung des Texts:  
-Bestandshaltende Institution der edierten Quelle und Signatur laut Briefdatenbank des Arnold Schönberg Center (ASCC); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
+Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die automatisch vergebene ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
 <msDesc>
  <msIdentifier>
