@@ -140,7 +140,7 @@ archivarische Zusätze
 
 Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Eigentümlichkeiten und Grammatikfehler, Schreibung von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und daraus resultierendem unverhältnismäßigen Aufwand begründet sind, werden vorgenommen. Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
 
-* Textstrukturen
+### Textstrukturen
 
 **allgemeine Textstrukturen**
 
