@@ -184,18 +184,15 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metama
 
 **Brief-spezifische Textstrukturen**
 
-Der Briefanfang `<opener>`umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum und Anredeformel.  
+Der Briefanfang `<opener>` umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum und Anredeformel. [Anm. jfranz: generell ja, aber wir haben die Anredeformal aus dem opener herausgenommen]  
 
-Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält über 80 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf ID und Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Somit wird die eindeutige Zuordenbarkeit, die für Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
+Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält über 80 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf einen Identifier und einen Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
 ``` 
-<stamp sameAS="stamp.17">
-    <orgName key="org.1">Universal-Edition· A. G.</orgName><lb/>
-        <location>
-          <placeName key="place.9.11.6.12">WIEN· I· KARLSPLATZ 6</placeName>
-        </location><lb/>Musikvereinsgebäude / Tel. U 47-5-85<lb/>
-        <location>
-           <placeName key="place.2.20.8">LEIPZIG· KARLSTRASSE 10</placeName>
-        </location>
+<stamp sameAs="stamp.17">
+    <orgName key="org.1">Universal-Edition· A. G.</orgName>
+    <lb/><placeName key="place.9.11.6.12">WIEN· I· KARLSPLATZ 6</placeName>
+    <lb/>Musikvereinsgebäude / Tel. U 47-5-85
+    <lb/><placeName key="place.2.20.8">LEIPZIG· KARLSTRASSE 10</placeName>
 </stamp>
 ``` 
 Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codiert.
@@ -207,7 +204,7 @@ Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codi
   <addrLine><placeName key="place.2.3">Berlin<placeName/>.</addrLine>
 </address>
 ```
-Ist eine Datumszeile `<dateline>` am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die `<dateline>` wird standardmäßig rechtsbündig  angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
+Ist eine Datumszeile (`<dateline>`) am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die `<dateline>` wird standardmäßig rechtsbündig  angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
 ```
 <dateline rendition="#c">
   <placeName key="place.2.4.1">Halensee</placeName>, <date when="1905-06-15">15.VI.05</date>
@@ -231,7 +228,8 @@ Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, i
  <p rendition="#inline">
 ```
 Briefschluss
-Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-typisches Textstrukturelement ausgezeichnet. Der Briefschluss einhält eine Grußformel, Unterschrift des Verfassers und gegebenenfalls eine Datumszeile, wenn diese im Original am Briefende steht. 
+
+Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-typisches Textstrukturelement ausgezeichnet. Der Briefschluss enthält eine Grußformel, Unterschrift des Verfassers und gegebenenfalls eine Datumszeile, wenn diese im Original am Briefende steht.
 ```
 <closer>
   <salute>Hochachtungsvoll</salute>
@@ -249,6 +247,7 @@ Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche
 ```
 
 Postskriptum
+
 Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält mindestes einen Absatz. 
 
 * Textbearbeitungen des Autors
@@ -257,28 +256,29 @@ Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält
 
 Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription ganz unterstrichen, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen codiert und angezeigt. Unterstreichungen von Unterschriften werden nicht codiert.
 
-Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:  
-Anstreichung links am Rand: `<p rendition="#ll">`
-Anstreichung rechts am Rand: `<p rendition="#rl">`
-Doppelte Anstreichung links am Rand: `<p rendition="#lll">`
+Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:
+
+Anstreichung links am Rand: `<p rendition="#ll">`  
+Anstreichung rechts am Rand: `<p rendition="#rl">`  
+Doppelte Anstreichung links am Rand: `<p rendition="#lll">`  
 Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">`  
+
+Randanstrichungen, die sich nicht über ganze Absätze erstrecken, können mittels `<hi>` ausgezeichnet werden:
+
 Beidseitige Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: `<hi rendition="#ll #rl>`
 
 Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen codiert werden.
 
-gesperrter Text: `<hi rendition="#g">`
+gesperrter Text: `<hi rendition="#g">`  
+hochgestellt: `<hi rendition="#sup>`  
+Fett: `<hi rendition="#b">` [verwenden wir das?]  
+kursiv: `<hi rendition="#i">` [verwenden wir das?]  
 
-hochgestellt: `<hi rendition="#sup>`
+Eine Kombination mehrerer Werte kann ebenfalls erfolgen z. B.: `<hi rendition="#sup #u">`
 
-Fett: `<hi rendition="#b">` [verwenden wir das?]
+**Tilgungen und Hinzufügungen**
 
-kursiv: `<hi rendition="#i">` [verwenden wir das?]
-
-Eine Kombination mehrere Werte kann ebenfalls erfolgen z.B.: `<hi rendition="#sup #u">`
-
-**Tilgung und Hinzufügungen**
-
-Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den Autor und können durch das Attribut @hand="addressee|p_123|unknow" zeitgenössischen Bearbeitern zugeordnet werden.  
+Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den Autor und können durch das Attribut @hand="addressee|p_123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.  
 Tilgung  
 durch Streichung: `<del rendition="#s">`  
 durch Überschreibung: `<del rendition="#ow">`  
@@ -298,7 +298,7 @@ Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und 
   <add place="superlinear">etwas</add>
 </subst>
 ```
-Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. 
+Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. [Anm. jfranz][Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert.] Bei Überschreibungen erscheint die korrigierte Fassung in der Transkription, der ursprüngliche Text wird durch ein Kommentarfenster vermittelt ("korr. aus [gestr. Text]").
 
 * Textauszeichnung durch Herausgeber 
 
@@ -314,7 +314,7 @@ Als Anführungsstiche werden unabhängig von der Erscheinungsform im Original im
 
 Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit wird die an anderer Stelle vom Schreiber bevorzugte, sofern eine solche nicht eindeutig feststellbar ist, die orthographisch korrekte Variante verwendet.
 
-Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe (auch handschriftliche) Korrekturen fehlender Satzzeichen, Zeichenabstände.
+Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe (auch handschriftliche) Korrekturen fehlender Satzzeichen und Zeichenabstände.
  
 Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen und Symbole mit Abstand ("d. h."), Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall normiert zu "12.5.1913".
 
@@ -324,8 +324,8 @@ Wortwiederholungen am Seitenumbruch/Zeilenumbruch werden stillschweigend korrigi
 
 Unlesbarer Text    
 Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen/Wörter angegeben werden soll. Die Darstellung erfolgt durch "[...]" und textkritische Anmerkung.
-Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>`
-Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>`
+Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="char"/>`
+Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="char"/>`
 
 Unsichere Lesart  
 `<unclear reason="illegible|covered" cert="high|medium|low|unkown">` 
@@ -343,7 +343,7 @@ Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-El
 ```
 Normalisierung
 
-Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus Gründen der technischen Weiterverarbeitung mit der normalisierten Instrumentenbezeichnungen codiert. Diese werden in der Webansicht nicht angezeigt. Die Codierung unterscheidet zwischen originaler Schreibweise und "regularization". 
+Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus Gründen der technischen Weiterverarbeitung mit normalisierten Instrumentenbezeichnungen codiert. Diese werden in der Webansicht nicht angezeigt. Die Codierung unterscheidet zwischen originaler Schreibweise und "regularization". 
 ```
 <choice>
   <orig>Clar.</orig>
@@ -358,7 +358,7 @@ Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten
      <reg type="show">Bei den</reg>
 </choice> 
 ```
-Korrektur
+Korrektur  
 Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Leseverständnis notwendig erscheint. Innerhalb des `<choice>`-Elementes wird die falsche Schreibweise mit `<sic>`, die korrigierte mit `<corr cert="high|medium|low">` ausgezeichnet.
 ```
 <choice>
@@ -368,78 +368,85 @@ Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Lesev
 ```
 ### Auszeichnung von Textinhalten
 
-Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften sowie Verweise und Kommentare
+Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften sowie Verweise und Kommentare.
  
 Datumsangaben: `<date when="JJJJ-MM-TT">`
 
-Personen, Organisationen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft  
+Personen, Organisationen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft.  
 Sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten eine Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
 
 Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs
                         type="org" key="org.178">Verein</rs>` Nennung 
 
-Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird nicht jeder Adressbestandteil codiert, sondern die jeweils die kleinstmögliche Einheit `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`
+Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird nicht jeder Adressbestandteil codiert, sondern die jeweils kleinstmögliche Einheit `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`
 
-musikalische Werke: `<bibl sameAS="werke.9">Drei Klavierstücke op. 11</bibl>`
+Musikalische Werke: `<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>`
 
-Schriften: `<bibl sameAS="schriften.1">Harmonielehre</bibl>`
+Schriften: `<bibl sameAs="schriften.1">Harmonielehre</bibl>`
 
 Diese Auszeichnungsarten werden nicht nur innerhalb der Brieftexte, sondern gleichlautend auch in Metadaten, Kommentaren und Registereinträgen verwendet.
 
 **Verweise**  
-Im Brieftext genannte Schreiben werden verlinkt `<ref target="letter.21762">Ihr gesch. Schreibens vom 30. d.</ref>`, es können aber auch Verweise auf konkrete Textstellen gesetzt werden  
+Im Brieftext genannte Schreiben werden, wenn möglich, verlinkt:  
+`<ref target="letter.21762">Ihr gesch. Schreibens vom 30. d.</ref>` [Anm. jfranz: Wie viel Text wird vom Link umschlossen?]  
+Es können aber auch Verweise auf konkrete Textstellen gesetzt werden.  
 Verweisziel:  
 `<anchor type="target" xml:id="start_yr2_k34_3tb"/>1<anchor type="target" xml:id="stop_yr2_k34_3tb"/>`  
-Briefstelle, von der aus verwiesen wird:  `<metamark target="letter.23855#start_yr2_k34_3tb">1.X</metamark>`             
+Briefstelle, von der aus verwiesen wird:  
+`<metamark target="letter.23855#start_yr2_k34_3tb">1.X</metamark>`             
 
 **Kommentar**
 
-Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von links zu anderen verfügbaren Quellen und Datenbanken genutzt.
+Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von Links zu anderen verfügbaren Quellen und Datenbanken genutzt.
 
-Kommentare werden mittels "arbitrary segment" mit dem Attribut @type="comment" codiert, welches zwei Elemente umschließt: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element umgibt den Kommentarinhalt. 
+Kommentare werden vom Element "arbitrary segment" mit Attribut @type="comment" umfasst, welches zwei Elemente beinhaltet: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element enthält den Kommentarinhalt. 
 ```
 <seg type="comment">
- <orig>Das <orgName key="org.141">Rebner Quartett</orgName> wünscht
- <lb/>mein <bibl sameAs="werke.26">Fismoll Quartett op. 10</bibl>
- </orig>
- <note xml:id="nuyw_2hw_3tb">Konzert im Haus von Dr. Theodor Baer, <placeName key="place.2.13">Frankfurt am Main</placeName>. Dort wurde jedoch <bibl sameAs="werke.13">Verklärte Nacht op. 4</bibl>gegeben <ref target="http://archive.schoenberg.at/letters/letters.php?id_letters=10090&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19">(ASCC 10090)</ref>.
-  </note>
+    <orig>Das <orgName key="org.141">Rebner Quartett</orgName> wünscht <lb/>mein <bibl sameAs="werke.26">Fismoll Quartett op. 10</bibl></orig>
+    <note xml:id="nuyw_2hw_3tb">Konzert im Haus von Dr. Theodor Baer, <placeName key="place.2.13">Frankfurt am Main</placeName>. Dort wurde jedoch <bibl sameAs="werke.13">Verklärte Nacht op. 4</bibl> gegeben <ref target="http://archive.schoenberg.at/letters/letters.php?id_letters=10090&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19">(ASCC 10090)</ref>.
+    </note>
 </seg>
 ```
 
 ### Register
 
-In der Online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
+In der Online-Ausgabe erfüllen die Register weitreichendere Funktionen, als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, musikalischen Werken, Schriften und Orten. Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
 
 **Personen**
 
-Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen können, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Codiert werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst ebenfalls möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten; Kurzbiographien werden nur für ausgewählte Personen bereitgestellt. 
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen können, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Aufgenommen werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten; Kurzbiographien werden nur für ausgewählte Personen bereitgestellt. 
 ```
 <person xml:id="p_1538">
-  <idno type="uri">http://d-nb.info/gnd/116755121</idno>
-  <idno type="uri">https://musiklexikon.ac.at/0xc1aa5576_0x00025509</idno>
-  <persName type="reg><surname>Hertzka</surname><forename>Emil</forename></persName>
-  <persName type="alt" subtype="birthname">[   ]</persName>
-  <persName type="alt" subtype="pseudonym">[   ]</persName>
-  <persName type="alt" subtype="referencemark">Dir. H.[check]</persName>
-  <birth><date when="1869-08-03">1869-08-03</date>
-    <placeName>Pest</placeName></birth>
-  <death><date when="1932-05-09">1932-05-09</date>
-    <placeName>Wien</placeName></death>
-  <occupation><term ref="http://www.wikidata.org/entity/Q222836">Musikverleger</term></occupation>
-  <affiliation key="org.1">Universal-Edition</affiliation>
-   <note>Studierte Chemie, nebenbei auch Musikwissenschaft und Literatur an der Universität Wien, musste jedoch das Chemiestudium krankheitshalber aufgeben. 1893 in den Musikverlag von <persName key="p_4066">Josef Weinberger</persName> eingetreten, wechselte 1901 in die soeben als Aktiengesellschaft gegründete <orgName key="org.1">Universal-Edition</orgName>. Seit 1908 im Verwaltungsrat, wurde er zugleich offiziell zum geschäftsführenden Direktor des Verlages bestellt. Unter seiner Leitung führte die <orgName key="org.1">UE</orgName> nicht nur hochwertige Neuausgaben des klassisch-romantischen Repertoires im Programm, sondern etablierte sich als führender Verlag für zeitgenössische Musik. Aufgrund gesundheitlicher Probleme teilte Hertzka sich die Position des Direktors ab 1931 mit <persName key="p_1750">Alfred Kalmus</persName> und <persName key="p_4190">Hugo Winter</persName>.</note>
+    <idno type="uri">http://d-nb.info/gnd/116755121</idno>
+    <idno type="uri">https://musiklexikon.ac.at/0xc1aa5576_0x00025509</idno>
+    <persName type="reg><surname>Hertzka</surname><forename>Emil</forename></persName>
+    <persName type="alt" subtype="birthname">[   ]</persName>
+    <persName type="alt" subtype="pseudonym">[   ]</persName>
+    <persName type="alt" subtype="referencemark">Dir. H.[check]</persName>
+    <birth>
+        <date when="1869-08-03"/>
+        <placeName>Pest</placeName>
+    </birth>
+    <death>
+        <date when="1932-05-09"/>
+        <placeName>Wien</placeName>
+    </death>
+    <occupation>
+        <term ref="http://www.wikidata.org/entity/Q222836">Musikverleger</term>
+    </occupation>
+    <affiliation key="org.1">Universal-Edition</affiliation>
+    <note>Studierte Chemie, nebenbei auch Musikwissenschaft und Literatur an der Universität Wien, musste jedoch das Chemiestudium krankheitshalber aufgeben. 1893 in den Musikverlag von <persName key="p_4066">Josef Weinberger</persName> eingetreten, wechselte 1901 in die soeben als Aktiengesellschaft gegründete <orgName key="org.1">Universal-Edition</orgName>. Seit 1908 im Verwaltungsrat, wurde er zugleich offiziell zum geschäftsführenden Direktor des Verlages bestellt. Unter seiner Leitung führte die <orgName key="org.1">UE</orgName> nicht nur hochwertige Neuausgaben des klassisch-romantischen Repertoires im Programm, sondern etablierte sich als führender Verlag für zeitgenössische Musik. Aufgrund gesundheitlicher Probleme teilte Hertzka sich die Position des Direktors ab 1931 mit <persName key="p_1750">Alfred Kalmus</persName> und <persName key="p_4190">Hugo Winter</persName>.</note>
 </person>
 ```
 **Organisationen**
 
-Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften. Jeder `<org>`-Eintrag wird mit einer @xml:id spezifiziert sowie mit einem Attribut @type versehen, welches die jeweilige Organisation als "ensemble", "theatre", "publisher", "agency", "association", "education", "business", "journal", "collectingsociety" und "other" definiert. Die Codierung sieht die Einbindung von Normdatenlinks, drei verschiedene Namenstypen, Standort(e) gemäß Ortsregister sowie ein `<note>`-Element für frei formulierte Angaben zur Organisation vor. Letztere werden optional nur für wesentliche Organisationen und für die Korrespondenz relevante Sachverhalte bereitgestellt.
+Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften. Jeder `<org>`-Eintrag wird mit einer @xml:id spezifiziert sowie mit einem Attribut @type versehen, welches die jeweilige Organisation als "ensemble", "theatre", "publisher", "agency", "association", "education", "business", "journal", "collectingsociety" oder "other" kategorisiert. Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen, Standort(e) gemäß Ortsregister sowie ein `<note>`-Element für frei formulierte Angaben zur Organisation vor. Letztere werden optional nur für wesentliche Organisationen und für die Korrespondenz relevante Sachverhalte bereitgestellt.
 
 ```
 <org xml:id="org.1" type="publisher">
  <idno type="uri">http://d-nb.info/gnd/2045143-X</idno>
  <orgName type="reg">Universal-Edition</orgName>
- <orgName type="alt">Universal Edition</orgName>
+ <orgName type="alt">Universal Edition</orgName> [Anm. jfranz: brauchen wir das?]
  <orgName type="acronym">UE</orgName>
  <location>
   <placeName key="place.2.20.8">Leipzig, Karlstr. 10</placeName>
@@ -450,15 +457,15 @@ Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und
 ```
 **Orte** 
  
-Das Ortsregister weist eine hierarchische Baumstruktur auf, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position in der Baumstruktur ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink codiert.
+Die Einträge des Ortsregisters sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`-Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position innerhalb der Hierarchie ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank "GeoNames" codiert.
  ```
 <place xml:id="place.2.4" type="settlement">
-  <placeName type="reg">Berlin-Wilmersdorf</placeName>
-  <placeName type="alt">Deutsch-Wilmersdorf</placeName>
-  <location>
-  <geo>52.4871152, 13.3203298</geo>
-  </location>
-  <idno type="uri">http://sws.geonames.org/2808473</idno>
+    <placeName type="reg">Berlin-Wilmersdorf</placeName>
+    <placeName type="alt">Deutsch-Wilmersdorf</placeName>
+    <location>
+        <geo>52.4871152, 13.3203298</geo>
+    </location>
+    <idno type="uri">http://sws.geonames.org/2808473</idno>
 </place>
 ```
 
@@ -468,47 +475,53 @@ Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen f
 
 ```
 <author role="composition">
-  <persName key="p_3263">
-    <surname>Schönberg</surname>
-    <forename>Arnold</forename>
-  </persName>
+    <persName key="p_3263">
+        <surname>Schönberg</surname>
+        <forename>Arnold</forename>
+    </persName>
 </author>
 <author role="text">
-  <persName key="p_1228">
-    <surname>Giraud</surname>
-    <forename>Albert</forename>
+    <persName key="p_1228">
+        <surname>Giraud</surname>
+        <forename>Albert</forename>
   </persName>
 </author>
 <author role="translation">
-  <persName key="p_1465">
-    <surname>Hartleben</surname>
-    <forename>Otto Erich</forename>
-  </persName>
+    <persName key="p_1465">
+        <surname>Hartleben</surname>
+        <forename>Otto Erich</forename>
+    </persName>
 </author>
-<author role="arrangement">[ ]</author>
+<author role="arrangement">[...]</author>
 <title>Pierrot lunaire. Dreimal sieben Gedichte aus Albert Girauds „Lieder des Pierrot Lunaire“ op. 21</title>
 <idno>ASW 21</idno>
 <ref type="partOf" target="#werke.xx"/>
-<date from="1912-03-12" to="1912-07-24"/> [nur code?]
+<date from="1912-03-12" to="1912-07-24"/>
 <note>
-  <bibl><title ref="[url]"/></bibl>
-  <bibl type="print">Originaldruck. Große Partitur. Universal-Edition Wien-Leipzig, U. E. 5334</bibl>
-   [...]                     
+    <bibl>
+        <title ref="[url]"/>
+    </bibl>
+    <bibl type="print">Originaldruck. Große Partitur. Universal-Edition Wien-Leipzig, U. E. 5334</bibl>
+    [...]                     
 </note>
 ``` 
-Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitpunkten als Einzelwerke komponierten Liedern zusammengestellt wurden oder Texte mehrerer Dichter vertont wurden, bedarf deren Codierung einer entsprechenden Anpassung. Im `<note>`-Elements gibt es hierfür einen weiteren Typ "bibliographic citation", versehen mit der Nummer des jeweiligen Liedes in der Sammlung, innerhalb dessen Titel, Entstehungszeit und Textautor des einzelnen Liedes hinterlegt werden. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
+Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitpunkten als Einzelwerke komponierten Liedern zusammengestellt wurden oder Texte mehrerer Dichter vertont wurden, bedarf deren Codierung einer entsprechenden Anpassung. Im `<note>`-Element werden hierfür für jedes Einzelwerk Informationen im Element "bibliographic citation" (`bibl`) hinterlegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor des einzelnen Liedes. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
 
 ```
 <note>
- <bibl n="1"><title ref="[  ]">Erwartung</title>
-             <date when="1899-08-09">09.08.1899</date> 
-             Text: <persName role="text" key="p_842">Richard Dehmel</persName></bibl>
+    <bibl n="1">
+        <title ref="[...]">Erwartung</title>
+        <date when="1899-08-09"/> 
+        Text: <persName role="text" key="p_842">Richard Dehmel</persName>
+    </bibl>
  [...]
- <bibl n="4"><title ref="[  ]">Waldsonne</title>
-             <date when="1900">1900</date> 
-             Text: <persName role="text">Johannes Schlaf</persName></bibl>
- <bibl type="print">Verlag Dreililien Berlin 1903. Plattennummer 237</bibl>
- [...]                       
+    <bibl n="4">
+        <title ref="[...]">Waldsonne</title>
+        <date when="1900"/> 
+        Text: <persName role="text">Johannes Schlaf</persName>
+    </bibl>
+    <bibl type="print">Verlag Dreililien Berlin 1903. Plattennummer 237</bibl>
+    [...]                       
 </note>
 ```
 
@@ -517,22 +530,25 @@ Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitp
 Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und anderen in der Korrespondenz genannten Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis ([Bungardt et al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
 ```
 <bibl xml:id="schriften.1">
-  <author role="text">
-    <persName key="p_d1e70491">
-      <surname>Schönberg</surname>
-      <forename>Arnold</forename>
-    </persName>
-  </author>
-  <title>Harmonielehre</title>
-  <idno>ASSV 2.1.1.</idno>
-  <note><date when="1911">1911</date>
-    <bibl>VORABDRUCK des Kapitels "Über Oktaven- und Quintenparallelen" in: Die Musik 10, Nr. 2, zweites Oktoberheft 1910/1911), S. 96-105.</bibl>
-    <bibl>VORABDRUCK einer Textauswahl aus dem Kapitel "Über Oktaven- und Quintparallelen" [übersetzt von Wassily Kandinsky] im Katalog zur Internationalen Kunstausstellung "Salon 2" in Odessa (1910/1911), S. 16–18.</bibl> [...]
-  </note>
+    <author role="text">
+        <persName key="p_d1e70491">
+            <surname>Schönberg</surname>
+            <forename>Arnold</forename>
+        </persName>
+    </author>
+    <title>Harmonielehre</title>
+    <idno>ASSV 2.1.1.</idno>
+    <note>
+        <date when="1911"/>
+        <bibl>VORABDRUCK des Kapitels "Über Oktaven- und Quintenparallelen" in: Die Musik 10, Nr. 2, zweites Oktoberheft 1910/1911), S. 96-105.</bibl>
+        <bibl>VORABDRUCK einer Textauswahl aus dem Kapitel "Über Oktaven- und Quintparallelen" [übersetzt von Wassily Kandinsky] im Katalog zur Internationalen Kunstausstellung "Salon 2" in Odessa (1910/1911), S. 16–18.</bibl>
+        [...]
+    </note>
 </bibl>                      
 ```
 **[Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/library)**
 
-In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem Texte, die nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag `<rs type="bibl" key="zotero-4528359-LLD84FJP">Neues Wiener Journal 1904, S. 7</rs>`
+In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem Texte, die nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag:  
+`<rs type="bibl" key="zotero-4528359-LLD84FJP">Neues Wiener Journal 1904, S. 7</rs>`
  
 Diese Richtlinien sind Lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/)
