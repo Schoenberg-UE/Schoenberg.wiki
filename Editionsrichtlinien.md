@@ -263,7 +263,7 @@ Anstreichung rechts am Rand: `<p rendition="#rl">`
 Doppelte Anstreichung links am Rand: `<p rendition="#lll">`  
 Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">`  
 
-Randanstrichungen, die sich nicht über ganze Absätze erstrecken, können mittels `<hi>` ausgezeichnet werden:
+Randanstreichungen, die sich nicht über ganze Absätze erstrecken, können mittels `<hi>` ausgezeichnet werden:
 
 Beidseitige Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: `<hi rendition="#ll #rl>`
 
