@@ -1,4 +1,4 @@
-Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Innerhalb der Hybrid-Edition erfüllt die digitale Ausgabe schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung der Quellen sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe und darüber hinaus weisenden kommentarrelevanten Quellen.
+Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Innerhalb der Hybrid-Edition erfüllt die digitale Ausgabe schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung der Quellen sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe und darüber hinaus weisenden kommentarrelevanten Quellen. [Anm. jfranz: "[...] von darüber hinaus weisenden kommentarrelevanten Quellen"(?)]
 
 ### Edierte Textsorten
  
@@ -15,11 +15,12 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf den i
 ### Codierung von Metadaten
 
 Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die projektspezifisch für alle Dokumente weitgehend gleich lauten, sowie korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
+[Anm. jfranz: Schreibung "projektspezifisch" vs. "korrespondenz-spezifisch", oder "Korrespondenz-spezifisch" (vgl. Ediarum Base Manual)??]
 
-* Das Segment "file description" `<fileDesc>` beschreibt das elektronische File bibliografisch.
+* Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch.
 
 Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum  
-Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, mehr als zwei werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben
+Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben.
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
@@ -43,12 +44,11 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 <publicationStmt>
    <publisher ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</publisher>
    <pubPlace key="place.9.11">Wien</pubPlace>
-   <publisher ref="http://d-nb.info/gnd/10060012-8">Wissenschaftszentrum Arnold
-                    Schönberg und die Wiener Schule an der Universität für Musik und darstellende
-                    Kunst Wien</publisher>
+   <publisher ref="http://d-nb.info/gnd/10060012-8">
+       Wissenschaftszentrum Arnold Schönberg und die Wiener Schule an der Universität für Musik und darstellende Kunst Wien
+    </publisher>
     <availability>
-       <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/"
-                        >Attribution-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+       <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
     </availability>
 </publicationStmt>
 <seriesStmt>
@@ -61,20 +61,23 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die automatisch vergebene ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
 <msDesc>
- <msIdentifier>
-      <placeName key="place.15.12"><settlement>Washington, D.C.</settlement></placeName>
-      <institution ref="http://d-nb.info/gnd/35626-8">The Library of Congress</institution>
-      <repository>Music Division</repository>
-      <collection>Arnold Schoenberg Collection</collection>
-    <altIdentifier>
-      <placeName key="place.9.11"><settlement>Wien</settlement></placeName>
-      <institution ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</institution>
-      <idno type="signature">ASCC 23854</idno>
-     </altIdentifier>
-  </msIdentifier>
+    <msIdentifier>
+        <placeName key="place.15.12">
+            <settlement>Washington, D.C.</settlement>
+        </placeName>
+        <institution ref="http://d-nb.info/gnd/35626-8">The Library of Congress</institution>
+        <repository>Music Division</repository>
+        <collection>Arnold Schoenberg Collection</collection>
+        <altIdentifier>
+            <placeName key="place.9.11"><settlement>Wien</settlement></placeName>
+            <institution ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</institution>
+            <idno type="signature">ASCC 23854</idno>
+        </altIdentifier>
+    </msIdentifier>
 </msDesc>
 ```
 Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen:
+[Anm. jfranz: nochmal besprechen!!!!]
 ```
 <listWit>
   <witness>
@@ -86,7 +89,7 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
 * Das Segment „profile description“ enthält korrespondenz-spezifische Metadaten.
 
 Absender Name, Ort und Datum; Empfänger Name und Ort:  
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten können sowohl als konkrete Daten mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefähre Zeiträume @notBefore @notAfter definiert werden.
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als konkrete Daten mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefähre Zeiträume (mit @notBefore @notAfter) definiert werden.
 ```
 <correspDesc>
    <correspAction type="sent">
@@ -102,7 +105,7 @@ Es werden sämtliche substanziell für das Schreiben relevante Personen und Inst
    </correspAction> […]
 </correspDesc>
 ```
-Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z.B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
+Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
 
 `<note>Dokument enthält den <ref target="letter.23855">Antwortbrief</ref> von Arnold Schönberg an F. M. Geidel, 6. Juni 1914</note>`
 
@@ -122,14 +125,17 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, 
    </keywords>
 </textClass>
 ```
-Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekturen werden in der `<revisionDesc><change when="2021-09-07" who="PK">Datum korr.</change></revisionDesc>` dokumentiert
+Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekturen werden in der Revision Description dokumentiert:
+`<revisionDesc>
+     <change when="2021-09-07" who="PK">Datum korr.</change>
+ </revisionDesc>`
 
 ### Textübertragung, Codierung und Textdarstellung
 
 Die Transkription umfasst:  
 das Manuskript des Verfassers/der Verfasser  
 Korrekturen und Annotationen von Verfasser, Empfänger sowie in die Korrespondenz involvierten Dritten  
-Vordrucke von Briefköpfen, korrespondenzspezifischen Formularen und Stempel  
+Vordrucke von Briefköpfen sowie korrespondenzspezifischen Formularen und Stempel
 Bildunterschriften auf Ansichtskarten
 
 Nicht berücksichtigt werden:  
@@ -138,38 +144,38 @@ Post- sowie Eingangs-/Beantwortet-Stempel
 allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
 archivarische Zusätze 
 
-Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand begründet sind, werden vorgenommen (siehe unten). Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
+Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand [Anm. jfranz: Wie ist das gemeint?] begründet sind, werden vorgenommen (siehe unten). Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
 
 ### Textstrukturen
 
 **allgemeine Textstrukturen**
 
-Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im selten Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern [P: wird gegendert und wenn ja wie?] an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine in sich geschlossene Briefstruktur aufweisen.
+Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im seltenen Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern [P: wird gegendert und wenn ja wie?] an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine in sich geschlossene Briefstruktur aufweisen.
 
-Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, das Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verlinkt das Digitalisat `<pb n="1" xml:id="p_1" facs="xyz"/>` [wie genau lautet das?] Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert.
+Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1" facs="xyz"/>` [wie genau lautet das?] Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert.
 
-Absätze werden getreu der Vorlage mit "paragraph" `<p/>` ausgezeichnet und durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
+Absätze werden getreu der Vorlage als "paragraph" (`<p/>`) ausgezeichnet und durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
 
-Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn, Leerzeichen zwischen zwei Wörtern stehen stets vor dem Element, damit die korrekte Darstellung in der Lesefassung gewahrt bleibt. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Codierung für Abtrennung im Wort ohne Abtrennungszeichen ist `<lb break="no"/>`, Abtrennung mit Abtrennungszeichen `<g ref="#typoHyphen"/><lb break="no"/>`.
+Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn, Leerzeichen zwischen zwei Wörtern stehen stets vor dem Element, damit die korrekte Darstellung in der Lesefassung gewahrt bleibt [Anm. jfranz: dies ist nicht unbedingt nötig, nochmal besprechen]. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Im Gegensatz zu Bindestrichen werden Trennungsstriche  nicht als Text transkribiert, sondern durch das Element `<g ref="#typoHyphen"/>` repräsentiert. Die Funktion der Worttrennung wird außerdem dadurch angegeben, dass das folgende "line beginning" mit dem Attribut @break versehen wird: `<lb break="no"/>`.
 
 Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über das Attribut @rendition="simple|bulleted|numbered"
 ```
 <list rendition="simple">
-  <item>I. 6 Klavierstücke</item>
-  <item>II. Lied für Harm. Celesta u. Harfe</item>
-  <item>III. Pierrot lunaire.</item>
+    <item>I. 6 Klavierstücke</item>
+    <item>II. Lied für Harm. Celesta u. Harfe</item>
+    <item>III. Pierrot lunaire.</item>
 </list>
 ```
 
-Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datum), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet
+Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet
 ```
 zentriert: <p rendition="#c">
 rechts: <p rendition="#r">
 links: <p rendition="#l">
 ```
 
-Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort (Attribut place="mTop|left|right|mBottom") und Urheber (@hand="author|addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
+Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort (Attribut @place="mTop|left|right|mBottom") und Urheber (@hand="author|addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
 Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichntet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
 
 [Notenbeispiele, Bilder]
