@@ -514,7 +514,7 @@ Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitp
         <date when="1899-08-09"/> 
         Text: <persName role="text" key="p_842">Richard Dehmel</persName>
     </bibl>
- [...]
+    [...]
     <bibl n="4">
         <title ref="[...]">Waldsonne</title>
         <date when="1900"/> 
