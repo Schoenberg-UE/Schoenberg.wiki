@@ -25,7 +25,7 @@
 * hochgestellt: `<hi rendition="#sup>` _[ediarum.Base]_
 * Anstreichung am Rand ohne spezifischen Ort: `<hi rendition="#mMM>` _[ediarum.Base]_
 * Anstreichung links am Rand: `<p rendition="#ll">` --> "line left"
-* Anstreichung rechts am Rand: `<p rendition="#rl">` --> "line right"
+* Anstreichung rechts am Rand: `<p rendition="#lr">` --> "line right"
 * Doppelte Anstreichung links am Rand: `<p rendition="#lll">` --> "line line left"
 * Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">` --> "line line right"
 
