@@ -58,7 +58,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 </seriesStmt>
 ```
 "source description" `<sourceDesc>` dokumentiert die Überlieferung des Texts:  
-Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die automatisch vergebene ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
+Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die automatisch vergebene [P: ?]ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
 <msDesc>
     <msIdentifier>
@@ -86,7 +86,7 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
 </listWit>
 ```
 
-Das Segment „profile description“ enthält korrespondenz-spezifische Metadaten.
+Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
 
 Absender Name, Ort und Datum; Empfänger Name und Ort:  
 Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als konkrete Daten [P: ...sowohl als genauer Zeitpunkt] mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden.
@@ -125,7 +125,7 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, 
    </keywords>
 </textClass>
 ```
-Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekturen werden in der Revision Description dokumentiert:
+Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert:
 `<revisionDesc>
      <change when="2021-09-07" who="PK">Datum korr.</change>
  </revisionDesc>`
@@ -135,7 +135,7 @@ Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekt
 Die Transkription umfasst:  
 * das Manuskript bzw. Typoskript des Verfassers/der Verfasser  
 * Korrekturen und Annotationen von Verfasser, Empfänger sowie in die Korrespondenz involvierten Dritten  
-* Vordrucke von Briefköpfen sowie korrespondenzspezifischen Formularen und Stempel
+* Vordrucke von Briefköpfen und korrespondenzspezifischen Formularen sowie Stempel
 * Bildunterschriften auf Ansichtskarten
 
 Nicht berücksichtigt werden:  
@@ -150,7 +150,7 @@ Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftex
 
 **allgemeine Textstrukturen**
 
-Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im seltenen Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern [P: wird gegendert und wenn ja wie?] an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine in sich geschlossene Briefstruktur aufweisen.
+Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im seltenen Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern [P: wird gegendert und wenn ja wie?] an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine in sich geschlossene [P: " eine in sich geschlossene" würde ich streichen, in dem Fall wären sie ja eigene Briefe?] Briefstruktur aufweisen.
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1" facs="xyz"/>` [wie genau lautet das?] Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert.
 
