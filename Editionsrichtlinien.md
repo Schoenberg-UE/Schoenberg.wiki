@@ -250,7 +250,7 @@ Postskriptum
 
 Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält mindestes einen Absatz. 
 
-* Textbearbeitungen des Autors
+### Textbearbeitungen des Autors
 
 **Hervorhebungen**
 
