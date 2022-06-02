@@ -17,7 +17,7 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf den i
 Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die projektspezifisch für alle Dokumente weitgehend gleich lauten, sowie korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 [Anm. jfranz: Schreibung "projektspezifisch" vs. "korrespondenz-spezifisch", oder "Korrespondenz-spezifisch" (vgl. Ediarum Base Manual)??]
 
-* Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch.
+Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch.
 
 Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum  
 Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben.
@@ -86,7 +86,7 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
 </listWit>
 ```
 
-* Das Segment „profile description“ enthält korrespondenz-spezifische Metadaten.
+Das Segment „profile description“ enthält korrespondenz-spezifische Metadaten.
 
 Absender Name, Ort und Datum; Empfänger Name und Ort:  
 Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als konkrete Daten [P: ...sowohl als genauer Zeitpunkt] mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden.
@@ -133,16 +133,16 @@ Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekt
 ### Textübertragung, Codierung und Textdarstellung
 
 Die Transkription umfasst:  
-das Manuskript des Verfassers/der Verfasser  
-Korrekturen und Annotationen von Verfasser, Empfänger sowie in die Korrespondenz involvierten Dritten  
-Vordrucke von Briefköpfen sowie korrespondenzspezifischen Formularen und Stempel
-Bildunterschriften auf Ansichtskarten
+* das Manuskript bzw. Typoskript des Verfassers/der Verfasser  
+* Korrekturen und Annotationen von Verfasser, Empfänger sowie in die Korrespondenz involvierten Dritten  
+* Vordrucke von Briefköpfen sowie korrespondenzspezifischen Formularen und Stempel
+* Bildunterschriften auf Ansichtskarten
 
 Nicht berücksichtigt werden:  
-autographe Seitenzahlen  
-Post- sowie Eingangs-/Beantwortet-Stempel  
-allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
-archivarische Zusätze 
+* autographe Seitenzahlen  
+* Post- sowie Eingangs-/Beantwortet-Stempel  
+* allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
+* archivarische Zusätze 
 
 Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand [Anm. jfranz: Wie ist das gemeint?] begründet sind, werden vorgenommen (siehe unten). Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
 
