@@ -259,10 +259,11 @@ Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache
 Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:
 
 Anstreichung links am Rand: `<p rendition="#ll">`  
-Anstreichung rechts am Rand: `<p rendition="#rl">`  
+Anstreichung rechts am Rand: `<p rendition="#lr">`  
 Doppelte Anstreichung links am Rand: `<p rendition="#lll">`  
 Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">`  
 
+[P: ]
 Randanstreichungen, die sich nicht über ganze Absätze erstrecken, können mittels `<hi>` ausgezeichnet werden:
 
 Beidseitige Anstreichung am Rand, die sich nicht über ganze Absätze erstrecken: `<hi rendition="#ll #rl>`
