@@ -508,7 +508,7 @@ Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen f
     [...]                     
 </note>
 ``` 
-Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitpunkten als Einzelwerke komponierten Liedern zusammengestellt wurden oder Texte mehrerer Dichter vertont wurden, bedarf deren Codierung einer entsprechenden Anpassung. [P: Vorschlag: "Liederhefte, insofern es sich bei ihnen mitunter eigentlich um Zusammenstellungen von Einzelwerken (mit unterschiedlichen Textautoren) unter einer Opusnummer handelt, bedürfen einer entsprechenden Anpassung im Register:"]Im `<note>`-Element werden hierfür für jedes Einzelwerk [P: =Lied?] Informationen im Element "bibliographic citation" (`bibl`) hinterlegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor des einzelnen Liedes. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
+Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitpunkten als Einzelwerke komponierten Liedern zusammengestellt wurden oder Texte mehrerer Dichter vertont wurden, bedarf deren Codierung einer entsprechenden Anpassung. [P: Vorschlag: "Liederhefte, insofern es sich bei ihnen mitunter eigentlich um Zusammenstellungen von Einzelwerken (mit unterschiedlichen Textautoren) unter einer Opusnummer handelt, bedürfen einer entsprechenden Anpassung im Register:"]Im `<note>`-Element werden für jedes Einzelwerk [P: =Lied?] Informationen unter "bibliographic citation" (`bibl`) abgelegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor des einzelnen Liedes. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
 
 ```
 <note>
@@ -530,7 +530,7 @@ Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitp
 
 **Schriften**
 
-Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und anderen in der Korrespondenz genannten Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis ([Bungardt et al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
+Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und anderen in der Korrespondenz genannten Schriften hinterlegt [P: "Hier finden sich die in der Korrespondenz genannten Schriften Arnold Schönbergs und anderer Autoren." (warum die Autoren überhaupt erwähnen?)]. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis (Bungardt et al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
 ```
 <bibl xml:id="schriften.1">
     <author role="text">
@@ -551,7 +551,7 @@ Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und anderen 
 ```
 **[Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/library)**
 
-In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem Texte, die nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag:  
+In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem Texte, die [P: "zeitgenössische Texte, die zwar schriftlich vorliegen, aber nicht im engeren literarischen Sinne als Schriften gelten können." oder so ähnlcih?]nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag:  
 `<rs type="bibl" key="zotero-4528359-LLD84FJP">Neues Wiener Journal 1904, S. 7</rs>`
  
 Diese Richtlinien sind lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/).
