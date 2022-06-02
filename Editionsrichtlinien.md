@@ -112,8 +112,8 @@ Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, A
 Korrespondenzzusammenhang des Briefes; chronologisch vorhergehender und nachfolgender Brief werden innerhalb der Edition verlinkt:
 ```
 <correspContext>
-         <ref type="next" target="letter.23855">Brief vom 6. Juni 1914</ref>
-         <ref type="prev" target="letter.1232">Brief vom 14. Mai 1914</ref>
+         <ref type="next" target="letter.23855">Brief vom 6. Juni 1914 [P: hier sollte vermutlich der normale Brieftitel stehen: Arnold Schönberg an F. M. Geidel, 6. Juni 1914]</ref>
+         <ref type="prev" target="letter.1232">Brief vom 14. Mai 1914 [dito]</ref>
 </correspContext>
 ```
 Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf
