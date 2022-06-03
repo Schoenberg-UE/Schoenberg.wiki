@@ -53,6 +53,7 @@ Bsp:
 ### Sprache/Formulierungen
 
 * Der Inhalt von Aufsätzen und Kritiken etc. wird im Präsens referiert („In der Neuen Freien Presse vom 11. März 1913 bespricht Richard Batka ...“)
+[P: bei der Schilderung von Vorzeitigkeit kommt man hier schnell in Schwierigkeiten, womöglich müssen wir flexibler sein...]
 * Monate und Jahreszahlen werden im Kommentar immer vollständig ausgeschrieben, z. B. 
 „3. April 1911“ statt 3.4.11, auch „1914–1924“ statt „1914-24“.
 * Seitenzahlen: S. 241–244 [nicht 241–44].
