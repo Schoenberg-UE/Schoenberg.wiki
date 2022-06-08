@@ -62,4 +62,5 @@ Bsp:
 * Kommentare enden stets mit Punkt.
 * Formulierungsvorschläge: "Verschollen." (Dokumente/Quellen); "Nicht ermittelt" (Events); "Nicht identifiziert" (Personen)
 * Werke mit Fassungen: "Verklärte Nacht op. 4 (Einrichtung für Streichorchester (1917))"
+* mehrere Quellen in der Klammer werden mit semikolon getrennt
 
