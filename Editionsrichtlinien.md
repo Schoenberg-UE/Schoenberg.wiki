@@ -1,4 +1,4 @@
-Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Innerhalb der Hybrid-Edition erfüllt die digitale Ausgabe schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung der Quellen sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe und darüber hinaus weisenden kommentarrelevanten Quellen. [Anm. jfranz: "[...] von darüber hinaus weisenden kommentarrelevanten Quellen"(?)][P: ich würde "innerhalb der Ausgabe" und "der Quellen" rausnehmen (redundant) und schreiben: "vollständigen Verfügbarmachung sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz und der darüber hinausweisenden kommentarrelevanten Quellen."?]
+Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Innerhalb der Hybrid-Edition erfüllt die digitale Ausgabe schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe und mit darüber hinaus weisenden kommentarrelevanten Quellen.
 
 ### Edierte Textsorten
  
@@ -14,8 +14,7 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf den i
 
 ### Codierung von Metadaten
 
-Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die projektspezifisch für alle Dokumente weitgehend gleich lauten, sowie korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
-[Anm. jfranz: Schreibung "projektspezifisch" vs. "korrespondenz-spezifisch", oder "Korrespondenz-spezifisch" (vgl. Ediarum Base Manual)??]
+Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Projekt-spezifisch für alle Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 
 Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch.
 
@@ -58,7 +57,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 </seriesStmt>
 ```
 "source description" `<sourceDesc>` dokumentiert die Überlieferung des Texts:  
-Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die automatisch vergebene [P: ?]ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
+Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
 <msDesc>
     <msIdentifier>
@@ -77,11 +76,13 @@ Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeich
 </msDesc>
 ```
 Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen:
-[Anm. jfranz: nochmal besprechen!!!!]
+
 ```
 <listWit>
   <witness>
-    <rs type="bibl" key="zotero-4528359-JTE8H4E2">Schönberg 2008</rs>
+    <bibl type"print">
+      <rs type="bibl" key="zotero-4528359-JTE8H4E2">Schönberg 2008</rs>
+    </bibl>
   </witness>
 </listWit>
 ```
@@ -89,7 +90,7 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
 Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
 
 Absender Name, Ort und Datum; Empfänger Name und Ort:  
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als konkrete Daten [P: ...sowohl als genauer Zeitpunkt] mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie möglich angegeben, d. h. bei unvollständigen Angaben im Brief ggf. ergänzt.
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie möglich angegeben, d. h. bei unvollständigen Angaben im Brief ggf. ergänzt.
 ```
 <correspDesc>
    <correspAction type="sent">
@@ -144,15 +145,15 @@ Nicht berücksichtigt werden:
 * allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
 * archivarische Zusätze 
 
-Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand [Anm. jfranz: Wie ist das gemeint?] begründet sind, werden vorgenommen (siehe unten). Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
+Die diplomatische Umschrift zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand originalgetreuer Nachbildung begründet sind, werden vorgenommen (siehe unten). Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
 
 ### Textstrukturen
 
 **allgemeine Textstrukturen**
 
-Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im seltenen Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern [P: wird gegendert und wenn ja wie?] an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine in sich geschlossene [P: " eine in sich geschlossene" würde ich streichen, in dem Fall wären sie ja eigene Briefe?] Briefstruktur aufweisen.
+Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im seltenen Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern [P: wird gegendert und wenn ja wie?] an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine Briefstruktur aufweisen.
 
-Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "facs" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1" facs="xyz"/>` [wie genau lautet das?] Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert.
+Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "xml:id" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1"/>` Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. [überarbeiten]
 
 Absätze werden getreu der Vorlage als "paragraph" (`<p/>`) ausgezeichnet und durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
@@ -184,15 +185,19 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metama
 
 **Brief-spezifische Textstrukturen**
 
-Der Briefanfang `<opener>` umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum und Anredeformel. [Anm. jfranz: generell ja, aber wir haben die Anredeformal aus dem opener herausgenommen]
+Der Briefanfang `<opener>` umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum. 
 
-Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält über 80 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf einen Identifier und einen Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung zu Gunsten einer näherungsweisen Positionierung verzichtet wird. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
+Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält über 80 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf einen Identifier und einen Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes  "segment" kenntlich gemacht. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
 ``` 
-<stamp sameAs="stamp.17">
-    <orgName key="org.1">Universal-Edition· A. G.</orgName>
-    <lb/><placeName key="place.9.11.6.12">WIEN· I· KARLSPLATZ 6</placeName>
-    <lb/>Musikvereinsgebäude / Tel. U 47-5-85
-    <lb/><placeName key="place.2.20.8">LEIPZIG· KARLSTRASSE 10</placeName>
+<stamp xml:id="stamp.16">
+  <orgName key="org.65">F. M. GEIDEL</orgName>, LEIPZIG
+    <lb/>Anstalt für
+    <lb/>Notenstich, Notendruck und Anastatischen Druck
+    <lb/>Stein- und Buchdruckerei, Notensatz, Stereotypie
+    <lb/>Lithographie, Autographie und Buchbinderei 
+    <lb/>Fernsprecher 36 ···· Bank-Konto: Frege &amp; Co., Leipzig
+    <lb/>Leipzig, den <seg hand="author">5. Juni</seg> 191<seg hand="author">4.</seg>
+    <lb/><placeName key="place.2.20.7">Wittenbergerstraße 23</placeName>
 </stamp>
 ``` 
 Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codiert.
