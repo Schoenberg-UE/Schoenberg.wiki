@@ -215,12 +215,6 @@ Ist eine Datumszeile (`<dateline>`) am Briefanfang vorhanden, wird diese transkr
   <placeName key="place.2.4.1">Halensee</placeName>, <date when="1905-06-15">15.VI.05</date>
 </dateline>
 ```
-Die Datumszeile kann ebenfalls Stempel und vorgedruckte Textteile enthalten; in diesem Fall wird die Datumszeile als `<stamp>` codiert, die handschriftliche Einfügung als "segment", das dem Schreiber zugeordnet wird
-```
-<dateline>
-  <stamp>Wien, am <seg hand="#author"><date when="1902-04-16">16. April 1902</date>.</seg></stamp>
-</dateline>
-```
 Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, in dieser Edition jedoch zwischen der Brieferöffnung und dem ersten Textabsatz eingefügt, um den unterschiedlichen Formatierungen als vom Haupttext abgesetzte Anrede bzw. in die erste Zeile integrierte Floskel (@rendition="inline") gerecht zu werden.
 ```
 </opener>
@@ -259,7 +253,7 @@ Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält
 
 **Hervorhebungen**
 
-Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Wörter, die nicht zur Gänze unterstrichen sind, werden in der Transkription ganz unterstrichen, außer es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). [P: Vorschlag für den ganzen Satz: "Teilweise unterstrichene Wörter werden in der Transkription als vollständig unterstrichen aufgefasst, es sei denn es sprechen inhaltliche Gründe dagegen."] Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen codiert und angezeigt[P: wiedergegeben]. Unterstreichungen von Unterschriften werden nicht codiert.
+Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Teilweise unterstrichene Wörter werden in der Transkription als vollständig unterstrichen aufgefasst, es sei denn es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen wiedergegeben. Unterstreichungen von Unterschriften werden nicht codiert.
 
 Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:
 
