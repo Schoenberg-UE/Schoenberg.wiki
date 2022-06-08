@@ -371,7 +371,7 @@ Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Lesev
 
 Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften sowie Verweise und Kommentare.
  
-Datumsangaben: `<date when="JJJJ-MM-TT">` [P: redundant, das wurde oben schon erklärt mit der ISO norm...]
+Datumsangaben: siehe oben 
 
 Personen, Organisationen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft.  
 Sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten eine Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
@@ -389,13 +389,13 @@ Diese Auszeichnungsarten werden nicht nur innerhalb der Brieftexte, sondern glei
 
 **Verweise**  
 Im Brieftext genannte Schreiben werden, wenn möglich, verlinkt:  
-`<ref target="letter.21762">Ihr gesch. Schreibens vom 30. d.</ref>` [Anm. jfranz: Wie viel Text wird vom Link umschlossen?]  
-Es können aber auch Verweise auf konkrete Textstellen gesetzt werden.  
+Ihr gesch. `<ref target="letter.21762">Schreiben</ref>` vom 30. d. 
+Es können aber auch Verweise auf konkrete Textstellen gesetzt werden. 
 Verweisziel:  
 `<anchor type="target" xml:id="start_yr2_k34_3tb"/>1<anchor type="target" xml:id="stop_yr2_k34_3tb"/>`  
 Briefstelle, von der aus verwiesen wird:  
 `<metamark target="letter.23855#start_yr2_k34_3tb">1.X</metamark>`
-[P: das Beispiel mit "1.X" ist zwar richtig, aber als LeserIn würde ich nicht verstehen, worum es hier geht. vielleicht ein besser "sprechendes" Beispiel finden?]             
+[besser "sprechendes" Beispiel finden?]             
 
 **Kommentar**
 
@@ -416,7 +416,7 @@ In der Online-Ausgabe erfüllen die Register weitreichendere Funktionen als die 
 
 **Personen**
 
-Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" für regional spezifische Angaben [P: ?] – etwa im Österreichischen Musiklexikon – können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten   Standardnamen erfassen können, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Aufgenommen werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten; Kurzbiographien werden nur für ausgewählte Personen bereitgestellt. 
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten Standardnamen erfassen können, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiterkürzel). Aufgenommen werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten; Kurzbiographien werden nur für ausgewählte Personen bereitgestellt. 
 ```
 <person xml:id="p_1538">
     <idno type="uri">http://d-nb.info/gnd/116755121</idno>
@@ -473,7 +473,7 @@ Die Einträge des Ortsregisters sind in einer hierarchischen Struktur gegliedert
 
 **Musikalische Werke**
 
-Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autoren wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird als Text [P: "als Text" streichen?] inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird mit "reference" `<ref type="partOf" target="#werke.13"/>` ein Bezug zu verwandten Einträgen hergestellt. Es folgen Entstehungsdatum bzw. -zeitraum, ein Link zum Werkeintrag in der Werk- und Quellendatenbank des ASC, sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autoren wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird mit "reference" `<ref type="partOf" target="#werke.13"/>` ein Bezug zu verwandten Einträgen hergestellt. Es folgen Entstehungsdatum bzw. -zeitraum, ein Link zum Werkeintrag in der Werk- und Quellendatenbank des ASC, sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
 
 ```
 <author role="composition">
@@ -507,7 +507,7 @@ Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen f
     [...]                     
 </note>
 ``` 
-Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitpunkten als Einzelwerke komponierten Liedern zusammengestellt wurden oder Texte mehrerer Dichter vertont wurden, bedarf deren Codierung einer entsprechenden Anpassung. [P: Vorschlag: "Liederhefte, insofern es sich bei ihnen mitunter eigentlich um Zusammenstellungen von Einzelwerken (mit unterschiedlichen Textautoren) unter einer Opusnummer handelt, bedürfen einer entsprechenden Anpassung im Register:"]Im `<note>`-Element werden für jedes Einzelwerk [P: =Lied?] Informationen unter "bibliographic citation" (`bibl`) abgelegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor des einzelnen Liedes. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
+Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedlichen Textautoren zusammenfassen, bedürfen einer entsprechend angepassten Codierung. Im `<note>`-Element werden für jedes Lied Informationen unter "bibliographic citation" (`bibl`) abgelegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
 
 ```
 <note>
@@ -529,7 +529,7 @@ Aufgrund des Umstandes, dass Liederhefte mitunter aus zu unterschiedlichen Zeitp
 
 **Schriften**
 
-Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und anderen in der Korrespondenz genannten Schriften hinterlegt [P: "Hier finden sich die in der Korrespondenz genannten Schriften Arnold Schönbergs und anderer Autoren." (warum die Autoren überhaupt erwähnen?)]. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis (Bungardt et al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
+Im Schriftenregister sind Einträge in der Korrespondenz genannten Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis (Bungardt et al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
 ```
 <bibl xml:id="schriften.1">
     <author role="text">
@@ -550,7 +550,7 @@ Im Schriftenregister sind Einträge zu Schriften Arnold Schönbergs und anderen 
 ```
 **[Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/library)**
 
-In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem Texte, die [P: "zeitgenössische Texte, die zwar schriftlich vorliegen, aber nicht im engeren literarischen Sinne als Schriften gelten können." oder so ähnlcih?]nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag:  
+In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem zeitgenössische Texte, die nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag:  
 `<rs type="bibl" key="zotero-4528359-LLD84FJP">Neues Wiener Journal 1904, S. 7</rs>`
  
 Diese Richtlinien sind lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/).
