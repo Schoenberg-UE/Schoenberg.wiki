@@ -158,7 +158,7 @@ Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "p
 Absätze werden getreu der Vorlage als "paragraph" (`<p/>`) ausgezeichnet und durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
 
-Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn, Leerzeichen zwischen zwei Wörtern stehen stets vor dem Element, damit die korrekte Darstellung in der Lesefassung gewahrt bleibt [Anm. jfranz: dies ist nicht unbedingt nötig, nochmal besprechen]. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Im Gegensatz zu Bindestrichen werden Trennungsstriche  nicht als Text transkribiert, sondern durch das Element `<g ref="#typoHyphen"/>` repräsentiert. Die Funktion der Worttrennung wird außerdem dadurch angegeben, dass das folgende "line beginning" mit dem Attribut @break versehen wird: `<lb break="no"/>`.
+Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Im Gegensatz zu Bindestrichen werden Trennungsstriche  nicht als Text transkribiert, sondern durch das Element `<g ref="#typoHyphen"/>` repräsentiert. Die Funktion der Worttrennung wird außerdem dadurch angegeben, dass das folgende "line beginning" mit dem Attribut @break versehen wird: `<lb break="no"/>`.
 
 Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über das Attribut @rendition="simple|bulleted|numbered"
 ```
@@ -399,7 +399,7 @@ Briefstelle, von der aus verwiesen wird:
 
 **Kommentar**
 
-Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe [P: miteinander und] mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von Links zu anderen verfügbaren Quellen und Datenbanken genutzt.
+Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von Links zu anderen verfügbaren Quellen und Datenbanken genutzt.
 
 Kommentare werden vom Element "arbitrary segment" mit Attribut @type="comment" umfasst, welches zwei Elemente beinhaltet: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element enthält den Kommentarinhalt. 
 ```
@@ -448,7 +448,7 @@ Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und
 <org xml:id="org.1" type="publisher">
  <idno type="uri">http://d-nb.info/gnd/2045143-X</idno>
  <orgName type="reg">Universal-Edition</orgName>
- <orgName type="alt">Universal Edition</orgName> [Anm. jfranz: brauchen wir das?]
+ <orgName type="alt">Universal Edition</orgName>
  <orgName type="acronym">UE</orgName>
  <location>
   <placeName key="place.2.20.8">Leipzig, Karlstr. 10</placeName>
