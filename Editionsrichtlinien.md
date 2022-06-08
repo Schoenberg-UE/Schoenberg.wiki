@@ -270,8 +270,8 @@ Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi ren
 
 gesperrter Text: `<hi rendition="#g">`  
 hochgestellt: `<hi rendition="#sup>`  
-Fett: `<hi rendition="#b">` [verwenden wir das?]  
-kursiv: `<hi rendition="#i">` [verwenden wir das?]  
+Fett: `<hi rendition="#b">`
+kursiv: `<hi rendition="#i">`
 
 Eine Kombination mehrerer Werte kann ebenfalls erfolgen z. B.: `<hi rendition="#sup #u">`
 
@@ -281,7 +281,7 @@ Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen 
 Tilgung  
 durch Streichung: `<del rendition="#s">`  
 durch Überschreibung: `<del rendition="#ow">`  
-durch Radieren: `<del rendition="#erased">` [kommt das vor?]    
+durch Radieren: `<del rendition="#erased">`   
 Hinzufügungen    
 Über der Zeile: `<add place="superlinear">`  
 Unter der Zeile: `<add place="sublinear">`  
@@ -297,7 +297,7 @@ Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und 
   <add place="superlinear">etwas</add>
 </subst>
 ```
-Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. [Anm. jfranz][Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert.] Bei Überschreibungen erscheint die korrigierte Fassung in der Transkription, der ursprüngliche Text wird durch ein Kommentarfenster vermittelt ("korr. aus [gestr. Text]").
+Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. Bei Überschreibungen erscheint die korrigierte Fassung in der Transkription, der ursprüngliche Text wird durch ein Kommentarfenster vermittelt.
 
 ### Textauszeichnung durch Herausgeber 
 
