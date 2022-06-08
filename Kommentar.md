@@ -36,12 +36,12 @@ ggf. Programm verlinken
 ### Material
 
 Bsp:
-Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Restauflage (U.E. 2993): 7. Oktober 1910.
+Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Restauflage: 4. Oktober 1910.
 
 `<seg type="comment">
 <orig>Partitur</orig><note xml:id="nnly_qsv_3tb">
 <ref target="http://archive.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=1150&amp;werke_id=404&amp;id_gatt=&amp;id_untergatt=&amp;herkunft=allewerke">Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea)</ref>.
-Erscheinungsdatum Restauflage (U.E. 2993): 7. Oktober 1910.</note></seg>`
+Erscheinungsdatum Restauflage: 4. Oktober 1910.</note></seg>`
 
 * Angaben zum Erscheinungsdatum NUR wenn unmittelbar relevant.
 [P: wie wird mit Plattenaufnahmen verfahren? vgl. 17375]
