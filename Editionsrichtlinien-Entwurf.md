@@ -99,6 +99,6 @@
 ### Diverses
 
 * Bei Postkarten werden folgende Begriffe verwendet: recto (= p.1 Adressseite, zuerst angezeigt und codiert) und verso (= p.2 Rückseite).
-* Auf Kursivierung von Werktiteln verzichten wir [P: das heisst man kann sie im Fließtext nur daran erkennen, dass ein link draufliegt?]
+* Auf Kursivierung von Werktiteln verzichten wir [P: das heisst man kann sie im Fließtext nur daran erkennen, dass ein link draufliegt? --> vorläufige Lösung: wir zeichnen Werke mit <bibl type="work"> aus, sodass wir in einem späteren bearbeitungsschritt leicht änderungen (z.b. Formatierung etc) vornehmen können...]
 * Anapher Auszeichnung wird bei indirekten Personen- und Ortsangaben ("Herr Direktor", "in die Heimat") benutzt
 * Unterstreichungen in Unterschriften werden stillschweigend ignoriert
