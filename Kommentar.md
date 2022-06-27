@@ -21,6 +21,8 @@ Wie Georg von Frundsberg von sich selber sang op. 3/1 (UA), Warnung op. 3/3 (UA)
 Erwartung op. 2/1 (UA), Schenk mir deinen goldenen Kamm op. 2/2 (UA)</p>
 <p>Walter Pieau, Gesang; Alexander Zemlinsky (?), Oskar C. Posa (?), Gustav Grube (?), Klavier (Rathgeber-Heitler 2017, S. 421-422.)</p>
 
+...
+<p>Marcel Darrieux und R. Serret, Violine; [...]</p>
 
 <p>6. März 1914, Leipzig, Alberthalle</p>
 <p>Arnold Schönberg, Gurre-Lieder</p>
