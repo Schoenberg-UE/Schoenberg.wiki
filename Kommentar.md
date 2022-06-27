@@ -71,5 +71,6 @@ Bsp:
 * mehrere Quellen in der Klammer werden mit semikolon getrennt
 * Autor und Bearbeiter werden mit "/" getrennt: "Johann Sebastian Bach/Arnold Schönberg: Präludium und Fuge in Es-Dur für Orgel BWV 552"
 * P: Standardformat für Musikwerke: "Sinfonie Nr. 1 in C-Dur op. 1", ... wird Köchel, Hoboken etc angegeben?
+* P: werden ausländische Namen übersetzt: Stockholmer Konzertgesellschaft oder Konsertföreningens orkester?
 
 
