@@ -304,6 +304,8 @@ Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran 
 **Stillschweigende Vereinheitlichungen**
 
 Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben (siehe oben).
+
+Endsilbenverschleifungen werden stillschweigend aufgelöst.
  
 Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von originaler Abstand- und Zeichenlänge normalisiert.
 
