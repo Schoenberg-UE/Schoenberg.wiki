@@ -326,7 +326,7 @@ Wortwiederholungen am Seitenumbruch/Zeilenumbruch werden stillschweigend korrigi
 Unlesbarer Text    
 Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen/Wörter angegeben werden soll. Die Darstellung erfolgt durch "[...]" und textkritische Anmerkung.
 Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="char"/>`
-Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="char"/>`
+Durchstreichung, Text darunter unleserlich: `<del rendition="#s"><gap reason="illegible" quantity="2" unit="char"/></del>`
 
 Unsichere Lesart  
 `<unclear reason="illegible|covered" cert="high|medium|low|unkown">` 
