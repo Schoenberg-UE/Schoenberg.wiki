@@ -39,7 +39,7 @@ Erwartung op. 2/1 (UA), Schenk mir deinen goldenen Kamm op. 2/2 (UA)</p>
 
 
 Programmzettel direkt verlinken; Ankündigungen/Nachberichte in Zeitschriften in Zotero aufnehmen
-[Frage: wenn dasselbe Konzertprogramm an mehreren Daten wiederholt wird, wäre es wohl sinnvoll, das Programm nur 1mal wiederzugeben, oder? ("6./7. Oktober 1932"]
+Bei Wiederholungen des Konzerts Programm nur einmal angeben mit allen Daten in der ersten Zeile ("6. Oktober 1932, 7. Oktober 1932")
 
 ### Material
 
