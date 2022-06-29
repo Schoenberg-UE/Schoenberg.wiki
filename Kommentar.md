@@ -80,7 +80,7 @@ Bsp:
 * mehrere Quellen in der Klammer werden mit semikolon getrennt
 * Autor und Bearbeiter werden mit "/" getrennt: "Johann Sebastian Bach/Arnold Schönberg: Präludium und Fuge in Es-Dur für Orgel BWV 552"
 * P: Standardformat für Musikwerke: "Sinfonie Nr. 1 op. 1", opus ODER köchel/WAB etc
-* P: werden ausländische Namen übersetzt: Stockholmer Konzertgesellschaft oder Konsertföreningens orkester?
-* Namen werden grundsätzlich ausgeschrieben, bei mehrfachnennung reicht Nachname.
+* P: werden ausländische Namen übersetzt: Stockholmer Konzertgesellschaft oder Konsertföreningens orkester? => siehe GND, wenn dort kein Eintrag nach Programm richten
+* Namen werden grundsätzlich ausgeschrieben, bei Mehrfachnennung reicht Nachname.
 
 
