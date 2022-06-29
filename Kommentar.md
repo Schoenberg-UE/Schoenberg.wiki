@@ -68,8 +68,9 @@ Bsp:
 * Seitenzahlen: S. 241–244 [nicht 241–44].
 * Bände des Briefwechsels der Wiener Schule werden nach folgendem Muster zitiert: „BWS, Bd. 3/I, Nr. 155, S. 204 f.“
 * Kommentare enden stets mit Punkt.
-* Formulierungsvorschläge: "Verschollen." (Dokumente/Quellen); "Nicht ermittelt." (Events); "Nicht identifiziert." (Personen); gibt es eine Standardformulierung für ausgefallene/nicht stattfindende Events?
+* Formulierungsvorschläge: "Verschollen." (Dokumente/Quellen); "Nicht ermittelt." (Events); "Nicht identifiziert." (Personen)
 * Werke mit Fassungen: "Verklärte Nacht op. 4 (Einrichtung für Streichorchester (1917))"
+* bei geplanten AS konzerten, bei denen es dann doch nicht dazu kam: "datum, ort, veranstalter. Keine Aufführung eines Schönberg-Werks."
 * mehrere Quellen in der Klammer werden mit semikolon getrennt
 * Autor und Bearbeiter werden mit "/" getrennt: "Johann Sebastian Bach/Arnold Schönberg: Präludium und Fuge in Es-Dur für Orgel BWV 552"
 * P: Standardformat für Musikwerke: "Sinfonie Nr. 1 in C-Dur op. 1", ... wird Köchel, Hoboken etc angegeben?
