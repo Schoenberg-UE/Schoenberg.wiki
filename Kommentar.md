@@ -22,7 +22,7 @@ Erwartung op. 2/1 (UA), Schenk mir deinen goldenen Kamm op. 2/2 (UA)</p>
 <p>Walter Pieau, Bariton; Alexander Zemlinsky, Klavier; Oskar C. Posa, Klavier; Gustav Grube, Klavier (Rathgeber-Heitler 2017, S. 421-422.)</p>
 
 ...
-<p>Marcel Darrieux, Violine; R. Serret, Violine; Alexandre Roëlens, Viola [oder Bratsche?]; Marcel Frécheville, Violoncello [oder Cello?] [...]</p>
+<p>Marcel Darrieux, Violine; R. Serret, Violine; Alexandre Roëlens, Viola; Marcel Frécheville, Violoncello [...]</p>
 
 <p>6. März 1914, Leipzig, Alberthalle</p>
 <p>Arnold Schönberg, Gurre-Lieder</p>
