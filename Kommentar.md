@@ -58,7 +58,7 @@ Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Resta
 </seg>`
 
 * Angaben zum Erscheinungsdatum NUR wenn unmittelbar relevant.
-[P: wie wird mit Plattenaufnahmen verfahren? vgl. 17375]
+[P: wie wird mit Plattenaufnahmen verfahren? vgl. 17375] => in Kommentar angeben
 
 ### Externe Briefe
 
