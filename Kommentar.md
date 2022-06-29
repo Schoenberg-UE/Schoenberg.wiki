@@ -55,7 +55,13 @@ Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Resta
             Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea)
         </ref>. Erscheinungsdatum Restauflage: 4. Oktober 1910 (Buchon 2015, S. ##).
     </note>
-</seg>`
+</seg>
+`
+
+`
+Vier Stücke für gemischten Chor op. 27:
+Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18/2, Quelle C) 
+`
 
 * Angaben zum Erscheinungsdatum NUR wenn unmittelbar relevant.
 [P: wie wird mit Plattenaufnahmen verfahren? vgl. 17375] => in Kommentar angeben
