@@ -64,6 +64,7 @@ Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Resta
 
 Bsp:
 ` Arnold Schönberg an Ferruccio Busoni, 1. April 1920 (<ref @target="link">ASCC 1234</ref>)`
+* bei "externen" externen Briefen kann der link auch direkt auf "X an Y, 1.1.1901" liegen
 
 ### Sprache/Formulierungen
 
