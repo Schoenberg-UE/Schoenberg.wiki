@@ -28,7 +28,7 @@ Erwartung op. 2/1 (UA), Schenk mir deinen goldenen Kamm op. 2/2 (UA)</p>
 <p>Arnold Schönberg, Gurre-Lieder</p>
 <p>Martha Winternitz-Dorda, Tove; Marya Freund, Waldtaube; Alfred Boruttau, Klaus-Narr; Hans Nachod, Waldemar; Albertine Zehme, Sprecherin; Winderstein-Orchester; Leipziger Männerchor; Leipziger Singakademie; Arnold Schönberg, Dirigent (Unger 1914, S. 61.)</p>
 
-<p>15. Februar 1933, Wien, Wiener Konzerthaus</p>
+<p>15. Februar 1933, Wien, Wiener Konzerthaus, mittlerer Konzerthaussaal</p>
 <p>Arnold Schönberg, Stil und Gedanke oder neue und veraltete Musik (Neue Freie Presse 1933 [zotero]; <ref target=“http://archive.schoenberg.at/resources/pages/view.php?ref=13264&search=basicyear%3A1933%2C+basicmonth%3A02&order_by=relevance&offset=0&restypes=12&starsearch=&archive=0&per_page=48&default_sort_direction=DESC&sort=DESC&context=Root&k=&curpos=&go=previous&“>Kalendereintrag Schönbergs</ref>)</p>
 
 
