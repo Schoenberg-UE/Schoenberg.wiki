@@ -19,10 +19,10 @@ Bsp:
 Wie Georg von Frundsberg von sich selber sang op. 3/1 (UA), Warnung op. 3/3 (UA), Hochzeitslied op. 3/4 (UA), Geübtes Herz op. 3/5 (UA)</p>
 <p>Arnold Schönberg, Vier Lieder für eine Singstimme und Klavier op. 2:
 Erwartung op. 2/1 (UA), Schenk mir deinen goldenen Kamm op. 2/2 (UA)</p>
-<p>Walter Pieau, Bariton; Alexander Zemlinsky (?), Oskar C. Posa (?), Gustav Grube (?), Klavier (Rathgeber-Heitler 2017, S. 421-422.)</p>
+<p>Walter Pieau, Bariton; Alexander Zemlinsky, Klavier; Oskar C. Posa, Klavier; Gustav Grube, Klavier (Rathgeber-Heitler 2017, S. 421-422.)</p>
 
 ...
-<p>Marcel Darrieux und R. Serret, Violine; Alexandre Roëlens, Viola [oder Bratsche?]; Marcel Frécheville, Violoncello [oder Cello?] [...]</p>
+<p>Marcel Darrieux, Violine; R. Serret, Violine; Alexandre Roëlens, Viola [oder Bratsche?]; Marcel Frécheville, Violoncello [oder Cello?] [...]</p>
 
 <p>6. März 1914, Leipzig, Alberthalle</p>
 <p>Arnold Schönberg, Gurre-Lieder</p>
