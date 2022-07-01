@@ -69,6 +69,8 @@ Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18
 * Angaben zum Erscheinungsdatum NUR wenn unmittelbar relevant.
 [P: wie wird mit Plattenaufnahmen verfahren? vgl. 17375] => in Kommentar angeben
 
+* Im Falle von Büchern, die in Schönbergs Bibliothek zu finden sind, soll darauf auch im Kommentar hingewiesen werden? z.B. Loewe 1926 [BOOK L32] in ASCC 20229.
+
 ### Externe Briefe
 
 Bsp:
