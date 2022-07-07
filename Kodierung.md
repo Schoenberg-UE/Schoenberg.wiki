@@ -299,4 +299,5 @@ ggf. Kopie, Entwurf
 ### Sonstige
 
 * P.S. `<postscript>`_[ediarum.Base]_
+* Apostroph: `&#8217;`
 
