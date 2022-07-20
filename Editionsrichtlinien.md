@@ -281,7 +281,8 @@ Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen 
 Tilgung  
 durch Streichung: `<del rendition="#s">`  
 durch Überschreibung: `<del rendition="#ow">`  
-durch Radieren: `<del rendition="#erased">`   
+durch Radieren: `<del rendition="#erased">`  
+durch Änderung der Position: `<del rendition="#x">` 
 Hinzufügungen    
 Über der Zeile: `<add place="superlinear">`  
 Unter der Zeile: `<add place="sublinear">`  
