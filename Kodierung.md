@@ -216,7 +216,8 @@ anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#i
 * nach TEI soll der closer strenggenommen EXKLUSIV die closer-Elemente (salute, signed, dateline etc.)  enthalten, ist also strukturell nicht zwingend mit dem letzten "Absatz" eines Briefes identisch!
 
 ### 2 Briefe in einem Dokument
-angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
+* angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
+* Im Falle von größeren Textblöcken NACH dem closer, die weder Randnotizen noch Postscripta sind (bspw. die Tabelle in 17363), verwenden wir eine div type="appendix".
 
 
 ### Mehrere AutorInnen
