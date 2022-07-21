@@ -103,3 +103,4 @@
 * Anapher Auszeichnung wird bei indirekten Personen- und Ortsangaben ("Herr Direktor", "in die Heimat") benutzt
 * Unterstreichungen in Unterschriften werden stillschweigend ignoriert
 * Als Sende- bzw. Empfangsadresse ist immer der Wortlaut auf der Quelle entscheidend, es werden keine erschlossenen Adressen eingetragen.
+* Angaben zu Briefbeilagen: "Beilage: 1 Vertrag, 3 Urheberrechtsabtretungen" kommen in den closer, nicht ins postscript.
