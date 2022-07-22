@@ -1,6 +1,6 @@
 ### Entitäten (durch Registerfunktion)
 
-* Datum: `<date when="1900-01-01" calendar="#Gregorian"/>` [ediarum.Base]
+* Datum: `<date when="1900-01-01"/>` [ediarum.Base]
 * Personenname: `<persName key="person.2">Emil Hertzka</persName>` [ediarum.Base]
 * Organisationsname: `<orgName key="org.3">Kolisch-Quartett</orgName>` [ediarum.Base]
 * Ortsname: `<placeName key="place.1.1">Wien</placeName>` [ediarum.Base]     
