@@ -282,6 +282,7 @@ Brieftitel, Projektteam
 * Kategorisierung Korrespondenzstück
 Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste;
 ggf. Kopie, Entwurf
+* Bei Telegramen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender abgegebene Schriftstück gilt als Entwurf.
 ```
 <textClass>
    <keywords>
