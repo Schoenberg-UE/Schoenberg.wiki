@@ -392,7 +392,7 @@ Brieftitel, Projektteam
 <listWit><witness><!-- [Kurztitel] + Zoterolink --></witness></listWit></sourceDesc>
 
 * Kategorisierung Korrespondenzstück
-Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste;
+Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste, Dokument (als allgemeinen Tag, vgl. 7447);
 ggf. Kopie, Entwurf
 * Bei Telegramen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender abgegebene Schriftstück gilt als Entwurf.
 ```
