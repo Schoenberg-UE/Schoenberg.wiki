@@ -249,6 +249,11 @@ Postskriptum
 
 Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält mindestes einen Absatz. 
 
+Ansichstkarten
+
+Bei Ansichtskarten wird die Bildunterschrift transkribiert 
+`<figure><p>Blick vom Turm des neuen Rathauses nach Westen</p></figure>`
+
 ### Textbearbeitungen des Autors
 
 **Hervorhebungen**
