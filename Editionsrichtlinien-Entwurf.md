@@ -1,3 +1,5 @@
+# ALLGEMEINES
+
 ### Leerzeichen
 
 * „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
