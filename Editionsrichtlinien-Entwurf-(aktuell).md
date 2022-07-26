@@ -8,6 +8,7 @@
 * Abkürzungen standardisiert "P. T.", "d. h."
 
 
+
 ### Sonderzeichen
 
 * Sonderzeichen und Symbole werden laut DIN 5008 mit Leerzeichen getrennt (weil sie als Stellvertreter für ausgeschriebene Wörter gelten):
@@ -106,6 +107,7 @@
 * Unterstreichungen in Unterschriften werden stillschweigend ignoriert
 * Als Sende- bzw. Empfangsadresse ist immer der Wortlaut auf der Quelle entscheidend, es werden keine erschlossenen Adressen eingetragen.
 * Angaben zu Briefbeilagen: "Beilage: 1 Vertrag, 3 Urheberrechtsabtretungen" kommen in den closer, nicht ins postscript.
+* in dem seltenen Falle dass Zeichen in Typoskripten durch ähnliche Zeichen ersetzt werden (I für 1 oder o für 0) wird das inhaltlich richtige Zeichen transkribiert, nicht das Ersatzzeichen.
 
 
 # KODIERUNG
