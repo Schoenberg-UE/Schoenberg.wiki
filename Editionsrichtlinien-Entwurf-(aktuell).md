@@ -281,6 +281,7 @@ Auflösung:
      <abbr>P.T.</abbr>
      <expan>pleno titulo</expan>
 </choice>
+<!-- P: ich vermute mal, dass wir im Falle von PT uns nach der Gross/Kleinschreibung der abkürzung richten? -->
 ```
 _[ediarum.Base]_
 
