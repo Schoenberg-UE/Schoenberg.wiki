@@ -104,7 +104,7 @@
 * Als Telegramminhalt gilt alles, was aufgetippt ist, also auch evtl. unentschlüsselte Abkürzungen/Zahlencodes (vgl. ID 2380)
 * Angaben zum Empfänger inklusive Telegrammadressen ("Musikedition Wien") werden als <address> aufgefasst
 * Bei Telegramen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene Schriftstück gilt als Entwurf.
-* FRAGE: gibt es ein ersatzelement für signed im closer von telegrammen? (Bsp.: ID 19892) ggf. sogar <address>?
+* FRAGE: gibt es ein ersatzelement für signed im closer von telegrammen? (Bsp.: ID 19892) ggf. sogar address?
 
 
 ### Diverses
