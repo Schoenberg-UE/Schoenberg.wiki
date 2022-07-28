@@ -102,6 +102,8 @@
 
 * Sonderzeichen in Telegrammen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Als Telegramminhalt gilt alles, was aufgetippt ist, also auch evtl. unentschlüsselte Abkürzungen/Zahlencodes (vgl. ID 2380)
+* Angaben zum Empfänger inklusive Telegrammadressen ("Musikedition Wien") werden als <address> aufgefasst
+* FRAGE: gibt es ein ersatzelement für signed im closer von telegrammen? (Bsp.: ID 19892) ggf. sogar <address>?
 
 
 ### Diverses
