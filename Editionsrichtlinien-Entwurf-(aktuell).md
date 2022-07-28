@@ -103,6 +103,7 @@
 * Sonderzeichen in Telegrammen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Als Telegramminhalt gilt alles, was aufgetippt ist, also auch evtl. unentschlüsselte Abkürzungen/Zahlencodes (vgl. ID 2380)
 * Angaben zum Empfänger inklusive Telegrammadressen ("Musikedition Wien") werden als <address> aufgefasst
+* Bei Telegramen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene Schriftstück gilt als Entwurf.
 * FRAGE: gibt es ein ersatzelement für signed im closer von telegrammen? (Bsp.: ID 19892) ggf. sogar <address>?
 
 
@@ -404,7 +405,6 @@ Brieftitel, Projektteam
 * Kategorisierung Korrespondenzstück
 Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste, Dokument (als allgemeinen Tag, vgl. 7447);
 ggf. Kopie, Entwurf
-* Bei Telegramen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender abgegebene Schriftstück gilt als Entwurf.
 ```
 <textClass>
    <keywords>
