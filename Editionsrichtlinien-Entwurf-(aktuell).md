@@ -100,12 +100,13 @@
 
 ### Telegramme
 
-* Sonderzeichen in Telegrammen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
-* Als Telegramminhalt gilt alles, was aufgetippt ist, also auch evtl. unentschlüsselte Abkürzungen/Zahlencodes (vgl. ID 2380)
-* Angaben zum Empfänger inklusive Telegrammadressen ("Musikedition Wien") werden als address aufgefasst
-* Angaben zu Datum SOWIE UHRZEIT werden als dateline aufgefasst
-* Bei Telegramen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene Schriftstück gilt als Entwurf.
-* FRAGE: gibt es ein ersatzelement für signed im closer von telegrammen? (Bsp.: ID 19892) ggf. sogar address?
+* Bei Telegrammen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene Schriftstück gilt als Entwurf.
+* Der Entwurf wird analog zu einem Briefentwurf behandelt: vollständige Transkription inkl. Paratext
+* Beim Original wird nur die eigentliche Nachricht transkribiert (also alle Worte, die laut Wortzahl vom Sender aufgegeben wurden), Telegramm Paratext wird ignoriert.
+* Sonderzeichen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
+* Telegrammadressen ("Musikedition Wien") sowohl des Senders als auch des Empfängers werden als address aufgefasst
+* Angaben zu Datum SOWIE UHRZEIT werden als dateline aufgefasst (OBSOLET)
+* Als Telegramminhalt gilt alles, was aufgetippt ist, also auch evtl. unentschlüsselte Abkürzungen/Zahlencodes (vgl. ID 2380) (OBSOLET)
 
 
 ### Diverses
