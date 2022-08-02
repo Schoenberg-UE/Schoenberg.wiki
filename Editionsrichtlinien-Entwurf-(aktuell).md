@@ -188,10 +188,17 @@ von author, addressee, person, unknow
 ### Korrektur durch den Herausgeber
 
 ```
+Korrektur eines sinnentstellenden Zeichens:
 <choice>
    <sic>to</sic>
    <corr>too</corr>
 </choice>
+Streichung eines sinnentstellenden Zeichens (vgl. 7235):
+<choice>
+   <sic>6.</sic>
+   <corr type="deleted"/>
+</choice>
+
 ```
 _[ediarum.Base]_
 
