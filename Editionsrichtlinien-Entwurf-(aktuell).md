@@ -429,6 +429,18 @@ ggf. Kopie, Entwurf
     <orig>Ich bin die auserwählte Passage im Originaltext</orig>
     <note xml:id="xxx"><ref target=url"<Korrekturabzug (Probeseite)</ref> von S. 4 (T. 5–12) und du bist meine Sachanmerkung!</note>
  </seg>` _[ediarum.Base]_
+`<seg type="comment">
+                        <orig>Handbibliothek</orig><note xml:id="nmp5_g4w_3tb">Für Schönbergs
+                            &#8222;Privatkurs über musiktheoretische Fächer beziehungsweise über
+                            Kompositionslehre&#8220; (<ref
+                                target="http://archive.schoenberg.at/letters/letters.php?id_letters=20933&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19"
+                                >Karl von Wiener an Arnold Schönberg, 10. September 1910; ASCC 20933</ref>); Sendung der nicht erhaltenen Liste Schönbergs
+                            ca. 20. Februar 1911 (<ref
+                                target="http://archive.schoenberg.at/letters/letters.php?id_letters=6929&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19"
+                                >Arnold Schönberg an Universal-Edition; ASCC 6929</ref>); Nachfrage des Erhalts 21. Februar 1911 (<ref
+                                target="http://archive.schoenberg.at/letters/letters.php?id_letters=6931&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19"
+                                >Arnold Schönberg an Universal-Edition; ASCC 6931</ref>).</note></seg>`
+
 
 ### Sonstige
 
