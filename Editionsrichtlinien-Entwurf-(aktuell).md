@@ -512,9 +512,11 @@ Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18
 
 ### Externe Briefe
 
+
 Bsp:
-` Arnold Schönberg an Ferruccio Busoni, 1. April 1920 (<ref @target="link">ASCC 1234</ref>)`
+` <ref @target="link">Arnold Schönberg an Ferruccio Busoni, 1. April 1920; ASCC 1234</ref>`
 * bei "externen" externen Briefen kann der link auch direkt auf "X an Y, 1.1.1901" liegen
+* geklammert wird die quelle nur, wenn im kommentar noch was anderes AUSSER der quelle steht.
 
 ### Sprache/Formulierungen
 
