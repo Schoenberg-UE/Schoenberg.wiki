@@ -108,7 +108,7 @@ Es werden sämtliche substanziell für das Schreiben relevante Personen und Inst
 ```
 Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
 
-`<note>Dokument enthält den <ref target="letter.23855">Antwortbrief</ref> von Arnold Schönberg an F. M. Geidel, 6. Juni 1914</note>`
+`<note>Dokument enthält den Antwortbrief von <ref target="letter.23855">Arnold Schönberg an F. M. Geidel, 6. Juni 1914</ref></note>`
 
 Korrespondenzzusammenhang des Briefes; chronologisch vorhergehender und nachfolgender Brief werden innerhalb der Edition verlinkt:
 ```
