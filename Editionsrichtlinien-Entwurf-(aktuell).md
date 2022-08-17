@@ -415,7 +415,7 @@ Brieftitel, Projektteam
 
 * Kategorisierung Korrespondenzstück
 Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste, Dokument (als allgemeinen Tag, vgl. 7447);
-ggf. Kopie, Entwurf
+außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf. die passende Spezifizierung dieser drei Kategorien steht noch aus.
 ```
 <textClass>
    <keywords>
