@@ -15,7 +15,9 @@
 ("5 %", "$ 200", "1.50 RM") !! d. h. % jetzt DOCH mit Leerzeichen!!
 * Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
 * Generell deutsche Anführungszeichen `&#8222;` `&#8220;`
-* Trennungsstriche und Bindestriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche sowie Bis-Striche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben. Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bindestriche ersetzt. In solchen Fällen (Bsp.: "S 50.--" als Geldbetrag) stehen bei uns zwei Bindestrich-Minus.
+* Trennungsstriche und Bindestriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche sowie Bis-Striche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben.
+
+Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bindestriche ersetzt. In solchen Fällen (Bsp.: "S 50.--" als Geldbetrag) wird bei uns zu EINEM Halbgeviertstrich (&#8211;) normalisiert.
 * Brüche werden standardisiert zu "1/2"
 
 
