@@ -133,7 +133,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Werktitel: `<bibl sameAs="werke.31">Komm, Gott, Schöpfer, Heiliger Geist</bibl>` [ediarum.Base]
 * Sachbegriffe:
 * Wenn nicht der Name selbst im Text auftaucht, sondern ein Platzhalter ("mein Monodram", "Herr Direktor") wird auf den betreffenden Registereintrag
-über die "Anapher"-Funktion von Ediarum verwiesen `<rs @type="person" key="p_1538">`
+über die "Anapher"-Funktion von Ediarum verwiesen `<rs @type="person" key="p_1538">` --> NUR das Hauptwort wird indexiert (meine **Frau**)
 * Achtung: Jedes Auftauchen eines indexierten Wortes wird ausgezeichnet, aber nur das 1. Auftauchen einer Anapher.
 * Präzise zu Klären ist noch: Was wird wann ausgezeichnet (Orte/Namen in Adressen, in Anreden etc.)
 
