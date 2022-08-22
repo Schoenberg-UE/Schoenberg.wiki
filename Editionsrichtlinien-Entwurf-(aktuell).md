@@ -62,6 +62,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Ergänzungen sind syntaktisch in den Text integriert: `<add @place="sublinear">` _bezieht sich räumlich auf die Zeile_
 * Anmerkungen sind syntaktisch autonom: `<note @place="mBottom">` _bezieht sich räumlich auf die Seite_
 * der Plan ist, Ergänzungen IM Text anzuzeigen und Anmerkungen im Randbereich (mit irgendeiner Form von Platzhalterzeichen/Markierung)
+* Randanmerkungen werden räumlich an derjenigen Textstelle platziert, auf die sie sich beziehen. Wenn ein solcher Bezug nicht klar auszumachen ist, stehen sie im Kode als letztes Element vor dem Seitenumbruch.
 * bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele (`<anchor>`) markiert und mittels `<note @target="xy">` angesteuert
 * Ergänzungen/Anmerkungen von fremder/Empfängerhand werden im Haupttext transkribiert, mit ´@hand="p_1234"´
 
