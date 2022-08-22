@@ -15,6 +15,7 @@
 ("5 %", "$ 200", "1.50 RM") !! d. h. % jetzt DOCH mit Leerzeichen!!
 * Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
 * Generell deutsche Anführungszeichen `&#8222;` `&#8220;`
+* Apostroph: `&#8217;`
 * Trennungsstriche und Bindestriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche sowie Bis-Striche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben.
 
 Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bindestriche ersetzt. In solchen Fällen (Bsp.: "S 50.--" als Geldbetrag) wird bei uns zu EINEM Halbgeviertstrich (&#8211;) normalisiert.
@@ -353,6 +354,7 @@ anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#i
 * Unterschrift `<signed>` (**ausschließlich** handgeschriebene Unterschriften/Paraphen) _[ediarum.Base]_ anschließender Zeilenumbruch manuell
 * nach TEI soll der closer strenggenommen EXKLUSIV die closer-Elemente (salute, signed, dateline etc.)  enthalten, ist also strukturell nicht zwingend mit dem letzten "Absatz" eines Briefes identisch!
 --> wir weichen diese Regel etwas auf: sofern die salute-Formel nahtlos aus einem Satz hervorgeht ("Ich danke Ihnen für Ihre Hilfe und grüße aufs herzlichste, Ihr...") beginnt der closer mit dem Anfang des Satzes; zwischen dem beginn von closer und dem beginn von salute gibt es also ein paar frei schwebende Worte.
+* P. S. `<postscript>`_[ediarum.Base]_
 
 ### 2 Briefe in einem Dokument
 * angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
@@ -448,11 +450,7 @@ außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf
                                 target="http://archive.schoenberg.at/letters/letters.php?id_letters=6931&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19"
                                 >Arnold Schönberg an Universal-Edition; ASCC 6931</ref>).</note></seg>`
 
-
-### Sonstige
-
-* P.S. `<postscript>`_[ediarum.Base]_
-* Apostroph: `&#8217;`
+### Sonstiges
 
 # KOMMENTAR
 
