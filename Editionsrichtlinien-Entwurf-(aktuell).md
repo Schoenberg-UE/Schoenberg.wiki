@@ -40,6 +40,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * fehlende öäü Striche
 * Geminationsstriche
 * Buchstabenrdeher und kLeine Vershreiber in Typoskripten. Bei Manuskripten auch, aber Achtung vor 4.2
+* Eingefügte Formatierungszeichen (wie das "Absatz"-Zeichen) werden stillschweigend in die jeweilige Formatierung aufgelöst.
 * bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung bzw. Autorgewohnheit entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
 4. Unkommentiert übernommen werden:
 * alte Rechtschreibungen
