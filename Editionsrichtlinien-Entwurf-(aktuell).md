@@ -354,7 +354,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 * Bei   der   Kodierung   von   Adressen   werden   im   Brieftext   die   Elemente `<address>`   und   `<addressline>`  verwendet   (bei   den   Stempeln/Vordrucken vorerst nicht!)
 * addresslines sind prinzipiell als Zeilen aufzufassen (d.h. sie ersetzen lb); ES SEI DENN eine einzige Sinneinheit in der Adresse ist auf mehrere Zeilen verteilt (Bsp.: `<addrLine><persName>Arnold<lb/>Schönberg</persName></addrLine>`)
-* Bei Adressen mit mehreren Ortsangaben wird nur die genaueste Angabe mit dem Ortsregister verknüpft
+* Bei Adressen mit mehreren Ortsangaben wird nur die genaueste Angabe mit dem Ortsregister verknüpft. (Sonderfall: Wenn es einen Hausnamen wie "Villa Stresa" gibt, aber keine Hausnummer, liegt der Link auf der Villa.)
 * `<salute>` als Begrüßung steht _zwischen _`<opener>` und dem ersten `<p>`. Wenn Brieftext ohne Zeilenumbruch an die Anrede anschließt, den ersten Absatz `<p>` mit dem Attribut `@rendition = „#inline“` versehen. 
 
 ### Closer
