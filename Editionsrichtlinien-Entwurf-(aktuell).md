@@ -75,7 +75,8 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 ### Metadaten
 
-* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>Datum erschlossen aus Poststempel/Eingangsstempel/ID 1234 (genaue Terminologie festlegen!)</note>`. "Ort erschlossen" ist auch eine Option.
+* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>Datum erschlossen aus Poststempel/Eingangsstempel/Arnold Schönberg an XY, 12. Juni 1910 </note>`.
+* "Ort erschlossen" ist auch eine Option. --> eigentlich werden erschlossene Orte nicht kodiert!
 * Wenn kein Datum ermittelbar, steht im Brieftitel: „Ohne Datum“.
 
 
