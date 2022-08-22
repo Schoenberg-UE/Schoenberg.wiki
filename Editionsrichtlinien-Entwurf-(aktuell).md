@@ -1,3 +1,10 @@
+# offene Fragen/Probleme
+
+* Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
+* Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
+* P: ich vermute mal, dass wir im Falle von PT uns nach der Gross/Kleinschreibung der abkürzung richten?
+
+
 # ALLGEMEINES
 
 ### Leerzeichen
@@ -549,10 +556,3 @@ Bsp:
 * P: Standardformat für Musikwerke: "Sinfonie Nr. 1 op. 1", opus ODER köchel/WAB/etc., keine Tonartenangabe. Zahlen werden ausgeschrieben (Vier Lieder, nicht 4 Lieder)
 * P: werden ausländische Namen übersetzt: Stockholmer Konzertgesellschaft oder Konsertföreningens orkester? => siehe GND, wenn dort kein Eintrag nach Programm richten
 * Namen werden grundsätzlich ausgeschrieben, bei Mehrfachnennung reicht Nachname.
-
-
-### offene Fragen/Probleme
-
-* Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
-* Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
-* P: ich vermute mal, dass wir im Falle von PT uns nach der Gross/Kleinschreibung der abkürzung richten?
