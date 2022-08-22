@@ -4,7 +4,7 @@
 * Einige Orte passen noch nicht in die Logik unseres Ortsregisters: Amerika, Südamerika, Pötzleinsdorf, Steiermark, Kärnten, Rügen
 * Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
 * P: ich vermute mal, dass wir im Falle von PT uns nach der Gross/Kleinschreibung der abkürzung richten?
-* `<stamp>` ist aktuell nach dem closer nicht erlaubt, das macht Probleme mit vorgedruckten Fußzeilen (17614).
+* `<stamp>` ist aktuell außerhalb von `<p>`, `<closer>` und `<opener>` nicht erlaubt, das macht Probleme mit vorgedruckten Fußzeilen (17614, 17612), die ja eigentlich nicht Teil der Briefsyntax sind.
 * nach aktuellem Stand stehen die umgebenden Leerzeichen eines eingefügten `<add>` oder gelöschten `<del>` Wortes stets außerhalb der Elemente, resultierende Doppelleerzeichen resp. fehlende Leerzeichen werden in der Darstellung getilgt resp. ergänzt.
 * Herausgeberergänzungen werden aktuell nur durch [...] angezeigt, ohne farbliche Hervorhebung...
 
