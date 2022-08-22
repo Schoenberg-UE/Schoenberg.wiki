@@ -16,7 +16,6 @@
 * Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
 * Generell deutsche Anführungszeichen `&#8222;` `&#8220;`
 * Apostroph: `&#8217;`
-* Frage: Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
 * Trennungsstriche und Bindestriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche sowie Bis-Striche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben.
 
 Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bindestriche ersetzt. In solchen Fällen (Bsp.: "S 50.--" als Geldbetrag) wird bei uns zu EINEM Halbgeviertstrich (&#8211;) normalisiert.
@@ -118,7 +117,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 ### Diverses
 
 * Bei Postkarten werden folgende Begriffe verwendet: recto (= p.1 Adressseite, zuerst angezeigt und codiert ca. von links oben nach rechts unten) und verso (= p.2 Rückseite).
-* Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
+* Auf Kursivierung von Werktiteln verzichten wir
 * Anapher Auszeichnung wird bei indirekten Personen- und Ortsangaben ("Herr Direktor", "in die Heimat") benutzt
 * Unterstreichungen in Unterschriften werden stillschweigend ignoriert
 * Als Sende- bzw. Empfangsadresse ist immer der Wortlaut auf der Quelle entscheidend, es werden keine erschlossenen Adressen eingetragen.
@@ -298,9 +297,7 @@ Auflösung:
 <choice>
      <abbr>P.T.</abbr>
      <expan>pleno titulo</expan>
-</choice>
-<!-- P: ich vermute mal, dass wir im Falle von PT uns nach der Gross/Kleinschreibung der abkürzung richten? -->
-```
+</choice>```
 _[ediarum.Base]_
 
 ### Normalisierte Schreibung
@@ -540,7 +537,6 @@ Bsp:
 ### Sprache/Formulierungen
 
 * Der Inhalt von Aufsätzen und Kritiken etc. wird im Präsens referiert („Richard Batka bespricht das Konzert negativ ..." (Neue Freie Presse 1913)")
-[P: bei der Schilderung von Vorzeitigkeit kommt man hier schnell in Schwierigkeiten, womöglich müssen wir flexibler sein...]
 * Monate und Jahreszahlen werden im Kommentar immer vollständig ausgeschrieben, z. B. 
 „3. April 1911“ statt 3.4.11, auch „1914–1924“ statt „1914-24“.
 * Seitenzahlen: S. 241–244 [nicht 241–44].
@@ -553,3 +549,10 @@ Bsp:
 * P: Standardformat für Musikwerke: "Sinfonie Nr. 1 op. 1", opus ODER köchel/WAB/etc., keine Tonartenangabe. Zahlen werden ausgeschrieben (Vier Lieder, nicht 4 Lieder)
 * P: werden ausländische Namen übersetzt: Stockholmer Konzertgesellschaft oder Konsertföreningens orkester? => siehe GND, wenn dort kein Eintrag nach Programm richten
 * Namen werden grundsätzlich ausgeschrieben, bei Mehrfachnennung reicht Nachname.
+
+
+### offene Fragen/Probleme
+
+* Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
+* Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
+* P: ich vermute mal, dass wir im Falle von PT uns nach der Gross/Kleinschreibung der abkürzung richten?
