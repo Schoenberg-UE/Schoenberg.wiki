@@ -350,7 +350,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 * `<salute>` als Verabschiedung steht _im _`<closer>`. Zeilenumbrüche explizit mittels `<lb/>` kodieren. Wenn   der   `<closer>`   ohne   Umbruch   an   den   vorhergehenden   Brieftext
 anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#inline“`versehen.
-* Unterschrift `<signed>` (**ausschließlich **handgeschriebene Unterschriften/Paraphen) _[ediarum.Base]_ anschließender Zeilenumbruch manuell
+* Unterschrift `<signed>` (**ausschließlich** handgeschriebene Unterschriften/Paraphen) _[ediarum.Base]_ anschließender Zeilenumbruch manuell
 * nach TEI soll der closer strenggenommen EXKLUSIV die closer-Elemente (salute, signed, dateline etc.)  enthalten, ist also strukturell nicht zwingend mit dem letzten "Absatz" eines Briefes identisch!
 --> wir weichen diese Regel etwas auf: sofern die salute-Formel nahtlos aus einem Satz hervorgeht ("Ich danke Ihnen für Ihre Hilfe und grüße aufs herzlichste, Ihr...") beginnt der closer mit dem Anfang des Satzes; zwischen dem beginn von closer und dem beginn von salute gibt es also ein paar frei schwebende Worte.
 
