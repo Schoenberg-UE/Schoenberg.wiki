@@ -315,6 +315,8 @@ Endsilbenverschleifungen werden stillschweigend aufgelöst.
  
 Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von originaler Abstand- und Zeichenlänge normalisiert.
 
+Bei der Bezeichnung von Geldbeträgen (z.B. 1000.--) wird unabhängig von Anzahl und Länge der Striche ein Halbgeviertstrich gesetzt.
+
 Geminationsstriche über m und n werden aufgelöst, Umlaut-Striche bzw. -Punkte über ü, ö und ä werden im Zweifelsfall an den Sprachgebrauch angepasst bzw. ergänzt.
 
 Als Anführungsstiche werden unabhängig von der Erscheinungsform im Original immer deutsche typographische verwendet (`&#8222;` und `&#8220;`).
