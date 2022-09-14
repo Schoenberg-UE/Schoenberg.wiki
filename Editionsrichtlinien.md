@@ -177,7 +177,7 @@ rechts: <p rendition="#r">
 links: <p rendition="#l">
 ```
 
-Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort (Attribut @place="mTop|left|right|mBottom") und Urheber (@hand="author|addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
+Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort (Attribut @place="mTop|left|right|mBottom") und Urheber (@hand="#author|#addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
 Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichntet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
 
 [Notenbeispiele, Bilder]
@@ -197,7 +197,7 @@ Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Be
     <lb/>Stein- und Buchdruckerei, Notensatz, Stereotypie
     <lb/>Lithographie, Autographie und Buchbinderei 
     <lb/>Fernsprecher 36 ···· Bank-Konto: Frege &amp; Co., Leipzig
-    <lb/>Leipzig, den <seg hand="author">5. Juni</seg> 191<seg hand="author">4.</seg>
+    <lb/>Leipzig, den <seg hand="#author">5. Juni</seg> 191<seg hand="#author">4.</seg>
     <lb/><placeName key="place.2.20.7">Wittenbergerstraße 23</placeName>
 </stamp>
 ``` 
@@ -283,7 +283,7 @@ Eine Kombination mehrerer Werte kann ebenfalls erfolgen z. B.: `<hi rendition="#
 
 **Tilgungen und Hinzufügungen**
 
-Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den Autor und können durch das Attribut @hand="addressee|p_123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.  
+Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den Autor und können durch das Attribut @hand="#addressee|p_123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.  
 Tilgung  
 durch Streichung: `<del rendition="#s">`  
 durch Überschreibung: `<del rendition="#ow">`  
