@@ -492,6 +492,8 @@ Erwartung op. 2/1 (UA), Schenk mir deinen goldenen Kamm op. 2/2 (UA)</p>
 ...
 <p>Marcel Darrieux, Violine; R. Serret, Violine; Alexandre Roëlens, Viola; Marcel Frécheville, Violoncello [...]</p>
 
+<p>Waldemar Meyer-Quartett (Waldemar Meyer, Violine; Max Heinecke, Violine; Berthold Heinze, Viola; Albrecht Löffler, Violoncello); Willibald Wagner, Viola; Max Schulz-Fürstenberg, Violoncello</p>
+
 <p>6. März 1914, Leipzig, Alberthalle</p>
 <p>Arnold Schönberg, Gurre-Lieder</p>
 <p>Martha Winternitz-Dorda, Tove; Marya Freund, Waldtaube; Alfred Boruttau, Klaus-Narr; Hans Nachod, Waldemar; Albertine Zehme, Sprecherin; Winderstein-Orchester; Leipziger Männerchor; Leipziger Singakademie; Arnold Schönberg, Dirigent (Unger 1914, S. 61.)</p>
