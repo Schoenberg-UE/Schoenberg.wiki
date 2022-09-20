@@ -132,7 +132,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 * Bei Postkarten werden folgende Begriffe verwendet: recto (= p.1 Adressseite, zuerst angezeigt und codiert ca. von links oben nach rechts unten) und verso (= p.2 Rückseite).
 * Auf Kursivierung von Werktiteln verzichten wir
-* Anapher Auszeichnung wird bei indirekten Personen- und Ortsangaben ("Herr Direktor", "in die Heimat") benutzt
+* Anapher Auszeichnung wird bei indirekten Personen-, Organisations- und Ortsangaben ("Herr Direktor", "mein Verlag", "in die Heimat") benutzt
 * Unterstreichungen in Unterschriften werden stillschweigend ignoriert
 * Als Sende- bzw. Empfangsadresse ist immer der Wortlaut auf der Quelle entscheidend, es werden keine erschlossenen Adressen eingetragen.
 * Angaben zu Briefbeilagen: "Beilage: 1 Vertrag, 3 Urheberrechtsabtretungen" kommen in den closer, nicht ins postscript.
