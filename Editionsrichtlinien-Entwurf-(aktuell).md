@@ -1,7 +1,7 @@
 # offene Fragen/Probleme
 
-* Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
-* Einige Orte passen noch nicht in die Logik unseres Ortsregisters: Amerika, Südamerika, Pötzleinsdorf, Steiermark, Kärnten, Rügen
+
+* Ortsregister: Amerika vs Südamerika vs USA, Pötzleinsdorf, Steiermark, Kärnten, Rügen, Europa, Tschechoslowakei passen noch nicht in die Logik.
 * Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
 * P: ich vermute mal, dass wir im Falle von PT uns nach der Gross/Kleinschreibung der abkürzung richten?
 * `<stamp>` ist aktuell außerhalb von `<p>`, `<closer>` und `<opener>` nicht erlaubt, das macht Probleme mit vorgedruckten Fußzeilen (20232, 17614, 17612), die ja eigentlich nicht Teil der Briefsyntax sind.
@@ -9,6 +9,7 @@
 * Herausgeberergänzungen werden aktuell nur durch [...] angezeigt, ohne farbliche Hervorhebung...
 * wir sollten möglichst bald eine verbindliche Richtlinie zum Thema gender-Endungen festlegen
 * ist das `<postscript>` label exklusiv für Textteile die explizit mit "p.s." gekennzeichnet sind reserviert? oder sind solche abschnitte automatisch `<note>`? (vgl. ID 7246)
+* Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
 
 
 # ALLGEMEINES
