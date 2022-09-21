@@ -541,6 +541,7 @@ Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18
 
 * Notenausgaben von Fremdwerken werden weder im Werkregister, noch im Zotero erfasst. Nur falls es sich um ein konkretes Exemplar aus der Schönberg Nachlassbibliothek handelt, geben wir die ASC ID im Kommentar an:
 `Symphonische Stücke aus der Oper Lulu: nach den Tragödien "Erdgeist" und "Buchse der Pandora" von Frank Wedekind [PM/lg 2]` (vgl. 20242)
+--> ohne Jahreszahl des Drucks?
 
 * Angaben zum Erscheinungsdatum NUR wenn unmittelbar relevant.
 [P: wie wird mit Plattenaufnahmen verfahren? vgl. 17375] => in Kommentar angeben
