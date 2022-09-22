@@ -10,6 +10,7 @@
 * wir sollten möglichst bald eine verbindliche Richtlinie zum Thema gender-Endungen festlegen
 * ist das `<postscript>` label exklusiv für Textteile die explizit mit "p.s." gekennzeichnet sind reserviert? oder sind solche abschnitte automatisch `<note>`? (vgl. ID 7246)
 * Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
+* die Telegrammadresse "Musikedition Wien" ist technisch gesehen ja ein Code für die Adresse am Karlsplatz. d.h. man könnte als Sender/Empfängeradresse schon auch diese adresse eintragen obwohl nicht wörtlich der Karlsplatz 6 genannt ist
 
 
 # ALLGEMEINES
