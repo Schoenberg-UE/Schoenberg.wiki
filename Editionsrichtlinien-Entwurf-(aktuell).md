@@ -125,7 +125,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Beim Original wird nur die eigentliche Nachricht transkribiert (also alle Worte, die laut Wortzahl vom Sender aufgegeben wurden), sowie evtl. Hinzufügungen des Empfängers. Telegramm Paratext wird ignoriert.
 * Sonderzeichen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Telegrammadressen ("Musikedition Wien" --> anapher UE) sowohl des Senders als auch des Empfängers werden als address (inkl. addrlines) aufgefasst
-* Als Telegramminhalt gilt alles, was aufgetippt ist, also auch evtl. unentschlüsselte Abkürzungen/Zahlencodes (vgl. ID 2380) (OBSOLET)
+
 
 
 ### Diverses
