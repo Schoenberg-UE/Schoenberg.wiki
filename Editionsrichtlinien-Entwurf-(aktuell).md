@@ -121,7 +121,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 ### Telegramme
 
-* Bei Telegrammen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene (und dann vom Sender archivierte) Schriftstück gilt als Entwurf.
+* Bei Telegrammen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene (und dann vom Sender archivierte) Schriftstück gilt als Entwurf. Mir ist noch unklar, wie es sich mit den bei der UE archivierten Telegrammen verhält: sind sie Entwürfe (= Originale) oder Kopien?
 * Der Entwurf wird analog zu einem Briefentwurf behandelt: vollständige Transkription inkl. Paratext
 * Beim Original wird nur die eigentliche Nachricht transkribiert (also alle Worte, die laut Wortzahl vom Sender aufgegeben wurden), sowie evtl. Hinzufügungen des Empfängers. Telegramm Paratext wird ignoriert.
 * Sonderzeichen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
