@@ -472,6 +472,7 @@ außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf
 ### Datumsangaben
 
 * Kodierung direkt im Brieftext mit `<date>`, Zusatzinformationen ggf. im Kommentar. Ausnahmen ([„heute“]) werden nicht ausgezeichnet.
+* Umschreibungen für Zeiträume, die nicht auf einen Tag, Monat oder ein Jahr Bezug nehmen ("Anfang 1930", "2. Quartal", "20er Jahre")
 * Erschließung von Zeiträumen/Daten durch Briefe oder andere Quellen:
 "Also Sie sind wieder in Wien" -->
 "Plan Rückkehr nach Wien: 23. Juni 1903 (ASCC 18666); erster Brief aus Wien: 15. September 1903 (ASCC 6610)."
