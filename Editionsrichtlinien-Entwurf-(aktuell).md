@@ -8,7 +8,7 @@
 * nach aktuellem Stand stehen die umgebenden Leerzeichen eines eingefügten `<add>` oder gelöschten `<del>` Wortes stets außerhalb der Elemente, resultierende Doppelleerzeichen resp. fehlende Leerzeichen werden in der Darstellung getilgt resp. ergänzt.
 * Herausgeberergänzungen werden aktuell nur durch [...] angezeigt, ohne farbliche Hervorhebung...
 * wir sollten möglichst bald eine verbindliche Richtlinie zum Thema gender-Endungen festlegen
-* ist das `<postscript>` label exklusiv für Textteile die explizit mit "p.s." gekennzeichnet sind reserviert? oder sind solche abschnitte automatisch `<note>`? (vgl. ID 7246)
+* ist das `<postscript>` label exklusiv für Textteile die explizit mit "p.s." gekennzeichnet sind reserviert? oder sind solche abschnitte automatisch `<note>`? (vgl. ID 7246, 2543)
 * Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
 * die Telegrammadresse "Musikedition Wien" ist technisch gesehen ja ein Code für die Adresse am Karlsplatz. d.h. man könnte als Sender/Empfängeradresse schon auch diese adresse eintragen obwohl nicht wörtlich der Karlsplatz 6 genannt ist
 
