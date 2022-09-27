@@ -209,7 +209,7 @@ von author, addressee, person, unknow
 
 ### Lesbarkeit
 
-* `<unclear reason="illegible|covered" cert="high|medium|low|unkown">` _[ediarum.Base]_
+* `<unclear reason="illegible" cert="high|medium|low|unkown">` _[ediarum.Base]_
 
 ### Korrektur durch den Herausgeber
 
