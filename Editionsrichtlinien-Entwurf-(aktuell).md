@@ -518,6 +518,8 @@ Programmzettel direkt verlinken ("Konzertprogramm"); Ankündigungen/Nachberichte
 
 Bei Wiederholungen des Konzerts Programm nur einmal angeben mit allen Daten in der ersten Zeile ("6. Oktober 1932, 7. Oktober 1932")
 
+Frage: wir hatten mal den Fall dass hinter den Interpreten noch das jeweils gemeinte werk angegeben werden muss (bsp.: "Otto Klemperer, Dirigent (Brahms); Arnold Schönberg, Dirigent (Schönberg)"), ist das so richtig (bspw. ID 7248)?
+
 ### Material
 
 Bsp:
