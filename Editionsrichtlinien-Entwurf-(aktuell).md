@@ -570,7 +570,7 @@ Bsp:
 * Werke mit Fassungen: "Verklärte Nacht op. 4, Einrichtung für Streichorchester (1917)"
 * bei geplanten AS konzerten, bei denen es dann doch nicht dazu kam: "datum, ort, veranstalter. Keine Aufführung eines Schönberg-Werks."
 * mehrere Quellen in der Klammer werden mit semikolon getrennt
-* Autor und Bearbeiter werden mit "/" getrennt: "Johann Sebastian Bach/Arnold Schönberg: Präludium und Fuge in Es-Dur für Orgel BWV 552"
+* Autor und Bearbeiter werden mit "/" getrennt: "Johann Sebastian Bach/Arnold Schönberg, Präludium und Fuge in Es-Dur für Orgel BWV 552"
 * P: Standardformat für Musikwerke: "Sinfonie Nr. 1 op. 1", opus ODER köchel/WAB/etc., keine Tonartenangabe. Zahlen werden ausgeschrieben (Vier Lieder, nicht 4 Lieder)
 * P: werden ausländische Namen übersetzt: Stockholmer Konzertgesellschaft oder Konsertföreningens orkester? => siehe GND, wenn dort kein Eintrag nach Programm richten
 * Namen werden grundsätzlich ausgeschrieben, bei Mehrfachnennung reicht Nachname.
