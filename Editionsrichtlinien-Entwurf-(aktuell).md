@@ -184,7 +184,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Tilgung durch Streichung: `<del rendition="#s">` _[ediarum.Base]_
 * Tilgung durch Überschreibung: `<del rendition="#ow">` _[ediarum.Base]_
 * Tilgung durch Radieren: `<del rendition="#erased">` _[ediarum.Base]_
-* "Tilgung" durch Verschiebung an eine andere Position im Satz_ `<del rendition="#x">`
+* "Tilgung" durch Verschiebung an eine andere Position im Satz_ `<del rendition="#x">` --> gestrichen, stattdessen wird der ganze Zusammenhang mit der "überschreibung des ursprünglichen textes"-funktion ausgezeichnet, das macht die webansicht übersichtlicher.
 * Streichungen von fremder Hand können mit `<del @hand>` ausgezeichnet werden
 
 ```
