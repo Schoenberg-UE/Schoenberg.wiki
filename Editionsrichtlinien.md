@@ -338,7 +338,7 @@ Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="char"/>`
 Durchstreichung, Text darunter unleserlich: `<del rendition="#s"><gap reason="illegible" quantity="2" unit="char"/></del>`
 
 Unsichere Lesart  
-`<unclear reason="illegible|covered" cert="high|medium|low|unknown">` 
+`<unclear reason="illegible" cert="high|medium|low|unknown">` 
 
 Herausgeberergänzungen von fehlenden Wörtern oder Buchstaben werden mit `<supplied>` unter Angabe der Wahrscheinlichkeit des Zutreffens mit "certainty" @cert="high|low" codiert und in eckigen Klammern angezeigt.
 `<salute>Sehr geehrt<supplied cert="high">er</supplied> Herr,</salute>`
