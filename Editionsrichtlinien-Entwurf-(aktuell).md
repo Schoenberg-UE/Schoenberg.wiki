@@ -578,7 +578,7 @@ Bsp:
 * P: werden ausländische Namen übersetzt: Stockholmer Konzertgesellschaft oder Konsertföreningens orkester? => siehe GND, wenn dort kein Eintrag nach Programm richten
 * Namen werden grundsätzlich ausgeschrieben, bei Mehrfachnennung reicht Nachname.
 
-### Sekundärkorpus
+# SEKUNDÄRKORPUS
 
 * wir müssen verschiedene Textarten spezifizieren. die häufigsten sind: Brief, Abrechnung, Rechnung, Vertrag, Vertragsentwurf... etc.
 * manche von diesen Textarten passen ggf. in die Brieflogik, d.h. der Header kann mehr oder weniger unverändert bleiben. für andere Dokumente muss der Header (möglichst minimalistisch) angepasst werden.
