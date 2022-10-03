@@ -13,7 +13,7 @@
 * Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
 * die Telegrammadresse "Musikedition Wien" ist technisch gesehen ja ein Code für die Adresse am Karlsplatz. d.h. man könnte als Sender/Empfängeradresse schon auch diese adresse eintragen obwohl nicht wörtlich der Karlsplatz 6 genannt ist
 * wir könnten auch nochmal über die Benamsung von Werken und Werkbearbeitungen (im register und im kommentar) sprechen
-* wir standardisieren "="-Striche zu normalen einfach-Strichen, sollten wir analog mit "~"-Strichen sowie "//"-Klammern verfahren (das scheint vor allem bei Marschalk vorzukommen)
+* wir standardisieren "="-Striche zu normalen einfach-Strichen, sollten wir analog mit "~"-Strichen sowie "//"-Klammern verfahren (das scheint vor allem bei Marschalk vorzukommen)?
 
 
 # ALLGEMEINES
