@@ -539,6 +539,8 @@ Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Resta
 </seg>
 `
 
+* NB: Die GA-Quellenangabe in Klammern für eine Schönberg-Quelle bekommt keinen eigenen Zotero-link, sondern gehört semantisch quasi zum Name der Quelle
+
 `
 Vier Stücke für gemischten Chor op. 27:
 Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18/2, Quelle C) 
@@ -547,6 +549,8 @@ Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18
 `<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>Portrait</ref>, aufgenommen von Man Ray 1927.`
 
 * Im Falle von Büchern, die in Schönbergs Bibliothek zu finden sind, soll darauf auch im Kommentar hingewiesen werden: z.B. "Loewe 1926 [BOOK L32]" in ASCC 20229.
+
+
 
 * Notenausgaben von Fremdwerken werden weder im Werkregister, noch im Zotero erfasst. Nur falls es sich um ein konkretes Exemplar aus der Schönberg Nachlassbibliothek handelt, geben wir die ASC ID im Kommentar an:
 `Symphonische Stücke aus der Oper Lulu: nach den Tragödien "Erdgeist" und "Büchse der Pandora" von Frank Wedekind [PM/lg 2]` (vgl. 20242, 2543)
