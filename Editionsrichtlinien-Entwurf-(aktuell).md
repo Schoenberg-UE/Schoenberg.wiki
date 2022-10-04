@@ -578,6 +578,8 @@ Bsp:
 * Seitenzahlen: S. 241–244 [nicht 241–44].
 * Kommentare enden stets mit Punkt.
 * Formulierungsvorschläge: "Verschollen." (Dokumente/Quellen); "Nicht ermittelt." (Events); "Nicht identifiziert." (Personen)
+* Bei unsicheren Zuschreibungen formuliert Weber im Zemlinsky BW: "Vielleicht Edward Falk, ein Quartettgenosse Schönbergs." und "Identifizierung nicht gelungen." (S. 19)
+* Bei Brandt die Formulierung: "Näheres nicht ermittelt."
 * Werke mit Fassungen: "Verklärte Nacht op. 4, Einrichtung für Streichorchester (1917)"
 * bei geplanten AS konzerten, bei denen es dann doch nicht dazu kam: "datum, ort, veranstalter. Keine Aufführung eines Schönberg-Werks."
 * mehrere Quellen in der Klammer werden mit semikolon getrennt
