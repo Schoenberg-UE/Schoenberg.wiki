@@ -32,7 +32,7 @@
 * Sonderzeichen und Symbole werden laut DIN 5008 mit Leerzeichen getrennt (weil sie als Stellvertreter für ausgeschriebene Wörter gelten):
 ("5 %", "$ 200", "1.50 RM") !! d. h. % jetzt DOCH mit Leerzeichen!!
 * Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
-* Generell deutsche Anführungszeichen `&#8222;` `&#8220;`
+* Generell deutsche Anführungszeichen `&#8222;` `&#8220;` (doppelt) `&#8218;` `&#8216;` (einfach)
 * Apostroph: `&#8217;`
 * Trennungsstriche und Bindestriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche sowie Bis-Striche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben.
 
