@@ -435,7 +435,7 @@ Brieftitel, Projektteam
 </msIdentifier>
  ```              
 <sourceDesc>
-<listWit><witness><!-- [Kurztitel] + Zoterolink --></witness></listWit></sourceDesc>
+<listWit><witness><!-- [Kurztitel] + Zoterolink --></witness></listWit></sourceDesc> !keine Seitenangaben!
 
 * Kategorisierung Korrespondenzstück
 Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste, Dokument (als allgemeinen Tag, vgl. 7447);
@@ -559,6 +559,8 @@ Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18
 
 * Angaben zum Erscheinungsdatum NUR wenn unmittelbar relevant.
 [P: wie wird mit Plattenaufnahmen verfahren? vgl. 17375] => in Kommentar angeben
+
+* Quellenangaben enthalten den Kurztitel inklusive Zoterolink, und eine Seitenangabe sofern es sich nicht um Zeitungsartikel handelt (deren Seitenangabe bereits im zotero gelistet ist)
 
 
 
