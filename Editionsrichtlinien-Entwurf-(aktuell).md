@@ -132,6 +132,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 ### Diverses
 
+* festgelegt wurde die Gender-schreibweise "Leser:innen"
 * Bei Postkarten werden folgende Begriffe verwendet: recto (= p.1 Adressseite, zuerst angezeigt und codiert ca. von links oben nach rechts unten) und verso (= p.2 Rückseite).
 * Auf Kursivierung von Werktiteln verzichten wir
 * Anapher Auszeichnung wird bei indirekten Personen-, Organisations- und Ortsangaben ("Herr Direktor", "mein Verlag", "in die Heimat") benutzt, SOFERN nicht zuvor schon die richtige Bezeichnung des Objekts aufgetaucht ist.
