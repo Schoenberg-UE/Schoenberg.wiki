@@ -4,7 +4,6 @@
 * Ortsregister: Amerika vs Südamerika vs USA, Pötzleinsdorf, Steiermark, Kärnten, Rügen, Europa, Tschechoslowakei, Hietzinger Hauptstraße passen noch nicht in die Logik.
 * Orgregister enthält bis jetzt noch keine Regierungen inkl. deren Behörden (bspw. deutsches Konsulat, Kulturministerium etc)
 * Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
-* P: ich vermute mal, dass wir im Falle von PT uns nach der Gross/Kleinschreibung der abkürzung richten?
 * `<stamp>` ist aktuell außerhalb von `<p>`, `<closer>` und `<opener>` nicht erlaubt, das macht Probleme mit vorgedruckten Fußzeilen (20232, 17614, 17612), die ja eigentlich nicht Teil der Briefsyntax sind.
 * nach aktuellem Stand stehen die umgebenden Leerzeichen eines eingefügten `<add>` oder gelöschten `<del>` Wortes stets außerhalb der Elemente, resultierende Doppelleerzeichen resp. fehlende Leerzeichen werden in der Darstellung getilgt resp. ergänzt.
 * Herausgeberergänzungen werden aktuell nur durch [...] angezeigt, ohne farbliche Hervorhebung...
