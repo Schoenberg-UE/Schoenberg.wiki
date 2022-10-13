@@ -592,3 +592,7 @@ Bsp:
 * wir müssen verschiedene Textarten spezifizieren. die häufigsten sind: Brief, Abrechnung, Rechnung, Vertrag, Vertragsentwurf... etc.
 * manche von diesen Textarten passen ggf. in die Brieflogik, d.h. der Header kann mehr oder weniger unverändert bleiben. für andere Dokumente muss der Header (möglichst minimalistisch) angepasst werden.
 * in der sourceDesc müssen wir eine Lösung finden für Dokumente, die keine ASCC ID haben.
+
+# REGISTER
+
+* gemäß der Praxis in den anderen BWS Bänden beginnen die bio-Texte im Personenregister mit dem Namen der Person (vgl: "Herzka, Emil --> war 1893..."); d.h. der erste Satz ist quasi unvollständig
