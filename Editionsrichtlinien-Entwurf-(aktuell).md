@@ -509,8 +509,8 @@ Radiosendung: <p>18. Mai 1934, 22.45-23.15, Radiojournal (Prager Tagblatt 1934)<
 
 
 ```
-Werke werden als Person und Werk kodiert
-`<persName key="p_3263">Arnold Schönberg</persName>, <bibl sameAs="werke.5">Pelleas und Melisande op. 5</bibl>`
+Werke werden nicht als Person und Werk kodiert
+`<bibl sameAs="werke.5">Arnold Schönberg, Pelleas und Melisande op. 5</bibl>`
 
 
 Programmzettel verlinken ("Programm 25. Jänner 1905, ASCI 4893" `<ref
