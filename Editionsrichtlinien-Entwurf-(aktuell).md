@@ -513,9 +513,9 @@ Werke werden nicht als Person und Werk kodiert
 `<bibl sameAs="werke.5">Arnold Schönberg, Pelleas und Melisande op. 5</bibl>`
 
 
-Programmzettel verlinken ("Programm 25. Jänner 1905, ASCI 4893" `<ref
+Programmzettel verlinken ("Programm 25. Jänner 1905, ASCI 4893" `Programm 25. Jänner 1905, <ref
                                     target="http://archive.schoenberg.at/resources/pages/view.php?search=pelleas&amp;k=&amp;modal=&amp;display=thumbs&amp;order_by=relevance&amp;offset=0&amp;per_page=48&amp;archive=&amp;sort=DESC&amp;restypes=1%2C2%2C5%2C6%2C7%2C8%2C9%2C12&amp;recentdaylimit=&amp;foredit=&amp;noreload=true&amp;access=&amp;ref=4893"
-                                    >Programm 25. Jänner 1905, ASCI 4893</ref>)`; Ankündigungen/Nachberichte in Zeitschriften in Zotero aufnehmen.
+                                    >ASCI 4893</ref>)`; Ankündigungen/Nachberichte in Zeitschriften in Zotero aufnehmen.
 
 
 Bei Wiederholungen des Konzerts Programm nur einmal angeben mit allen Daten in der ersten Zeile ("6. Oktober 1932, 7. Oktober 1932")
