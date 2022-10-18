@@ -566,7 +566,7 @@ Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18
 
 Bsp:
 ` Arnold Schönberg an Ferruccio Busoni, 1. April 1920; <ref @target="[link]">ASCC 1234</ref>; <ref @target="[link]">Busoni-Kurztitel</ref>, D0100002`
-* bei "externen" externen Briefen kann der link auch direkt auf "X an Y, 1.1.1901" liegen
+* der link liegt nur auf "ASCC 1234" oder Kurztitel, Absender, Empfänger und Datum werden nicht codiert
 * geklammert wird die quelle nur, wenn im kommentar noch was anderes AUSSER der quelle steht.
 
 ### Sprache/Formulierungen
