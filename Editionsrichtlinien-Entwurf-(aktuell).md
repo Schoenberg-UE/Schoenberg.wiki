@@ -102,6 +102,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 ### Bezüge zwischen Briefen
 
 * direkte Bezüge auf vorangegangene/nachfolgende Briefe werden ausgezeichnet ("in Ihrem Schreiben vom 2.1."; "bitte antworten Sie sofort"; "Brief folgt") `<ref target="letter.1234">` !konkretes Schreiben! ist gemeint
+* in den Metadaten wird der Bezug BEIDSEITIG ausgezeichnet: `<correspDesc><correspContext><ref type="response-to" target="letter.114">` bzw. `<ref type="answered-by" target="letter.114">`
 * konkret zuordnbare Textstellen in anderen Briefen werden ausgezeichnet
 1. wenn explizite Verweiszeichen auf Einzelstellen benutzt werden (Geidel)
 2. in Ausnahmefällen, wenn die Situation es aus anderen Gründen erfordert
