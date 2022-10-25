@@ -142,6 +142,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Angaben zu Briefbeilagen: "Beilage: 1 Vertrag, 3 Urheberrechtsabtretungen" kommen in den closer, nicht ins postscript.
 * in dem seltenen Falle dass Zeichen in Typoskripten durch ähnliche Zeichen ersetzt werden (I für 1 oder o für 0) wird das inhaltlich richtige Zeichen transkribiert, nicht das Ersatzzeichen.
 * datelines können prinzipiell mehrzeilig sein (dann enthalten sie lb elemente).
+* eine Kritzelei auf dem Brief: `<figure><desc>Bleistiftzeichnung von unbekannter Hand</desc></figure>`
 
 
 # KODIERUNG
