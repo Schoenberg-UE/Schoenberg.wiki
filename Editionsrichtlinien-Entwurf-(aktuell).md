@@ -472,6 +472,8 @@ außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf
 
 # KOMMENTAR
 
+* Personen, Werke, Orte und Organisationen im Kommentar und im Register werden (nach aktuellem Stand) nicht ausgezeichnet, wenn sie keinen Registereintrag haben.
+
 ### Datumsangaben
 
 * Kodierung direkt im Brieftext mit `<date>`, Zusatzinformationen ggf. im Kommentar. Ausnahmen ([„heute“]) werden nicht ausgezeichnet.
