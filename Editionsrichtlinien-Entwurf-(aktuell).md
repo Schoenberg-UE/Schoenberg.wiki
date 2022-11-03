@@ -514,7 +514,7 @@ Radiosendung: <p>18. Mai 1934, 22.45-23.15, Radiojournal (Prager Tagblatt 1934)<
 
 
 ```
-Werke werden nicht als Person und Werk kodiert
+Bei Werkangaben werden KomponistIn und Werk BEIDE im Werkelement zusammengefasst, nicht getrennt ausgezeichnet:
 `<bibl sameAs="werke.5">Arnold Schönberg, Pelleas und Melisande op. 5</bibl>`
 
 
