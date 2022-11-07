@@ -379,6 +379,9 @@ anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#i
 * angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
 * Im Falle von größeren Textblöcken NACH dem closer, die weder Randnotizen noch Postscripta sind (bspw. die Tabelle in 17363), verwenden wir eine div type="appendix".
 
+### mehrere Schreibakte
+* in der `<div type="letter">` werden weitere div-Elemente eingefügt: `<div type="writingSession">`, `<div type="writingSession" n="2">` etc. (Bsp. ID 6564)
+
 
 ### Mehrere AutorInnen
 
