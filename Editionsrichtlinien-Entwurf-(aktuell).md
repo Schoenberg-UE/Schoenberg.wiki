@@ -1,7 +1,7 @@
 # offene Fragen/Probleme
 
 
-* Ortsregister: Amerika vs Südamerika vs USA, Pötzleinsdorf, Steiermark, Kärnten, Rügen, Europa, Tschechoslowakei, Kalifornien, Hietzinger Hauptstraße, Semmering passen noch nicht in die Logik.
+* Ortsregister: Amerika vs Südamerika vs USA, Pötzleinsdorf, Steiermark, Kärnten, Rügen, Europa, Tschechoslowakei, Kalifornien, Hietzinger Hauptstraße, Semmering passen noch nicht in die Logik. SOLVED: diese Orte werden einfach ignoriert, ggf. kann die genaue "gemeinte" Adresse im Kommentar angegeben werden.
 * Orgregister enthält bis jetzt noch keine Regierungen inkl. deren Behörden (bspw. deutsches Konsulat, Kulturministerium etc)
 * Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
 * `<stamp>` ist aktuell außerhalb von `<p>`, `<closer>` und `<opener>` nicht erlaubt, das macht Probleme mit vorgedruckten Fußzeilen (20232, 17614, 17612), die ja eigentlich nicht Teil der Briefsyntax sind.
