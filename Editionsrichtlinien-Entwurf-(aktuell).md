@@ -322,20 +322,22 @@ Auflösung:
 _[ediarum.Base]_
 
 ### Normalisierte Schreibung
-```
-<choice>
-  <orig>Clar.</orig>
-  <reg>Klarinette</reg>
-</choice>
-```
+
+`<choice>`
+  `<orig>Clar.</orig>`
+  `<reg>Klarinette</reg>`
+`</choice>`
+
 _[ediarum.Base]_
  Unterführungszeichen:
-```
-<choice>
-     <orig>&#12291;</orig>
-     <reg type="show">Bei den</reg>
-</choice> 
-```
+
+
+`<choice>`
+     `<orig>&#12291;</orig>`
+     `<reg type="show">Bei den</reg>`
+`</choice> `
+
+
 _[ediarum.Base]_
 
 ### Position
