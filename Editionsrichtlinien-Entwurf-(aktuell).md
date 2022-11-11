@@ -314,11 +314,11 @@ chars, words, lines, pages
 ### Abkürzungen
 
 Auflösung:
-```
-<choice>
-     <abbr>P.T.</abbr>
-     <expan>pleno titulo</expan>
-</choice>```
+
+`<choice>`
+     `<abbr>P.T.</abbr>`
+     `<expan>pleno titulo</expan>`
+`</choice>`
 _[ediarum.Base]_
 
 ### Normalisierte Schreibung
