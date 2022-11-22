@@ -91,6 +91,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Leerzeilen zwischen Briefteilen und Absätzen werden nicht genau wiedergegeben, sondern in der Webansicht standardisiert  
 * Absätze werden kodiert, Abstand statt Einzug
 * Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert
+* Gelegentlich wird ein Text von der verso-Seite eines Blattes auf der recto-Seite fortgesetzt (oft bei Postkarten oder auch im Beispielbrief 20730). In diesem Fall wird der "Seitenumbruch" von der 2. zurück auf die 1. Seite so kodiert: `<pb n="3" sameAs="#p.1"/>`
 
 
 ### Metadaten
