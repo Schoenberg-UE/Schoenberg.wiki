@@ -377,7 +377,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#inline“`versehen.
 * Unterschrift `<signed>` (**ausschließlich** handgeschriebene Unterschriften/Paraphen) _[ediarum.Base]_ anschließender Zeilenumbruch manuell
 * nach TEI soll der closer strenggenommen EXKLUSIV die closer-Elemente (salute, signed, dateline etc.)  enthalten, ist also strukturell nicht zwingend mit dem letzten "Absatz" eines Briefes identisch!
---> wir weichen diese Regel etwas auf: sofern die salute-Formel nahtlos aus einem Satz hervorgeht ("Ich danke Ihnen für Ihre Hilfe und grüße aufs herzlichste, Ihr...") beginnt der closer mit dem Anfang des Satzes; zwischen dem beginn von closer und dem beginn von salute gibt es also ein paar frei schwebende Worte.
+--> wir weichen diese Regel etwas auf: Der Closer kann mitten im Absatz, aber niemals mitten im Satz beginnen. Sofern die salute-Formel nahtlos aus einem Satz hervorgeht ("Ich bitte Sie um eine baldige Antwort, danke Ihnen vielmals und grüße aufs herzlichste, Ihr...") beginnt der closer mit dem Anfang des Satzes; zwischen dem beginn von closer und dem beginn von salute gibt es also "freien" Text. (Bspw. würde man dann in ID 21764 den closer früher beginnen lassen)
 * P. S. `<postscript>`_[ediarum.Base]_
 
 ### 2 Briefe in einem Dokument
