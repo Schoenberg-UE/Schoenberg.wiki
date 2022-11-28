@@ -147,6 +147,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * in dem seltenen Falle dass Zeichen in Typoskripten durch ähnliche Zeichen ersetzt werden (I für 1 oder o für 0) wird das inhaltlich richtige Zeichen transkribiert, nicht das Ersatzzeichen.
 * datelines können prinzipiell mehrzeilig sein (dann enthalten sie lb elemente).
 * eine Kritzelei auf dem Brief: `<figure><desc>Bleistiftzeichnung von unbekannter Hand</desc></figure>` (20254)
+* geschweifte Klammern werden IGNORIERT
 
 
 # KODIERUNG
