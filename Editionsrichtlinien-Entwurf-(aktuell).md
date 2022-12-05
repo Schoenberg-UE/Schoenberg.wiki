@@ -21,7 +21,7 @@
 * „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
 * Genauso wie alle anderen Satzzeichen (auch Binde-Strich. Aber: Gedanken - Strich)
 * Datumsangaben werden originalgetreu wiedergegeben, unklare Leerzeichen werden zu "12.5.1913" standardisiert (bei anderen Schreibweisen immer Original)
-* Abkürzungen standardisiert "P. T.", "d. h.", "P. S.". Das gilt auch für Unterschriften/Kürzel: "Dr. K." (Ausnahmen bis jetzt: Eigennamen "U.E.", "G.D.T.", sowie "U.S.A." und "A.G." kommen in verschiedenen Varianten vor. Washington "D.C." üblicherweise ohne Leer)
+* Abkürzungen standardisiert "P. T.", "d. h.", "P. S.". Das gilt auch für Unterschriften/Kürzel: "Dr. K." (Ausnahmen bis jetzt: Eigennamen "U.E.", "G.D.T.", "A.M.P." sowie "U.S.A." und "A.G." kommen in verschiedenen Varianten vor. Washington "D.C." üblicherweise ohne Leer)
 
 
 
