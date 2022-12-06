@@ -168,10 +168,11 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 * Fett: `<hi rendition="#b">` _[ediarum.Base]_
 * Unterstrichen: `<hi rendition="#u">` _[ediarum.Base]_
-  * `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`_[ediarum.Base]_
-  * `<hi rendition="#uu">` _[ediarum.Base]_
-  * gepunktete Unterstreichung: `<hi rendition="#ud">` 
-  * strichlierte Unterstreichung: `<hi rendition="#uda">` 
+* Oberstrichen: `<hi rendition="#o">`
+* `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`_[ediarum.Base]_
+* `<hi rendition="#uu">` _[ediarum.Base]_
+* gepunktete Unterstreichung: `<hi rendition="#ud">` 
+* strichlierte Unterstreichung: `<hi rendition="#uda">` 
 * Einkreisungen: `rendition="#circle` 
 * "Einkastelungen": `rendition="#rectangle`
 * kursiv: `<hi rendition="#i">` _[ediarum.Base]_
@@ -378,7 +379,9 @@ anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#i
 * Unterschrift `<signed>` (**ausschließlich** handgeschriebene Unterschriften/Paraphen) _[ediarum.Base]_ anschließender Zeilenumbruch manuell
 * nach TEI soll der closer strenggenommen EXKLUSIV die closer-Elemente (salute, signed, dateline etc.)  enthalten, ist also strukturell nicht zwingend mit dem letzten "Absatz" eines Briefes identisch!
 --> wir weichen diese Regel etwas auf: Der Closer kann mitten im Absatz, aber niemals mitten im Satz beginnen. Sofern die salute-Formel nahtlos aus einem Satz hervorgeht ("Ich bitte Sie um eine baldige Antwort, danke Ihnen vielmals und grüße aufs herzlichste, Ihr...") beginnt der closer mit dem Anfang des Satzes; zwischen dem beginn von closer und dem beginn von salute gibt es also "freien" Text. (Bspw. würde man dann in ID 21764 den closer früher beginnen lassen)
-* P. S. `<postscript>`_[ediarum.Base]_
+* P. S. `<postscript>`_[ediarum.Base]_ postscripta sind in erster Linie "vergessene" Textteile von Autorhand, nach der Unterschrift angefügt (unabhängig davon, ob "P.S." explizit dabeisteht), als note wird entweder eine Anmerkung kodiert, die sich  auf eine präzise Textstelle bezieht oder ist eine Notiz ohne expliziten Mitteilungscharakter.
+* größere Textpassagen nach dem eigentlichen Briefende, die aus diversen Gründen keine Postscripta sind, werden als div type="appendix" ausgezeichnet (bspw. Tabellen etc.)
+* Angaben über eventuelle Beilagen/Anhänge (bspw. "2 Beilagen") werden ohne spezifische Auszeichnung im closer untergebracht.
 
 ### 2 Briefe in einem Dokument
 * angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
