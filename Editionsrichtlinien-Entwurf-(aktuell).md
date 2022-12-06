@@ -8,8 +8,8 @@
 * Vertagt: Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden? --> Machen wir am ENde
 * SOLVED: die Telegrammadresse "Musikedition Wien" ist technisch gesehen ja ein Code für die Adresse am Karlsplatz. d.h. man könnte als Sender/Empfängeradresse schon auch diese adresse eintragen obwohl nicht wörtlich der Karlsplatz 6 genannt ist. wir schreiben einfach Wien
 * Vertagt: wir könnten auch nochmal über die Benamsung von Werken und Werkbearbeitungen (im register und im kommentar) sprechen --> ASW
-* wir standardisieren "="-Striche zu normalen einfach-Strichen, sollten wir analog mit "~"-Strichen sowie "//"-Klammern verfahren (das scheint vor allem bei Marschalk vorzukommen)?
-* bei der Redaktion der Zotero Bibliographie darauf achten, dass die Nummerierung von Zeitungen (Jahrgang, laufende Nummer, Nummer im Jahrgang) konsequent ist.
+* SOLVED: wir standardisieren "="-Striche zu normalen einfach-Strichen, sollten wir analog mit "~"-Strichen sowie "//"-Klammern verfahren (das scheint vor allem bei Marschalk vorzukommen)? -->  ja, die Tilde wird zum Gedankenstrich (&#8211;) ersetzt, "//" bleibt bis auf weiteres stehen.
+* to do: bei der Redaktion der Zotero Bibliographie darauf achten, dass die Nummerierung von Zeitungen (Jahrgang, laufende Nummer, Nummer im Jahrgang) konsequent ist.
 
 
 # ALLGEMEINES
