@@ -2,14 +2,12 @@
 
 
 * SOLVED: Ortsregister: Amerika vs Südamerika vs USA, Pötzleinsdorf, Steiermark, Kärnten, Rügen, Europa, Tschechoslowakei, Kalifornien, Hietzinger Hauptstraße, Semmering passen noch nicht in die Logik. diese Orte werden einfach ignoriert, ggf. kann die genaue "gemeinte" Adresse im Kommentar angegeben werden.
-* Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
-* `<stamp>` ist aktuell außerhalb von `<p>`, `<closer>` und `<opener>` nicht erlaubt, das macht Probleme mit vorgedruckten Fußzeilen (20232, 17614, 17612), die ja eigentlich nicht Teil der Briefsyntax sind. --> vorgedruckte Fußzeilen werden gar nicht an ort und stelle wiedergegeben, sondern "oben" beim rest des vordrucks.
-* nach aktuellem Stand stehen die umgebenden Leerzeichen eines eingefügten `<add>` oder gelöschten `<del>` Wortes stets außerhalb der Elemente, resultierende Doppelleerzeichen resp. fehlende Leerzeichen werden in der Darstellung getilgt resp. ergänzt.
-* Herausgeberergänzungen werden aktuell nur durch [...] angezeigt, ohne farbliche Hervorhebung...
-* ist das `<postscript>` label exklusiv für Textteile die explizit mit "p.s." gekennzeichnet sind reserviert? oder sind solche abschnitte automatisch `<note>`? (vgl. ID 7246, 2543)
-* Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden?
-* die Telegrammadresse "Musikedition Wien" ist technisch gesehen ja ein Code für die Adresse am Karlsplatz. d.h. man könnte als Sender/Empfängeradresse schon auch diese adresse eintragen obwohl nicht wörtlich der Karlsplatz 6 genannt ist
-* wir könnten auch nochmal über die Benamsung von Werken und Werkbearbeitungen (im register und im kommentar) sprechen
+* SOLVED: Auf Kursivierung von Werktiteln verzichten wir [P: das ist für die Angabe von Konzertprogrammen kein Problem, aber im Fließtext kann man diese Werke dann überhaupt nicht markieren, es sei denn mit dem Link ins Register... vielleicht wäre eine Auszeichnung a la `<bibl type="work">` dann doch nicht schlecht, sodass wir sie wenigstens schnell wiederfinden können - zumindest im Fliesstext?]
+* SOLVED: JAnnik ändert schema. `<stamp>` ist aktuell außerhalb von `<p>`, `<closer>` und `<opener>` nicht erlaubt, das macht Probleme mit vorgedruckten Fußzeilen (20232, 17614, 17612), die ja eigentlich nicht Teil der Briefsyntax sind. --> vorgedruckte Fußzeilen werden gar nicht an ort und stelle wiedergegeben, sondern "oben" beim rest des vordrucks.
+* SOLVED: nach aktuellem Stand stehen die umgebenden Leerzeichen eines eingefügten `<add>` oder gelöschten `<del>` Wortes stets außerhalb der Elemente, resultierende Doppelleerzeichen resp. fehlende Leerzeichen werden in der Darstellung getilgt resp. ergänzt.
+* Vertagt: Muss der Mittelpunkt (·) in HTML Notation `&#183;` geschrieben werden? --> Machen wir am ENde
+* SOLVED: die Telegrammadresse "Musikedition Wien" ist technisch gesehen ja ein Code für die Adresse am Karlsplatz. d.h. man könnte als Sender/Empfängeradresse schon auch diese adresse eintragen obwohl nicht wörtlich der Karlsplatz 6 genannt ist. wir schreiben einfach Wien
+* Vertagt: wir könnten auch nochmal über die Benamsung von Werken und Werkbearbeitungen (im register und im kommentar) sprechen --> ASW
 * wir standardisieren "="-Striche zu normalen einfach-Strichen, sollten wir analog mit "~"-Strichen sowie "//"-Klammern verfahren (das scheint vor allem bei Marschalk vorzukommen)?
 * bei der Redaktion der Zotero Bibliographie darauf achten, dass die Nummerierung von Zeitungen (Jahrgang, laufende Nummer, Nummer im Jahrgang) konsequent ist.
 
