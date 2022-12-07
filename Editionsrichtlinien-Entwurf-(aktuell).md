@@ -347,17 +347,11 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 * links: `<p rendition="#l">` _[ediarum.Base]_
 
 
-### Handgeschriebene Anmerkung
-
-* `<note place="left" hand="p_1234">` _[ediarum.Base]_ !über den Button, NICHT über die "Transkription gedruckter Texte" auszeichnen!
-
-
 ### Stempel und Briefköpfe
 
-* `<stamp>` für alle Stempel und Vordrucke, ein `<stamp>` für einen Zusammenhängenden Block
+
 * `<stamp sameAs="stamp.1">` für Adressstempel und Briefköpfe gemäß Stempelregister
-* Autorergänzungen innerhalb eines `<stamp>` = `<seg hand="author">`
-* wiederkehrende Briefköpfe in mehrseitigen Briefen (Vordrucke sowie Bezugszeichen/Datumszeile) werden nicht transkribiert. (zB. 20232)
+* Autorergänzungen innerhalb eines `<stamp>` = `<seg hand="#author">`
 
 ### Opener 
 
@@ -381,14 +375,11 @@ anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#i
 * angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
 
 
-### mehrere Schreibakte
+### mehrere Schreibakte, mehrere AutorInnen
 * in der `<div type="letter">` werden weitere div-Elemente eingefügt: `<div type="writingSession">`, `<div type="writingSession" n="2">` etc. (Bsp. ID 6564)
-
-
-### Mehrere AutorInnen
-
 * Falls sich einzelne Briefteile klar den verschiedenen Schreiberhänden zuordnen lassen, wird der Brief aufgeteilt
 `<div @hand="p_1234">`
+* gelegentlich gibt es am Ende eines Briefes handschriftliche Grüße von fremder Hand, diese werden als notes ausgezeichnet und ggf. mit signed/salute etc. versehen.
 
 
 ### Header
@@ -430,23 +421,24 @@ Brieftitel, Projektteam
 
 ```
 <msIdentifier>
-   <settlement><placeName key="...">Washington, D.C.</settlement>
+   <settlement><placeName key="place.15.12">Washington, D.C.</settlement>
    <institution ref="http://d-nb.info/gnd/35626-8">The Library of Congress</institution>
    <repository>Music Division</repository>
    <collection>Arnold Schoenberg Collection</collection>
    <altIdentifier>
-      <settlement key="..."><placeName>Wien</placeName></settlement>
+      <settlement key="place.9.11"><placeName>Wien</placeName></settlement>
       <institution>Arnold Schönberg Center</institution>
-      <idno type="signature">ASCC ID 23854</idno>
+      <idno type="signature">ASCC 23854</idno>
    </altIdentifier>
 </msIdentifier>
  ```              
 <sourceDesc>
-<listWit><witness><!-- [Kurztitel] + Zoterolink --></witness></listWit></sourceDesc> !keine Seitenangaben!
+<listWit><witness><!-- [Kurztitel] + Zoterolink --></witness></listWit></sourceDesc>
+* !keine Seitenangaben bei witness!
 
 * Kategorisierung Korrespondenzstück
 Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste, Dokument (als allgemeinen Tag, vgl. 7447);
-außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf. die passende Spezifizierung dieser drei Kategorien steht noch aus.
+außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf.
 ```
 <textClass>
    <keywords>
