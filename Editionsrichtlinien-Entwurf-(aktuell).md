@@ -56,7 +56,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * fehlende Leerzeichen
 * fehlende öäü Striche
 * Geminationsstriche
-* Buchstabenrdeher und kLeine Vershreiber in Typoskripten. Bei Manuskripten auch, aber Achtung vor 4.2
+* Buchstabenrdeher sowie autographe Sofortkorrekturen in Typoskripten. Bei Manuskripten auch, aber Achtung vor 4.2
 * Eingefügte Formatierungszeichen (wie das "Absatz"-Zeichen) werden stillschweigend in die jeweilige Formatierung aufgelöst.
 * bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung bzw. Autorgewohnheit entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
 4. Unkommentiert übernommen werden:
@@ -73,14 +73,14 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Herausgeberergänzungen in "[eckigen Klammern]"
 
 
-### Ergänzungen/Anmerkungen
+### Einfügungen/Anmerkungen
 
-* Ergänzungen sind syntaktisch in den Text integriert: `<add @place="sublinear">` _bezieht sich räumlich auf die Zeile_
+* Einfügungen sind syntaktisch in den Text integriert (Ausnahme: Metamarks sind ebenfalls Einfügungen/add) und in der Regel von Autorhand: `<add @place="sublinear">` _bezieht sich räumlich auf die Zeile_
 * Anmerkungen sind syntaktisch autonom: `<note @place="mBottom">` _bezieht sich räumlich auf die Seite_
-* der Plan ist, Ergänzungen IM Text anzuzeigen und Anmerkungen im Randbereich (mit irgendeiner Form von Platzhalterzeichen/Markierung)
+* der Plan ist, Einfügungen IM Text anzuzeigen und Anmerkungen im Randbereich (mit irgendeiner Form von Platzhalterzeichen/Markierung)
 * Randanmerkungen werden räumlich an derjenigen Textstelle platziert, auf die sie sich beziehen. Wenn ein solcher Bezug nicht klar auszumachen ist, stehen sie im Kode als letztes Element vor dem Seitenumbruch.
 * bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele (`<anchor>`) markiert und mittels `<note @target="xy">` angesteuert
-* Ergänzungen/Anmerkungen von fremder/Empfängerhand mit ´@hand="p_1234"´ bzw. `@hand="#addressee`. im Zweifelsfall, wenn bspw. sowohl UE als auch Kalmus Empfänger sind, gilt die UE als addressee und kalmus als p_1234
+* Einfügungen/Anmerkungen von fremder/Empfängerhand mit ´@hand="p_1234"´ bzw. `@hand="#addressee`. im Zweifelsfall, wenn bspw. sowohl UE als auch Kalmus Empfänger sind, gilt die UE als addressee und kalmus als p_1234
 * das note element lässt - abweichend vom TEI standard - in Janniks schema auch briefspezifische opener/closer-elemente wie signed, salute etc. zu
 * gelegentlich können auch notes zwischen den Zeilen stehen, dann werden sie mit @place="inline" (über die ediarum Funktion "innerhalb der Zeile") an Ort und Stelle ausgezeichnet.
 
