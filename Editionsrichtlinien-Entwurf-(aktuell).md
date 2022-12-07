@@ -77,7 +77,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 * Einfügungen sind syntaktisch in den Text integriert (Ausnahme: Metamarks sind ebenfalls Einfügungen/add) und in der Regel von Autorhand: `<add @place="sublinear">` _bezieht sich räumlich auf die Zeile_
 * Anmerkungen sind syntaktisch autonom: `<note @place="mBottom">` _bezieht sich räumlich auf die Seite_
-* der Plan ist, Einfügungen IM Text anzuzeigen und Anmerkungen im Randbereich (mit irgendeiner Form von Platzhalterzeichen/Markierung)
+* Einfügungen werden IM Text angezeigt und Anmerkungen im Randbereich.
 * Randanmerkungen werden räumlich an derjenigen Textstelle platziert, auf die sie sich beziehen. Wenn ein solcher Bezug nicht klar auszumachen ist, stehen sie im Kode als letztes Element vor dem Seitenumbruch.
 * bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele (`<anchor>`) markiert und mittels `<note @target="xy">` angesteuert
 * Einfügungen/Anmerkungen von fremder/Empfängerhand mit ´@hand="p_1234"´ bzw. `@hand="#addressee`. im Zweifelsfall, wenn bspw. sowohl UE als auch Kalmus Empfänger sind, gilt die UE als addressee und kalmus als p_1234
@@ -91,22 +91,21 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Zeilenumbrüche werden in jedem Fall wiedergegeben
 * Leerzeilen zwischen Briefteilen und Absätzen werden nicht genau wiedergegeben, sondern in der Webansicht standardisiert  
 * Absätze werden kodiert, Abstand statt Einzug
-* Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert
+* Wortwiederholungen durch Seitenumbruch/Zeilenumbruch werden mit "Herausgeberstreichung" gelöscht.
 * Gelegentlich wird ein Text von der verso-Seite eines Blattes auf der recto-Seite fortgesetzt (oft bei Postkarten oder auch im Beispielbrief 20730). In diesem Fall wird der "Seitenumbruch" von der 2. zurück auf die 1. Seite so kodiert: `<pb n="3" sameAs="#p.1"/>`
 
 
 ### Metadaten
 
 * Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>Datum erschlossen aus Poststempel/Eingangsstempel/Arnold Schönberg an XY, 12. Juni 1910 </note>`.
-* "Ort erschlossen" ist auch eine Option. --> eigentlich werden erschlossene Orte nicht kodiert!
-* Wenn kein Datum ermittelbar, steht im Brieftitel: „Ohne Datum“.
+* Wenn kein Datum ermittelbar, steht im Brieftitel: „ohne Datum“.
 
 
 ### Bezüge zwischen Briefen
 
-* direkte Bezüge auf vorangegangene/nachfolgende Briefe werden ausgezeichnet ("in Ihrem Schreiben vom 2.1."; "bitte antworten Sie sofort"; "Brief folgt") `<ref target="letter.1234">` !konkretes Schreiben! ist gemeint
-* in den Metadaten wird der Bezug BEIDSEITIG ausgezeichnet: `<correspDesc><correspContext><ref type="response-to" target="letter.114">` bzw. `<ref type="answered-by" target="letter.114">`
-* konkret zuordnbare Textstellen in anderen Briefen werden ausgezeichnet
+* direkte Bezüge auf vorangegangene/nachfolgende Briefe werden ausgezeichnet ("in Ihrem Schreiben vom 2.1."; "bitte antworten Sie sofort"; "Brief folgt") `<ref target="letter.1234">` !konkretes Schreiben! ist gemeint. erschlossene Briefe werden nie direkt im Text verlinkt, sondern bekommen einen Kommentar, der den Brieftitel [erschlossen] angibt und einen Link zum "leeren" DB Eintrag enthält.
+* in den Metadaten wird der Bezug BEIDSEITIG ausgezeichnet: `<correspDesc><correspContext><ref type="response-to" target="letter.114">` bzw. `<ref type="answered-by" target="letter.114">`. Das gilt analog für erschlossene Briefe.
+* konkret zuordnbare Textstellen in anderen Briefen werden ausgezeichnet (anchor: Verweisziel markieren; Verweis auf Textstelle)
 1. wenn explizite Verweiszeichen auf Einzelstellen benutzt werden (Geidel)
 2. in Ausnahmefällen, wenn die Situation es aus anderen Gründen erfordert
 * implizit dialogische/intertextuelle Bezüge sind für Briefwechsel zu erwarten und werden NICHT jedesmal ausgezeichnet
@@ -116,6 +115,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Eintragungen eindeutig archivarischen Charakters von fremder Hand werden weder übertragen noch in der Textkritik nachgewiesen, sondern nur in der textkritischen Einleitung pauschal erwähnt. Ausnahmen können lediglich Vermerke sein, die auf interessante Details der Editionsgeschichte hinweisen.
 * Seitenzahlen nur im Einzelfall, bei Fragmenten o.ä.
 * Poststempel, Telegrammkartenvordrucke, Werbung, **Eingangsstempel** und deren Inhalt etc. werden nicht transkribiert
+* wiederkehrende Briefköpfe in mehrseitigen Briefen werden nur beim ersten Auftreten transkribiert
 * Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite
 * Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt.
 
@@ -126,10 +126,10 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 ### Telegramme
 
-* Bei Telegrammen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene (und dann vom Sender archivierte) Schriftstück gilt als Entwurf. Mir ist noch unklar, wie es sich mit den bei der UE archivierten Telegrammen verhält: sind sie Entwürfe (= vom Postbeamten gelesen, telegrafiert und zurückgegeben) oder Kopien (= im Haus verblieben für die Archivierung)?
+* Bei Telegrammen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene (und dann vom Sender archivierte) Schriftstück gilt als Entwurf. Mir ist noch unklar, wie es sich mit den bei der UE archivierten Telegrammen verhält: sind sie Entwürfe (= vom Postbeamten gelesen, telegrafiert und zurückgegeben) oder Kopien (= im Haus verblieben für die Archivierung)? --> BEIDES <term>Entwurf</term><term>Kopie</term>
 * Der Entwurf wird analog zu einem Briefentwurf behandelt: vollständige Transkription inkl. Paratext
 * Beim Original wird nur die eigentliche Nachricht transkribiert (also alle Worte, die laut Wortzahl vom Sender aufgegeben wurden), sowie evtl. Hinzufügungen des Empfängers. Telegramm Paratext wird ignoriert.
-* Absprache mit Therese: in dem seltenen Fall, dass mehrere Quellen desselben Telegrammes vorliegen (z.B. 2806), wird im Einzelfall entschieden, ob der Entwurf (nach Autorhand) oder das "Original" (Hand einer PostbeamtIn) transkribiert wird. Ggf. können Varianten angegeben werden, dazu müssen wir uns noch etwas überlegen.
+* SOLVED: Absprache mit Therese: in dem seltenen Fall, dass mehrere Quellen desselben Telegrammes vorliegen (z.B. 2806), wird im Einzelfall entschieden, ob der Entwurf (nach Autorhand) oder das "Original" (Hand einer PostbeamtIn) transkribiert wird. Beide Dokumente werden im selben XML wiedergegeben und beide Scans in der webansicht.
 * Sonderzeichen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Telegrammadressen ("Musikedition Wien" --> anapher UE) sowohl des Senders als auch des Empfängers werden als address (inkl. addrlines) aufgefasst
 
@@ -139,7 +139,6 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 * festgelegt wurde die Gender-schreibweise "Leser:innen"
 * Bei Postkarten werden folgende Begriffe verwendet: recto (= p.1 Adressseite, zuerst angezeigt und codiert ca. von links oben nach rechts unten) und verso (= p.2 Rückseite).
-* Auf Kursivierung von Werktiteln verzichten wir
 * Anapher Auszeichnung wird bei indirekten Personen-, Organisations- und Ortsangaben ("Herr Direktor", "mein Verlag", "in die Heimat") benutzt, SOFERN nicht zuvor schon die richtige Bezeichnung des Objekts aufgetaucht ist.
 * Unterstreichungen in Unterschriften werden stillschweigend ignoriert
 * Als Sende- bzw. Empfangsadresse ist immer der Wortlaut auf der Quelle entscheidend, es werden keine erschlossenen Adressen eingetragen.
