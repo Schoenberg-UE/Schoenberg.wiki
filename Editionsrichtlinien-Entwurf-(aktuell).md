@@ -83,7 +83,8 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Einfügungen/Anmerkungen von fremder/Empfängerhand mit ´@hand="p_1234"´ bzw. `@hand="#addressee`. im Zweifelsfall, wenn bspw. sowohl UE als auch Kalmus Empfänger sind, gilt die UE als addressee und kalmus als p_1234
 * das note element lässt - abweichend vom TEI standard - in Janniks schema auch briefspezifische opener/closer-elemente wie signed, salute etc. zu
 * gelegentlich können auch notes zwischen den Zeilen stehen, dann werden sie mit @place="inline" (über die ediarum Funktion "innerhalb der Zeile") an Ort und Stelle ausgezeichnet.
-
+* falls Einweisungszeichen vorhanden, wird es sowohl innerhalb des `<note>` Elements ausgezeichnet als auch an Ort und Stelle im Text:
+`<note place="right" hand="#addressee"><metamark>1)</metamark> ja</note>`
 
 
 ### Umbrüche/Absätze
@@ -139,12 +140,9 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 * festgelegt wurde die Gender-schreibweise "Leser:innen"
 * Bei Postkarten werden folgende Begriffe verwendet: recto (= p.1 Adressseite, zuerst angezeigt und codiert ca. von links oben nach rechts unten) und verso (= p.2 Rückseite).
-* Anapher Auszeichnung wird bei indirekten Personen-, Organisations- und Ortsangaben ("Herr Direktor", "mein Verlag", "in die Heimat") benutzt, SOFERN nicht zuvor schon die richtige Bezeichnung des Objekts aufgetaucht ist.
 * Unterstreichungen in Unterschriften werden stillschweigend ignoriert
-* Als Sende- bzw. Empfangsadresse ist immer der Wortlaut auf der Quelle entscheidend, es werden keine erschlossenen Adressen eingetragen.
-* Angaben zu Briefbeilagen: "Beilage: 1 Vertrag, 3 Urheberrechtsabtretungen" kommen in den closer, nicht ins postscript.
 * in dem seltenen Falle dass Zeichen in Typoskripten durch ähnliche Zeichen ersetzt werden (I für 1 oder o für 0) wird das inhaltlich richtige Zeichen transkribiert, nicht das Ersatzzeichen.
-* datelines können prinzipiell mehrzeilig sein (dann enthalten sie lb elemente).
+* datelines können prinzipiell mehrzeilig sein (dann enthalten sie lb elemente), anstatt mehrere dateline elemente zu benutzen.
 * eine Kritzelei auf dem Brief: `<figure><desc>Bleistiftzeichnung von unbekannter Hand</desc></figure>` (20254)
 * geschweifte Klammern werden IGNORIERT
 
@@ -161,8 +159,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Sachbegriffe:
 * Wenn nicht der Name selbst im Text auftaucht, sondern ein Platzhalter ("mein Monodram", "Herr Direktor") wird auf den betreffenden Registereintrag
 über die "Anapher"-Funktion von Ediarum verwiesen `<rs @type="person" key="p_1538">` --> NUR das Hauptwort wird indexiert (meine **Frau**)
-* Achtung: Jedes Auftauchen eines indexierten Wortes wird ausgezeichnet, aber nur das 1. Auftauchen einer Anapher.
-* Präzise zu Klären ist noch: Was wird wann ausgezeichnet (Orte/Namen in Adressen, in Anreden etc.)
+* Anapher Auszeichnung wird bei indirekten Personen-, Organisations- und Ortsangaben ("Herr Direktor", "mein Verlag", "in die Heimat") benutzt, SOFERN nicht zuvor schon die richtige Bezeichnung des Objekts aufgetaucht ist.
 
 ### Hervorhebungen
 
@@ -190,9 +187,9 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 * Tilgung durch Streichung: `<del rendition="#s">` _[ediarum.Base]_
 * Tilgung durch Überschreibung: `<del rendition="#ow">` _[ediarum.Base]_
-* Tilgung durch Radieren: `<del rendition="#erased">` _[ediarum.Base]_
+* Tilgung durch Radieren: `<del rendition="#erased">` _[ediarum.Base]_ GIBT ES NICHT MEHR
 * "Tilgung" durch Verschiebung an eine andere Position im Satz_ `<del rendition="#x">` --> gestrichen, stattdessen wird der ganze Zusammenhang mit der "überschreibung des ursprünglichen textes"-funktion ausgezeichnet, das macht die webansicht übersichtlicher.
-* Streichungen von fremder Hand können mit `<del @hand>` ausgezeichnet werden
+* Alle graphischen Auszeichnungen sollten auch mit `@hand` ausgezeichnet werden können.
 
 ```
 <subst>
@@ -211,8 +208,7 @@ _[ediarum.Base]_
 * Links der Zeile: `<add place="left">` _[ediarum.Base]_
 * Über den ursprünglichen Text: `<add place="across">` _[ediarum.Base]_
 
-von author, addressee, person, unknow
-* `<add place="above" hand="p_1234">` 
+* von addressee, person, unknown: `<add place="superlinear" hand="p_1234">` 
 
 ### Lesbarkeit
 
@@ -256,10 +252,10 @@ _[ediarum.Base]_
 ### horizontale Trennlinie
 * `<milestone unit="section" rendition="#hr"/>` _[ediarum.Base]_
 
-### Vorgedruckt
-* `<hi rendition="#mPrint">` _[ediarum.Base]_ !! das gibt es nicht mehr, oder?
 
-### Einbindung der Musiknotationen als Bilder
+### Einbindung der Musiknotationen als Bilder [VERTAGT]
+
+* in der Regel bastelt Jannik ein MEI, wenn nicht:
 ```
 <figure hand="p_1234" facs="1914_06_03_23854/note_example/note_example1.jpg">
   <figDesc>Notenbeispiel</figDesc>
@@ -295,12 +291,13 @@ _[ediarum.Base]_
 
 * @n Seitenanzahl
 
-`<pb n="1" xml:id="page.1"/>`
+`<pb n="1" xml:id="p.1"/>`
 
 `<lb/>` _[ediarum.Base]_
 
 Abtrennung im Wort mit Abtrennungszeichen: `<g ref="#typoHyphen"/><lb break="no"/>` _[ediarum.Base]_
 Abtrennung im Wort ohne Abtrennungszeichen: `<lb break="no"/>` _[ediarum.Base]_
+Abtrennung im Wort mit Abtrennungszeichen beim Seitenumbruch: `<g ref="typoHyphen"/><pb n="2" xml:id="p.2" break="no"/>`
 
 ### supplied
 
@@ -349,14 +346,11 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 * rechts: `<p rendition="#r">` _[ediarum.Base]_
 * links: `<p rendition="#l">` _[ediarum.Base]_
 
-`<metamark rendition="#r">I</metamark>`
 
 ### Handgeschriebene Anmerkung
 
 * `<note place="left" hand="p_1234">` _[ediarum.Base]_ !über den Button, NICHT über die "Transkription gedruckter Texte" auszeichnen!
-* falls Einweisungszeichen vorhanden, wird es sowohl innerhalb des `<note>` Elements ausgezeichnet als auch an Ort und Stelle im Text:
-`<note place="right" hand="#addressee"><metamark>1)</metamark> ja</note>`
-* #addressee/#author werden standardmäßig verwendet, es sei denn es kommen mehrere Personen infrage, dann die ID der betreffenden Person
+
 
 ### Stempel und Briefköpfe
 
