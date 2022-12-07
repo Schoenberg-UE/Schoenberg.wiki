@@ -19,15 +19,17 @@
 * „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
 * Genauso wie alle anderen Satzzeichen (auch Binde-Strich. Aber: Gedanken - Strich)
 * Datumsangaben werden originalgetreu wiedergegeben, unklare Leerzeichen werden zu "12.5.1913" standardisiert (bei anderen Schreibweisen immer Original)
-* Abkürzungen standardisiert "P. T.", "d. h.", "P. S.". Das gilt auch für Unterschriften/Kürzel: "Dr. K." (Ausnahmen bis jetzt: Eigennamen "U.E.", "G.D.T.", "A.M.P." sowie "U.S.A." und "A.G." kommen in verschiedenen Varianten vor und dürfen nach common practise standardisiert werden!. Washington "D.C." üblicherweise ohne Leer)
+* gängige alltagssprachliche Abkürzungen standardisiert "P. T.", "d. h.", "P. S.". Das gilt auch für Unterschriften/Kürzel: "Dr. K."
+* Abkürzungen für Institutionen/Eigennamen/Länder o.ä. werden quellengetreu transkribiert, jeweils mit oder ohne Leerzeichen (U.S.A. oder U. S. A.; G.D.T. oder G. D. T.)
+* Abkürzungen ohne Punkt (PT, UE, USA) werden quellengetreu übernommen.
 
 
 
 ### Sonderzeichen
 
 * Sonderzeichen und Symbole werden laut DIN 5008 mit Leerzeichen getrennt (weil sie als Stellvertreter für ausgeschriebene Wörter gelten):
-("5 %", "$ 200", "1.50 RM") !! d. h. % jetzt DOCH mit Leerzeichen!!
-* Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben.
+("5 %", "$ 200", "1.50 RM") !!
+* Im Original als Trennungsstriche verwendete „=“-Zeichen werden stillschweigend als normale Trennungsstriche wiedergegeben; ebenso das Tildenzeichen (~) zum halbgevierten Gedankenstrich.
 * Generell deutsche Anführungszeichen `&#8222;` `&#8220;` (doppelt) `&#8218;` `&#8216;` (einfach)
 * Apostroph: `&#8217;`
 * Trennungsstriche und Bindestriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche sowie Bis-Striche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben.
@@ -38,15 +40,15 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 ### Textposition
 
-* Prinzipiell ist alles linksbündig, nur in Sonderfällen weichen wir davon ab:
-1. dateline kann per `@rendition` linksbündig (#l), zentriert (#c) oder rechtsbündig (standard) gesetzt werden
-2. andere Elemente sollen händisch quellengetreu positioniert werden: `<closer>`, `<dateline>`, `<salute>`, `<signed>`, `<stamp>`
+* Prinzipiell steht alles standardmäßig linksbündig, einzige Ausnahme ist die dateline, standardmäßig rechts.
+* Abweichungen können händisch quellengetreu mit @rendition="#l" "#r" oder "#c" ausgezeichnet werden.
+*zusätzlich steht das `seg ` Element zur verfügung, wenn Textteile ohne zusammenhängendes Element positioniert werden sollen.
 
 
 ### Rechtschreibung
 
 1. Einfach ausgezeichnet werden:
-* Autographe Korrekturen (mit `<subst><del/>` und `<add/>`)
+* Autographe Korrekturen (idr. ab Wortgrenze) (mit `<subst><del/>` und `<add/>`)
 2. Korrigiert und ausgezeichnet werden:
 * sinnentstellende Fehler (mit `<choice><sic/><corr/>`)
 * fehlende Satzzeichen werden nur dann ergänzt, wenn der Fehler sinnentstellend ist (mit `<supplied>` )
