@@ -490,9 +490,9 @@ außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf
 Bsp:
 ```
 <p>11. Februar 1904, Wien, Festsaal des Niederösterreichischen Gewerbevereins, Ansorge-Verein, II. Vereinskonzert</p>
-<p>Arnold Schönberg, Sechs Lieder für eine mittlere Singstimme und Klavier op. 3: Wie Georg von Frundsberg von sich selber sang op. 3/1 (UA), Warnung op. 3/3 (UA), Hochzeitslied op. 3/4 (UA), Geübtes Herz op. 3/5 (UA)</p>
+<p><bibl sameAs="werke.xy>Arnold Schönberg, Sechs Lieder für eine mittlere Singstimme und Klavier op. 3</bibl>: Wie Georg von Frundsberg von sich selber sang op. 3/1 (UA), Warnung op. 3/3 (UA), Hochzeitslied op. 3/4 (UA), Geübtes Herz op. 3/5 (UA)</p>
 <p>Arnold Schönberg, Vier Lieder für eine Singstimme und Klavier op. 2: Erwartung op. 2/1 (UA), Schenk mir deinen goldenen Kamm op. 2/2 (UA)</p>
-<p>Walter Pieau, Bariton; Alexander Zemlinsky, Klavier; Oskar C. Posa, Klavier; Gustav Grube, Klavier (Rathgeber-Heitler 2017, S. 421-422.)</p>
+<p>Walter Pieau, Bariton; Alexander Zemlinsky, Klavier; Oskar C. Posa, Klavier; Gustav Grube, Klavier (Rathgeber-Heitler 2017, S. 421-422).</p>
 
 ...
 <p>Marcel Darrieux, Violine; R. Serret, Violine; Alexandre Roëlens, Viola; Marcel Frécheville, Violoncello [...]</p>
@@ -501,23 +501,31 @@ Bsp:
 
 <p>6. März 1914, Leipzig, Alberthalle</p>
 <p>Arnold Schönberg, Gurre-Lieder</p>
-<p>Martha Winternitz-Dorda, Tove; Marya Freund, Waldtaube; Alfred Boruttau, Klaus-Narr; Hans Nachod, Waldemar; Albertine Zehme, Sprecherin; Winderstein-Orchester; Leipziger Männerchor; Leipziger Singakademie; Arnold Schönberg, Dirigent (Unger 1914, S. 61.)</p>
+<p>Martha Winternitz-Dorda, Tove; Marya Freund, Waldtaube; Alfred Boruttau, Klaus-Narr; Hans Nachod, Waldemar; Albertine Zehme, Sprecherin; Winderstein-Orchester; Leipziger Männerchor; Leipziger Singakademie; Arnold Schönberg, Dirigent (Unger 1914, S. 61).</p>
 
-<p>15. Februar 1933, Wien, Wiener Konzerthaus, Mittlerer Konzerthaussaal</p>
+<p>15. Februar 1933, Wien, Wiener Konzerthaus, Mittlerer Konzerthaussaal [Angaben zum Saal optional]</p>
 <p>Arnold Schönberg, Stil und Gedanke oder neue und veraltete Musik (Neue Freie Presse 1933 [zotero]; <ref target=“http://archive.schoenberg.at/resources/pages/view.php?ref=13264&search=basicyear%3A1933%2C+basicmonth%3A02&order_by=relevance&offset=0&restypes=12&starsearch=&archive=0&per_page=48&default_sort_direction=DESC&sort=DESC&context=Root&k=&curpos=&go=previous&“>Kalendereintrag Schönbergs</ref>)</p>
 <p>Hans Meier, Vortrag</p>
 
-Radiosendung: <p>18. Mai 1934, 22.45-23.15, Radiojournal (Prager Tagblatt 1934)</p>
+Radiosendung:
+<p>17. Oktober 1930, 21.15 [Zeitpunkt sendungsbeginn], Wien</p>
+<p>Paul Stefan, Arnold Schönberg und sein Werk</p>
+
+<p>17. Oktober 1930, 21.30 [Zeitpunkt sendungsbeginn], Wien, [ggf. Ort/Sendesaal] Orchesterkonzert der Wiener Philharmoniker</p>
+<p>Arnold Schönberg, Verklärte Nacht op. 4 (Bearbeitung für Streichorchester)</p> [...]
+<p>Anna Maria Topitz, Gesang [...] [zotero: Radio Wien 1930].<p/>
 
 
 ```
-Bei Werkangaben werden KomponistIn und Werk BEIDE im Werkelement zusammengefasst, nicht getrennt ausgezeichnet:
+* Bei Werkangaben werden KomponistIn und Werk BEIDE im Werkelement zusammengefasst, nicht getrennt ausgezeichnet:
 `<bibl sameAs="werke.5">Arnold Schönberg, Pelleas und Melisande op. 5</bibl>`
 
+* Frage: wenn es für einen Sachverhalt (wie z. B. ein Konzert) mehrere Quellen gibt, sollen immer ALLE wiedergegeben werden oder können wir nach einer Regel priorisieren?
 
-Programmzettel verlinken ("Programm 25. Jänner 1905, ASCI 4893" `Programm 25. Jänner 1905, <ref
+
+Programmzettel verlinken `(<ref
                                     target="http://archive.schoenberg.at/resources/pages/view.php?search=pelleas&amp;k=&amp;modal=&amp;display=thumbs&amp;order_by=relevance&amp;offset=0&amp;per_page=48&amp;archive=&amp;sort=DESC&amp;restypes=1%2C2%2C5%2C6%2C7%2C8%2C9%2C12&amp;recentdaylimit=&amp;foredit=&amp;noreload=true&amp;access=&amp;ref=4893"
-                                    >ASCI 4893</ref>)`; Ankündigungen/Nachberichte in Zeitschriften in Zotero aufnehmen.
+                                    >Programm 25. Jänner 1905, ASCI 4893</ref>)`; Ankündigungen/Nachberichte in Zeitschriften in Zotero aufnehmen.
 
 
 Bei Wiederholungen des Konzerts Programm nur einmal angeben mit allen Daten in der ersten Zeile ("6. Oktober 1932, 7. Oktober 1932")
