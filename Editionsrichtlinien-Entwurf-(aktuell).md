@@ -156,6 +156,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Organisationsname: `<orgName key="org.3">Kolisch-Quartett</orgName>` [ediarum.Base]
 * Ortsname: `<placeName key="place.1.1">Wien</placeName>` [ediarum.Base]     
 * Werktitel: `<bibl sameAs="werke.31">Komm, Gott, Schöpfer, Heiliger Geist</bibl>` [ediarum.Base], bei umgangssprachlichen Werktiteleien "Dmoll Quartett", "Fismoll Quartett op. 10" umfasst das Element den gesamten, das Werk bezeichnenden Ausdruck
+* Bei bearbeiteten Werken wird der eigentliche Titel getaggt, aber nicht die Fassungsbezeichnung (also: "<bibl>Gurrelieder</bibl> Klavierauszug")
 * Sachbegriffe:
 * Wenn nicht der Name selbst im Text auftaucht, sondern ein Platzhalter ("mein Monodram", "Herr Direktor") wird auf den betreffenden Registereintrag
 über die "Anapher"-Funktion von Ediarum verwiesen `<rs @type="person" key="p_1538">` --> NUR das Hauptwort wird indexiert (meine **Frau**)
