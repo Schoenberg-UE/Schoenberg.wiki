@@ -480,6 +480,14 @@ außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf
 "Also Sie sind wieder in Wien" -->
 "Plan Rückkehr nach Wien: 23. Juni 1903 (ASCC 18666); erster Brief aus Wien: 15. September 1903 (ASCC 6610)."
 
+Kommentare:
+1)	Die Quellenangabe ist der einzige Inhalt des Kommentars, deshalb steht sie nicht in Klammern.
+2)	Die Quellenangabe ist Ergänzung zu einem ausführlicheren Kommentar, deshalb steht sie in Klammern.
+
+Kommentare die ein Konzertprogramm enthalten (Radiosendung, Plattenaufnahme, Konzert)
+Erste Zeile: Datum, Ort, Veranstalter, Titel, Plattennummer, Radiosender nach Bedarf
+Zweite Zeile: Komponist, Werk
+Dritte Zeile: Ausführende (Quelle der angegebenen Daten). [die Quelle ist ENTWEDER ein Zotero-Eintrag ODER ein Link in die ASC DB. In letzterem Fall wird ein „Kurzname“ vergeben (nach dem Motto: „Portrait von“/“Programm“/“Aufnahme“)]
 
 
 
@@ -530,12 +538,12 @@ Programmzettel verlinken `(<ref
 
 Bei Wiederholungen des Konzerts Programm nur einmal angeben mit allen Daten in der ersten Zeile ("6. Oktober 1932, 7. Oktober 1932")
 
-Frage: wir hatten mal den Fall dass hinter den Interpreten noch das jeweils gemeinte werk angegeben werden muss (bsp.: "Otto Klemperer, Dirigent (Brahms); Arnold Schönberg, Dirigent (Schönberg)"), ist das so richtig (bspw. ID 7248)?
+wir hatten mal den Fall dass hinter den Interpreten noch das jeweils gemeinte werk angegeben werden muss (bsp.: "Otto Klemperer, Dirigent (Brahms); Arnold Schönberg, Dirigent (Schönberg)"; bspw. ID 7248) --> brauchen wir nicht, geht aus kontext hervor.
 
 ### Material
 
 Bsp:
-Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Restauflage: 4. Oktober 1910.
+Arnold Schönberg, Pelleas und Melisande op. 5 [wenn nicht aus Kontext zu erschliessen], Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Restauflage: 4. Oktober 1910.
 
 `<seg type="comment">
     <orig>Partitur</orig>
@@ -547,25 +555,28 @@ Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Resta
 </seg>
 `
 
-* NB: Die GA-Quellenangabe in Klammern für eine Schönberg-Quelle bekommt keinen eigenen Zotero-link, sondern gehört semantisch quasi zum Name der Quelle
+* NB: Die GA-Quellenangabe in Klammern für eine Schönberg-Quelle bekommt keinen eigenen Zotero-link, sondern gehört semantisch quasi zum Name der Quelle.
 
 `
-Vier Stücke für gemischten Chor op. 27:
-Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18/2, Quelle C) 
+Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18/2, Quelle C).
 `
+* Fotos:
+`<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>Portrait, aufgenommen von Man Ray 1927, ASCI 2862</ref>.`
 
-`<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>Portrait</ref>, aufgenommen von Man Ray 1927.`
-
-* Im Falle von Büchern, die in Schönbergs Bibliothek zu finden sind, soll darauf auch im Kommentar hingewiesen werden: z.B. "Loewe 1926 [BOOK L32]" in ASCC 20229.
+* Im Falle von Büchern, die in Schönbergs Bibliothek zu finden sind, soll darauf auch im Kommentar hingewiesen werden: z.B. "Loewe 1926, BOOK L32" in ASCC 20229.
 
 
 
 * Notenausgaben von Fremdwerken werden weder im Werkregister, noch im Zotero erfasst. Nur falls es sich um ein konkretes Exemplar aus der Schönberg Nachlassbibliothek handelt, geben wir die ASC ID im Kommentar an:
-`Symphonische Stücke aus der Oper Lulu: nach den Tragödien "Erdgeist" und "Büchse der Pandora" von Frank Wedekind [PM/lg 2]` (vgl. 20242, 2543)
---> ohne Jahreszahl des Drucks?
+`Alban Berg, Symphonische Stücke aus der Oper Lulu: nach den Tragödien "Erdgeist" und "Büchse der Pandora" von Frank Wedekind, PM/lg 2` (vgl. 20242, 2543)
 
 * Angaben zum Erscheinungsdatum NUR wenn unmittelbar relevant.
-[P: wie wird mit Plattenaufnahmen verfahren? vgl. 17375] => in Kommentar angeben
+
+* Plattenaufnahmen:
+
+`<p>9. April 1932, Philadelphia, Metropolitan Opera House, RCA DM 127</p>
+<p>[Programm analog]</p>
+<p>[Aufführende] (<ref target="xyxyxyy">Aufnahme ASCID (?) 1763</ref>).</p>`
 
 * Quellenangaben enthalten den Kurztitel inklusive Zoterolink, und eine Seitenangabe sofern es sich nicht um Zeitungsartikel handelt (deren Seitenangabe bereits im zotero gelistet ist)
 
@@ -575,21 +586,21 @@ Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18
 
 
 Bsp:
-` Arnold Schönberg an Ferruccio Busoni, 1. April 1920; <ref @target="[link]">ASCC 1234</ref>; <ref @target="[link]">Busoni-Kurztitel</ref>, D0100002`
-* der link liegt nur auf "ASCC 1234" oder Kurztitel, Absender, Empfänger und Datum werden nicht codiert
-* geklammert wird die quelle nur, wenn im kommentar noch was anderes AUSSER der quelle steht.
+` <ref @target="[link]">Arnold Schönberg an Ferruccio Busoni, 1. April 1920 ASCC 1234</ref>; <ref @target="[link]">Busoni-Kurztitel</ref>, D0100002`
+--> ASC pflegt BUsoni Briefe in ASC DB ein, dann müssen wir nur auf die DB verweisen.
+
 
 ### Sprache/Formulierungen
 
-* Der Inhalt von Aufsätzen und Kritiken etc. wird im Präsens referiert („Richard Batka bespricht das Konzert negativ ..." (Neue Freie Presse 1913)")
+
 * Monate und Jahreszahlen werden im Kommentar immer vollständig ausgeschrieben, z. B. 
 „3. April 1911“ statt 3.4.11, auch „1914–1924“ statt „1914-24“.
 * Seitenzahlen: S. 241–244 [nicht 241–44].
 * Kommentare enden stets mit Punkt.
 * Formulierungsvorschläge: "Verschollen." (Dokumente/Quellen); "Nicht ermittelt." (Events); "Nicht identifiziert." (Personen)
-* Bei unsicheren Zuschreibungen formuliert Weber im Zemlinsky BW: "Vielleicht Edward Falk, ein Quartettgenosse Schönbergs." und "Identifizierung nicht gelungen." (S. 19)
-* Bei Brandt die Formulierung: "Näheres nicht ermittelt."
-* Werke mit Fassungen: "Verklärte Nacht op. 4, Einrichtung für Streichorchester (1917)"
+* Bei unsicheren Zuschreibungen formuliert Weber im Zemlinsky BW: "Vielleicht Edward Falk, ein Quartettgenosse Schönbergs."
+* Bei Brandt die Formulierung: "Näheres nicht ermittelt." --> dann braucht man keinen Kommentar
+* Werke mit Fassungen: "Verklärte Nacht op. 4, Einrichtung für Streichorchester (1917)" --> siehe ASW
 * bei geplanten AS konzerten, bei denen es dann doch nicht dazu kam: "datum, ort, veranstalter. Keine Aufführung eines Schönberg-Werks."
 * mehrere Quellen in der Klammer werden mit semikolon getrennt
 * Autor und Bearbeiter werden mit "/" getrennt: "Johann Sebastian Bach/Arnold Schönberg, Präludium und Fuge in Es-Dur für Orgel BWV 552"
@@ -597,9 +608,9 @@ Bsp:
 * P: werden ausländische Namen übersetzt: Stockholmer Konzertgesellschaft oder Konsertföreningens orkester? => siehe GND, wenn dort kein Eintrag nach Programm richten
 * Namen werden grundsätzlich ausgeschrieben, bei Mehrfachnennung reicht Nachname.
 
-# SEKUNDÄRKORPUS
+# SEKUNDÄRKORPUS VERTAGT
 
-* wir müssen verschiedene Textarten spezifizieren. die häufigsten sind: Brief, Abrechnung, Rechnung, Vertrag, Vertragsentwurf... etc.
+* wir müssen eine eigene Session zum Thema Sekundärkorpus machen
 * manche von diesen Textarten passen ggf. in die Brieflogik, d.h. der Header kann mehr oder weniger unverändert bleiben. für andere Dokumente muss der Header (möglichst minimalistisch) angepasst werden.
 * in der sourceDesc müssen wir eine Lösung finden für Dokumente, die keine ASCC ID haben.
 
