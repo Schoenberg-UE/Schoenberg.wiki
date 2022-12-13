@@ -98,7 +98,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 ### Metadaten
 
-* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>Datum erschlossen aus Poststempel/Eingangsstempel/Arnold Schönberg an XY, 12. Juni 1910 </note>`.
+* Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>"Datum laut Poststempel/Eingangsstempel"/"Datum erschlossen aus Arnold Schönberg an XY, 12. Juni 1910</note>`.
 * Wenn kein Datum ermittelbar, steht im Brieftitel: „ohne Datum“.
 
 
