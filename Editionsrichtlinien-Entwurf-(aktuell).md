@@ -158,9 +158,11 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Werktitel: `<bibl sameAs="werke.31">Komm, Gott, Schöpfer, Heiliger Geist</bibl>` [ediarum.Base], bei umgangssprachlichen Werktiteleien "Dmoll Quartett", "Fismoll Quartett op. 10" umfasst das Element den gesamten, das Werk bezeichnenden Ausdruck
 * Bei bearbeiteten Werken wird der eigentliche Titel getaggt, aber nicht die Fassungsbezeichnung (also: "<bibl>Gurrelieder</bibl> Klavierauszug")
 * Sachbegriffe:
-* Wenn nicht der Name selbst im Text auftaucht, sondern ein Platzhalter ("mein Monodram", "Herr Direktor") wird auf den betreffenden Registereintrag
+* Wenn nicht der Name selbst im Text auftaucht, sondern ein Platzhalter ("Herr Direktor", "der Verlag") wird auf den betreffenden Registereintrag
 über die "Anapher"-Funktion von Ediarum verwiesen `<rs @type="person" key="p_1538">` --> NUR das Hauptwort wird indexiert (meine **Frau**)
 * Anapher Auszeichnung wird bei indirekten Personen-, Organisations- und Ortsangaben ("Herr Direktor", "mein Verlag", "in die Heimat") benutzt, SOFERN nicht zuvor schon die richtige Bezeichnung des Objekts aufgetaucht ist.
+* Bei indirekter Nennung eines musikalischen/text-Werkes wird ebenfalls nur die erste Nennung im Brieftext ausgezeichnet ("mein Monodram", "meine symphonische Dichtung", "das Sextett", "das Werk")
+* Bei Nennung eines konkreten Materials/Ereignisses ("ich sende ihnen die Stimmen", "Korrekturen", "Zustandekommen einer Aufführung") wird das Werk nur im Kommentar referenziert. ("Max Marschalk bezieht sich auf <bibl>Arnold Schönberg, Harmonielehre</bibl>" o.ä.); die entsprechende Nennung des Werks im Kommentar zählt NICHT als Erstnennung IM BRIEF, d.h. eine eventuell im Brief folgende "Anapher" wird einmalig ausgezeichnet.
 
 ### Hervorhebungen
 
