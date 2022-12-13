@@ -601,6 +601,7 @@ Bsp:
 * Seitenzahlen: S. 241–244 [nicht 241–44].
 * Kommentare enden stets mit Punkt.
 * Formulierungsvorschläge: "Verschollen." (Dokumente/Quellen); "Nicht ermittelt." (Events); "Nicht identifiziert." (Personen)
+* "Arnold Schönberg bezieht sich auf die <bibl>Harmonielehre</bibl>."
 * Bei unsicheren Zuschreibungen formuliert Weber im Zemlinsky BW: "Vielleicht Edward Falk, ein Quartettgenosse Schönbergs."
 * Bei Brandt die Formulierung: "Näheres nicht ermittelt." --> dann braucht man keinen Kommentar
 * Werke mit Fassungen: "Verklärte Nacht op. 4, Einrichtung für Streichorchester (1917)" --> siehe ASW
