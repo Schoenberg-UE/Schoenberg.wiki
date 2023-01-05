@@ -130,7 +130,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Bei Telegrammen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene (und dann vom Sender archivierte) Schriftstück gilt als Entwurf. Mir ist noch unklar, wie es sich mit den bei der UE archivierten Telegrammen verhält: sind sie Entwürfe (= vom Postbeamten gelesen, telegrafiert und zurückgegeben) oder Kopien (= im Haus verblieben für die Archivierung)? --> BEIDES <term>Entwurf</term><term>Kopie</term>
 * Der Entwurf wird analog zu einem Briefentwurf behandelt: vollständige Transkription inkl. Paratext
 * Beim Original wird nur die eigentliche Nachricht transkribiert (also alle Worte, die laut Wortzahl vom Sender aufgegeben wurden), sowie evtl. Hinzufügungen des Empfängers. Telegramm Paratext wird ignoriert.
-* SOLVED: Absprache mit Therese: in dem seltenen Fall, dass mehrere Quellen desselben Telegrammes vorliegen (z.B. 2806), wird im Einzelfall entschieden, ob der Entwurf (nach Autorhand) oder das "Original" (Hand einer PostbeamtIn) transkribiert wird. Beide Dokumente werden im selben XML wiedergegeben und beide Scans in der webansicht.
+* SOLVED: Absprache mit Therese: in dem seltenen Fall, dass mehrere Quellen desselben Telegrammes vorliegen (z.B. 2806, 21226), wird im Einzelfall entschieden, ob der Entwurf (nach Autorhand) oder das "Original" (Hand einer PostbeamtIn) transkribiert wird. Beide Dokumente werden im selben XML wiedergegeben und beide Scans in der webansicht.
 * Sonderzeichen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Telegrammadressen ("Musikedition Wien" --> anapher UE) sowohl des Senders als auch des Empfängers werden als address (inkl. addrlines) aufgefasst
 
