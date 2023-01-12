@@ -62,12 +62,12 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * Eingefügte Formatierungszeichen (wie das "Absatz"-Zeichen) werden stillschweigend in die jeweilige Formatierung aufgelöst.
 * bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung bzw. Autorgewohnheit entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
 4. Unkommentiert übernommen werden:
-* alte Rechtschreibungen
+* alte Rechtschreibungen, falsche Orts- und Personennamen, falsch geschriebene Fremdwörter
 * idiomatische Fehler/Varianten (Bsp: "Synphonie")
 * falsche Satzzeichen
 * Grammatikfehler
 * Austriazismen (z.B. "einem" statt "einen", "ihm" statt "ihn")
-* falsche Groß/Kleinschreibung am Wortbeginn (und in Telegrammen)
+* falsche Groß/Kleinschreibung am Wortbeginn (und in Telegrammen). (Großbuchstaben in der Wortmitte in Typoskripten bspw. sind eindeutige Fehler und können korrigiert werden)
 * autographe Korrekturen fehlender Satzzeichen/Zeichenabstände
 * falsche Sachinformationen (z.B. falsche Opuszahlen oder Hausnummern)
 
