@@ -51,7 +51,8 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 1. Einfach ausgezeichnet werden:
 * Autographe Korrekturen (idr. ab Wortgrenze) (mit `<subst><del/>` und `<add/>`)
 2. Korrigiert und ausgezeichnet werden:
-* sinnentstellende Fehler (mit `<choice><sic/><corr/>`)
+* alle vom Autor nicht korrigierten Fehler (mit `<choice><sic/><corr/>`), sofern den HerausgeberInnen nicht IRGENDEIN Grund einfällt, warum es so gemeint sein könnte
+* das gilt auch für falsche Satzzeichen (d.h. falsche Satzzeichen werden korrigiert oder ggf. gelöscht ":!", aber:
 * fehlende Satzzeichen werden nur dann ergänzt, wenn der Fehler sinnentstellend ist (mit `<supplied>` )
 3. Stillschweigend korrigiert/aufgelöst (ohne "sic") werden:
 * fehlende Leerzeichen
@@ -65,7 +66,10 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 * idiomatische Fehler/Varianten (Bsp: "Synphonie")
 * falsche Satzzeichen
 * Grammatikfehler
+* Austriazismen (z.B. "einem" statt "einen", "ihm" statt "ihn")
+* falsche Groß/Kleinschreibung am Wortbeginn (und in Telegrammen)
 * autographe Korrekturen fehlender Satzzeichen/Zeichenabstände
+* falsche Sachinformationen (z.B. falsche Opuszahlen oder Hausnummern)
 
 
 ### Textverlust
