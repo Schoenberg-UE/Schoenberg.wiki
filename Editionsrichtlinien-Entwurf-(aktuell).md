@@ -115,7 +115,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 1. wenn explizite Verweiszeichen auf Einzelstellen benutzt werden (Geidel)
 2. in Ausnahmefällen, wenn die Situation es aus anderen Gründen erfordert
 * implizit dialogische/intertextuelle Bezüge sind für Briefwechsel zu erwarten und werden NICHT jedesmal ausgezeichnet
-* Zitate (z.B. aus Drittbriefen oder Vertragsdokumenten) werden mit `<quote rendition="blockquote">` ausgezeichnet. das `<quote>` ersetzt i.d.R. ein `<p>`, d.h. nur solche Zitate werden ausgezeichnet, die auch im layout abgesetzt werden sollen. Klein- und Kleinstzitate (einzelne Wörter) werden erstmal nicht ausgezeichnet.
+* Zitate (z.B. aus Drittbriefen oder Vertragsdokumenten) werden mit `<quote rendition="blockquote">` ausgezeichnet. das `<quote>` umfasst i.d.R. ein oder mehrere`<p>`-Elemente. Nur solche Zitate werden ausgezeichnet, die auch im layout abgesetzt werden sollen: Klein- und Kleinstzitate (einzelne Wörter) werden erstmal nicht ausgezeichnet.
 
 ### Was wird transkribiert?
 
