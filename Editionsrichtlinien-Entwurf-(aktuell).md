@@ -10,6 +10,7 @@
 * Vertagt: wir könnten auch nochmal über die Benamsung von Werken und Werkbearbeitungen (im register und im kommentar) sprechen --> ASW
 * SOLVED: wir standardisieren "="-Striche zu normalen einfach-Strichen, sollten wir analog mit "~"-Strichen sowie "//"-Klammern verfahren (das scheint vor allem bei Marschalk vorzukommen)? -->  ja, die Tilde wird zum Gedankenstrich (&#8211;) ersetzt, "//" bleibt bis auf weiteres stehen.
 * to do: bei der Redaktion der Zotero Bibliographie darauf achten, dass die Nummerierung von Zeitungen (Jahrgang, laufende Nummer, Nummer im Jahrgang) konsequent ist.
+* wir sollten klar definieren, wann wir Ortsregister verlinken. "die deutschen"? (deutschland) "französische Aufführung"? (frankreich) "englische übersetzung"? (nichts) "Amerika" (usa)
 
 
 # ALLGEMEINES
