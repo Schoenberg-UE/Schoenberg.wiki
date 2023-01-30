@@ -322,6 +322,8 @@ Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und 
 ```
 Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. Bei Überschreibungen erscheint die korrigierte Fassung in der Transkription, der ursprüngliche Text wird durch ein Kommentarfenster vermittelt.
 
+Zeichen, die einen Text "abhaken" bzw. als erledigt markieren werden einheitlich mit linker &#9123; bzw. rechter &#9126; unterer Klammer dargestellt
+
 ### Textauszeichnung durch Herausgeber 
 
 **Stillschweigende Vereinheitlichungen**
@@ -334,6 +336,8 @@ Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von origin
 
 Bei der Bezeichnung von Geldbeträgen (z.B. 1000.--) wird unabhängig von Anzahl und Länge der Striche ein Halbgeviertstrich gesetzt.
 
+Brüche werden mit Schrägstrich (1/2) wiedergegeben.
+
 Geminationsstriche über m und n werden aufgelöst, Umlaut-Striche bzw. -Punkte über ü, ö und ä werden im Zweifelsfall an den Sprachgebrauch angepasst bzw. ergänzt.
 
 Als Anführungsstiche werden unabhängig von der Erscheinungsform im Original immer deutsche typographische verwendet (`&#8222;` und `&#8220;`).
@@ -341,6 +345,8 @@ Als Anführungsstiche werden unabhängig von der Erscheinungsform im Original im
 Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit wird die an anderer Stelle vom Schreiber bevorzugte, sofern eine solche nicht eindeutig feststellbar ist, die orthographisch korrekte Variante verwendet.
 
 Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe (auch handschriftliche) Korrekturen fehlender Satzzeichen und Zeichenabstände.
+
+Eingefügte Formatierungszeichen werden in die jeweilige Formatierung aufgelöst.
  
 Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen, Abkürzungen, Namenskürzel und Symbole mit Abstand ("d. h."), Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall normiert zu "12.5.1913". Abkürzungen ohne Punkt (z. B. PT, UE) werden originalgetreu übernommen, ebenso Abkürzungen für Institutionen, Eigennamen und Länder.
 
