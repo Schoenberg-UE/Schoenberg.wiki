@@ -25,7 +25,7 @@ Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
 <titleStmt>
 ```
-Namen und Position/Verantwortlichkeit der Projektmitarbeiter_innen
+Namen und Position/Verantwortlichkeit der Projektmitarbeiter:innen
 ```
 <respStmt>
    <persName>
@@ -106,7 +106,7 @@ Es werden sämtliche substanziell für das Schreiben relevante Personen und Inst
    </correspAction> […]
 </correspDesc>
 ```
-Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/Arnold Schönberg an XY, Datum, ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
+Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel"/"Arnold Schönberg an XY, Datum, ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
 
 `<note>Dokument enthält den Antwortbrief von <ref target="letter.23855">Arnold Schönberg an F. M. Geidel, 6. Juni 1914</ref></note>`
 
@@ -133,9 +133,9 @@ Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekt
 ### Textübertragung, Codierung und Textdarstellung
 
 Die Transkription umfasst:  
-* das Manuskript bzw. Typoskript des Verfassers/der Verfasser:innen  
+* das Manuskript bzw. Typoskript der Verfasser:innen  
 * Korrekturen und Annotationen von Verfasser:in, Empfänger:in sowie in die Korrespondenz involvierten Dritten  
-* Vordrucke von Briefköpfen und korrespondenzspezifischen Formularen sowie Stempel
+* Vordrucke von Briefköpfen und korrespondenzspezifischen Formularen sowie Stempel beim ersten Auftreten in der Quelle
 * Bildunterschriften auf Ansichtskarten
 
 Nicht berücksichtigt werden:  
@@ -150,14 +150,14 @@ Die kritische Fassung zielt auf eine originalnahe Darstellung des Brieftextes hi
 
 **allgemeine Textstrukturen**
 
-Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im seltenen Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine Briefstruktur aufweisen. Briefkuverts werden durch `<div type="envelope">` gekennzeichnet. Von den Briefen des Primärkorpus unterscheiden sich die Quellen des Sekundärkorpus durch die Codierung als `<div type="document">`.
+Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im seltenen Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div type="appendix" hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine Briefstruktur aufweisen. Briefkuverts werden durch `<div type="envelope">` gekennzeichnet. Von den Briefen des Primärkorpus unterscheiden sich die Quellen des Sekundärkorpus durch die Codierung als `<div type="document">`.
 
-Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "xml:id" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1"/>` Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. [überarbeiten]
+Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "xml:id" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1"/>` Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. Wird ein auf der verso-Seite begonnene Text recto fortgesetzt, lautet die Codierung `<pb n="3" sameAs="#p.1"/>`.
 
 Absätze werden getreu der Vorlage als "paragraph" (`<p/>`) ausgezeichnet und durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
 
-Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Im Gegensatz zu Bindestrichen werden Trennungsstriche  nicht als Text transkribiert, sondern durch das Element `<g ref="#typoHyphen"/>` repräsentiert. Die Funktion der Worttrennung wird außerdem dadurch angegeben, dass das folgende "line beginning" mit dem Attribut @break versehen wird: `<lb break="no"/>`.
+Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Im Gegensatz zu Bindestrichen werden Trennungsstriche nicht als Text transkribiert, sondern durch das Element `<g ref="#typoHyphen"/>` repräsentiert. Die Funktion der Worttrennung wird außerdem dadurch angegeben, dass das folgende "line beginning" mit dem Attribut @break versehen wird: `<lb break="no"/>`.
 
 Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über das Attribut @rendition="simple|bulleted|numbered"
 ```
@@ -167,12 +167,29 @@ Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet,
     <item>III. Pierrot lunaire.</item>
 </list>
 ```
+Tabellen werden mit dem Element "table" generiert, deren Reihen- und Spaltenanzahl durch Attribute spezifiziert werden.
+```
+<table rows="15" cols="6">
+                    <row role="label">
+                        <cell/>
+                        <cell/>
+                        <cell/>
+                        <cell/>
+                        <cell/>
+                        <cell>260.90</cell>
+                    </row>
+                    [...]
+</table>
+```
+Listen und Tabellen werden möglichst als eigene Abschnitte außerhalb von Paragrafen gesetzt.
 
-Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet
+Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet. Textteile (z. B. Teil eines Absatzes) können außerdem als Segmente positioniert werden. 
 ```
 zentriert: <p rendition="#c">
 rechts: <p rendition="#r">
 links: <p rendition="#l">
+
+Segment <seg rendition=#c>
 ```
 
 Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript angezeigt, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht [in welcher Form? ergänzen]. Ort (Attribut @place="mTop|left|right|mBottom") und Urheber (@hand="#author|#addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`  
@@ -227,7 +244,7 @@ Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, i
 ```
 Briefschluss
 
-Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-typisches Textstrukturelement ausgezeichnet. Der Briefschluss enthält eine Grußformel, Unterschrift des Verfassers und gegebenenfalls eine Datumszeile, wenn diese im Original am Briefende steht.
+Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-typisches Textstrukturelement ausgezeichnet. Der Briefschluss enthält eine Grußformel, Unterschrift des Verfassers/der Verfasserin und gegebenenfalls eine Datumszeile, wenn diese im Original am Briefende steht.
 ```
 <closer>
   <salute>Hochachtungsvoll</salute>
