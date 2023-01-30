@@ -150,7 +150,7 @@ Die kritische Fassung zielt auf eine originalnahe Darstellung des Brieftextes hi
 
 **allgemeine Textstrukturen**
 
-Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Im seltenen Fall, dass ein Abschnitt des Briefes bzw. Zusatz zum Brief weder als Postskriptum noch als eigener Brief gewertet werden kann, kann eine weitere `<div type="appendix" hand="p_123">` angefügt werden. Dies gilt etwa für persönliche Nachrichten, die von UE-Mitarbeitern an den geschäftlichen Teil des Briefes angefügt werden und durch Anrede und Unterschrift eine Briefstruktur aufweisen. Briefkuverts werden durch `<div type="envelope">` gekennzeichnet. Von den Briefen des Primärkorpus unterscheiden sich die Quellen des Sekundärkorpus durch die Codierung als `<div type="document">`.
+Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Wurde ein Brief in mehreren voneinander zu unterscheidenden Schreibakten verfasst, kann eine Differenzierung `<div type="writingSession" n="2">` erfolgen, ebenso können Abschnitte von verschiedenen Briefschreiber:innen codiert werden `<div hand="p_123">`. Listen, Tebellen und ähnliche Anhänge, die nicht den Status eines eigenen Dokuments im Sekundärkorpus aufweisen, werden als `<div type="appendix">` ausgezeichnet. Briefkuverts werden durch `<div type="envelope">` gekennzeichnet. Von den Briefen des Primärkorpus unterscheiden sich die Quellen des Sekundärkorpus durch die Codierung als `<div type="document">`. 
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "xml:id" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1"/>` Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. Wird ein auf der verso-Seite begonnene Text recto fortgesetzt, lautet die Codierung `<pb n="3" sameAs="#p.1"/>`.
 
@@ -244,13 +244,14 @@ Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, i
 ```
 Briefschluss
 
-Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-typisches Textstrukturelement ausgezeichnet. Der Briefschluss enthält eine Grußformel, Unterschrift des Verfassers/der Verfasserin und gegebenenfalls eine Datumszeile, wenn diese im Original am Briefende steht.
+Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-typisches Textstrukturelement ausgezeichnet. Der Briefschluss enthält eine Grußformel, Unterschrift des Verfassers/der Verfasserin und gegebenenfalls eine Datumszeile, wenn diese im Original am Briefende steht. Ohne spezifische Auszeichnung enthält der "closer" auch Angaben zu Beilagen.
 ```
 <closer>
   <salute>Hochachtungsvoll</salute>
   <stamp>ppa. <orgName key="org.65">F. M. Geidel</orgName></stamp>
   <signed><persName key="p_1206">Johannes Geidel</persName></signed>
   <date when="1914-06-06">6./6.1914</date>
+  2 Belagen
 </closer>
 ```
 Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition=„#inline“ versehen. Zeilenumbrüche innerhalb des  `<closer>` werden mittels `</lb>` codiert. Geht die Grußformel aus einem Satz hervor ("Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn.
