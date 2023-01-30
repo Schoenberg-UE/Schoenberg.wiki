@@ -183,7 +183,7 @@ Tabellen werden mit dem Element "table" generiert, deren Reihen- und Spaltenanza
                     [...]
 </table>
 ```
-Listen und Tabellen werden möglichst als eigene Abschnitte außerhalb von Paragrafen gesetzt.
+Listen und Tabellen werden möglichst als eigene Abschnitte außerhalb von Paragraphen gesetzt.
 
 Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet. Textteile (z. B. Teil eines Absatzes) können außerdem als Segmente positioniert werden. 
 ```
