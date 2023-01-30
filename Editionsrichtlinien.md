@@ -116,7 +116,7 @@ Ist ein Brief (auch unabhängig von chronologischer Reihenfolge) Antwort auf ein
          <ref type="response-to" target="letter.23855"/>
 </correspContext>
 ```
-Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf
+Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf. Bei Telegrammen wird das Schriftstück nach  Sendung als Original aufgefasst. 
 ```
 <textClass>
    <keywords>
@@ -133,7 +133,7 @@ Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekt
 ### Textübertragung, Codierung und Textdarstellung
 
 Die Transkription umfasst:  
-* das Manuskript bzw. Typoskript der Verfasser:innen  
+* das Manuskript bzw. Typoskript der Verfasser:innen, Telegrammnachricht inkl. Sonderzeichen
 * Korrekturen und Annotationen von Verfasser:in, Empfänger:in sowie in die Korrespondenz involvierten Dritten  
 * Vordrucke von Briefköpfen und korrespondenzspezifischen Formularen sowie Stempel beim ersten Auftreten in der Quelle
 * Bildunterschriften auf Ansichtskarten
@@ -154,8 +154,10 @@ Die oberste Gliederungsebene der Transkription ist die "text division", welche m
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "xml:id" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1"/>` Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. Wird ein auf der verso-Seite begonnene Text recto fortgesetzt, lautet die Codierung `<pb n="3" sameAs="#p.1"/>`.
 
-Absätze werden getreu der Vorlage als "paragraph" (`<p/>`) ausgezeichnet und durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
+Absätze werden getreu der Vorlage als "paragraph" (`<p/>`) ausgezeichnet und einheitlich durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
 `<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
+
+Längere Zitate von mindestens einem Absatz im Umfang werden als `<quote rendition="blockquote">`ausgezeichnet und im Layout eingerückt dargestellt.
 
 Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Im Gegensatz zu Bindestrichen werden Trennungsstriche nicht als Text transkribiert, sondern durch das Element `<g ref="#typoHyphen"/>` repräsentiert. Die Funktion der Worttrennung wird außerdem dadurch angegeben, dass das folgende "line beginning" mit dem Attribut @break versehen wird: `<lb break="no"/>`.
 
@@ -195,6 +197,8 @@ Segment <seg rendition=#c>
 Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript positioniert, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht. Ort (Attribut @place="mTop|left|right|mBottom|inline") und Urheber (@hand="#author|#addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`. An entsprechender Stelle wird ein Stiftsymbol angezeigt über das die Anmerkung als Pop-up am linken Rand aufgerufen werden kann. Ist ein inhaltlicher Bezug nicht klar zuordenbar (z. B. private Grüße von UE-Mitarbeiter:innen), wird die Anmerkung am unteren Seitenrand positioniert. Bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele `<anchor>` markiert und mittels `<note target="[...]"/>` angesteuert.
 Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies an Ort und Stelle als Text eingefügt sowie durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichnet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
 
+Zeichnungen werden nicht als Bild wiedergegeben, sondern durch Beschreibung mitgeteilt: `<figure><desc>Bleistiftzeichnung von unbekannter Hand</desc></figure>`
+
 [Notenbeispiele, Bilder]
 
 [Digitalisate]
@@ -216,7 +220,7 @@ Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Be
     <lb/><placeName key="place.2.20.7">Wittenbergerstraße 23</placeName>
 </stamp>
 ``` 
-Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codiert.
+Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codiert, dies gilt auch für Telegrammadressen ("Musikedition Wien").
 ```
 <address>
   <addrLine>Sr. Wolgeboren</addrLine>
@@ -331,6 +335,8 @@ Zeichen, die einen Text "abhaken" bzw. als erledigt markieren werden einheitlich
 Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben (siehe oben).
 
 Endsilbenverschleifungen werden stillschweigend aufgelöst.
+
+Mehrere Zeilen zusammenfassende geschweifte Klammern werden nicht transkribiert.
  
 Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von originaler Abstand- und Zeichenlänge normalisiert.
 
@@ -345,6 +351,8 @@ Als Anführungsstiche werden unabhängig von der Erscheinungsform im Original im
 Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit wird die an anderer Stelle vom Schreiber bevorzugte, sofern eine solche nicht eindeutig feststellbar ist, die orthographisch korrekte Variante verwendet.
 
 Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe (auch handschriftliche) Korrekturen fehlender Satzzeichen und Zeichenabstände.
+
+Ersatzweise in Typoskripten verwendete Zeichen, wie z. B. "l" statt "1" oder "o" statt "0" werden normalisiert.
 
 Eingefügte Formatierungszeichen werden in die jeweilige Formatierung aufgelöst.
  
@@ -364,6 +372,13 @@ Herausgeberergänzungen von fehlenden Wörtern oder Buchstaben werden mit `<supp
 `<salute>Sehr geehrt<supplied cert="high">er</supplied> Herr,</salute>`
 Fehlende Satzzeichen werden nur ausnahmsweise ergänzt, wenn durch das Fehlen Lesefluss oder Textverständnis gestört werden.
 
+Wortwiederholungen am Zeilen- bzw. Seitenumbruch werden mittels Herausgeberstreichung getilgt
+```
+<choice>
+     <sic>hatte</sic>
+     <corr type="deleted"/>
+</choice>
+```
 
 Abkürzungen  
 Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-Elements als "abbreviation" codiert, die Auflösung als "expansion". In der Transkription wird die originale Schreibweise angezeigt, die Auflösung erscheint als textkritische Anmerkung.
@@ -400,7 +415,7 @@ Offensichtliche Fehler des/der Autors/Autorin können korrigiert werden, wenn di
 ```
 ### Auszeichnung von Textinhalten
 
-Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften sowie Verweise und Kommentare.
+Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften, sowie Verweise und Kommentare.
  
 Datumsangaben: siehe oben 
 
