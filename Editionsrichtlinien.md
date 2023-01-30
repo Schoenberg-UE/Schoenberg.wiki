@@ -203,7 +203,7 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies an Ort und Stelle
 
 Der Briefanfang `<opener>` umfasst in der Vorlage vorhandene Angaben zu Absender:in und Empfänger:in, Schreibort und -datum. 
 
-Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält über 80 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf einen Identifier und einen Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes  "segment" kenntlich gemacht. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
+Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält über 80 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf einen Identifier und einen Eintrag in einem Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes  "segment" kenntlich gemacht. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
 ``` 
 <stamp xml:id="stamp.16">
   <orgName key="org.65">F. M. GEIDEL</orgName>, LEIPZIG
@@ -227,8 +227,8 @@ Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codi
 ```
 Ist eine Datumszeile (`<dateline>`) am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die `<dateline>` wird standardmäßig rechtsbündig  angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
 ```
-<dateline rendition="#c">
-  <placeName key="place.2.4.1">Halensee</placeName>, <date when="1905-06-15">15.VI.05</date>
+<dateline rendition="#l">
+  <placeName key="place.2.4.1">Halensee</placeName>, <lb/><date when="1905-06-15">15.VI.05</date>
 </dateline>
 ```
 Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, in dieser Edition jedoch zwischen der Brieferöffnung und dem ersten Textabsatz eingefügt, um den unterschiedlichen Formatierungen als vom Haupttext abgesetzte Anrede bzw. in die erste Zeile integrierte Floskel (@rendition="inline") gerecht zu werden.
@@ -253,7 +253,7 @@ Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-ty
   <date when="1914-06-06">6./6.1914</date>
 </closer>
 ```
-Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition=„#inline“ versehen. Zeilenumbrüche innerhalb des  `<closer>` werden mittels `</lb>` codiert.
+Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition=„#inline“ versehen. Zeilenumbrüche innerhalb des  `<closer>` werden mittels `</lb>` codiert. Geht die Grußformel aus einem Satz hervor ("Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn.
 ```
 <closer rendition="#inline">
    <salute>Ich empfehle mich mit bestem Gruß ergebenst</salute>
