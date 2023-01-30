@@ -10,7 +10,6 @@ In die Edition werden auch Daten erschlossener Briefe aufgenommen.
 ### Digitale Methodik allgemein
 [Ediarum generell etc.]
 
-
 Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Codierungen, die für die gegenständliche Korrespondenz adaptiert und erweitert wurden.
 
 ### Codierung von Metadaten
@@ -19,8 +18,8 @@ Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Pr
 
 Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch.
 
-Kopfzeile des Dokuments: Absender, Empfänger und Schreibdatum  
-Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser/n die Institution im Titel angegeben.
+Kopfzeile des Dokuments: Absender:in, Empfänger:in und Schreibdatum  
+Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
@@ -90,7 +89,7 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
 
 Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
 
-Absender Name, Ort und Datum; Empfänger Name und Ort:  
+Absender:in Name, Ort und Datum; Empfänger:in Name und Ort:  
 Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie möglich angegeben, d. h. bei unvollständigen Angaben im Brief ggf. ergänzt.
 ```
 <correspDesc>
@@ -107,15 +106,14 @@ Es werden sämtliche substanziell für das Schreiben relevante Personen und Inst
    </correspAction> […]
 </correspDesc>
 ```
-Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
+Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel/Arnold Schönberg an XY, Datum, ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
 
 `<note>Dokument enthält den Antwortbrief von <ref target="letter.23855">Arnold Schönberg an F. M. Geidel, 6. Juni 1914</ref></note>`
 
-Korrespondenzzusammenhang des Briefes; chronologisch vorhergehender und nachfolgender Brief werden innerhalb der Edition verlinkt:
+Ist ein Brief (auch unabhängig von chronologischer Reihenfolge) Antwort auf einen konkret definierbaren Brief, wird dies im Korrespondenzzusammenhang des Briefes codiert.
 ```
 <correspContext>
-         <ref type="next" target="letter.23855"/>
-         <ref type="prev" target="letter.1232"/>
+         <ref type="response-to" target="letter.23855"/>
 </correspContext>
 ```
 Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf
@@ -135,8 +133,8 @@ Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekt
 ### Textübertragung, Codierung und Textdarstellung
 
 Die Transkription umfasst:  
-* das Manuskript bzw. Typoskript des Verfassers/der Verfasser  
-* Korrekturen und Annotationen von Verfasser, Empfänger sowie in die Korrespondenz involvierten Dritten  
+* das Manuskript bzw. Typoskript des Verfassers/der Verfasser:innen  
+* Korrekturen und Annotationen von Verfasser:in, Empfänger:in sowie in die Korrespondenz involvierten Dritten  
 * Vordrucke von Briefköpfen und korrespondenzspezifischen Formularen sowie Stempel
 * Bildunterschriften auf Ansichtskarten
 
@@ -186,7 +184,7 @@ Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies durch ein "metama
 
 **Brief-spezifische Textstrukturen**
 
-Der Briefanfang `<opener>` umfasst in der Vorlage vorhandene Angaben zu Absender und Empfänger, Schreibort und -datum. 
+Der Briefanfang `<opener>` umfasst in der Vorlage vorhandene Angaben zu Absender:in und Empfänger:in, Schreibort und -datum. 
 
 Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält über 80 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf einen Identifier und einen Eintrag in einem (nicht öffentlich sichtbaren) Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes  "segment" kenntlich gemacht. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
 ``` 
@@ -283,7 +281,7 @@ Eine Kombination mehrerer Werte kann ebenfalls erfolgen z. B.: `<hi rendition="#
 
 **Tilgungen und Hinzufügungen**
 
-Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den Autor und können durch das Attribut @hand="#addressee|p_123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.  
+Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den/die Autor:in und können durch das Attribut @hand="#addressee|p_123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.  
 Tilgung  
 durch Streichung: `<del rendition="#s">`  
 durch Überschreibung: `<del rendition="#ow">`  
@@ -371,7 +369,7 @@ Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten
 </choice> 
 ```
 Korrektur  
-Offensichtliche Fehler des Autors können korrigiert werden, wenn dies zum Leseverständnis notwendig erscheint. Innerhalb des `<choice>`-Elementes wird die falsche Schreibweise mit `<sic>`, die korrigierte mit `<corr cert="high|medium|low">` ausgezeichnet.
+Offensichtliche Fehler des/der Autors/Autorin können korrigiert werden, wenn dies zum Leseverständnis notwendig erscheint. Innerhalb des `<choice>`-Elementes wird die falsche Schreibweise mit `<sic>`, die korrigierte mit `<corr cert="high|medium|low">` ausgezeichnet.
 ```
 <choice>
    <sic>to</sic>
@@ -484,7 +482,7 @@ Die Einträge des Ortsregisters sind in einer hierarchischen Struktur gegliedert
 
 **Musikalische Werke**
 
-Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autoren wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird mit "reference" `<ref type="partOf" target="#werke.13"/>` ein Bezug zu verwandten Einträgen hergestellt. Es folgen Entstehungsdatum bzw. -zeitraum, ein Link zum Werkeintrag in der Werk- und Quellendatenbank des ASC, sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autor:innen wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird mit "reference" `<ref type="partOf" target="#werke.13"/>` ein Bezug zu verwandten Einträgen hergestellt. Es folgen Entstehungsdatum bzw. -zeitraum, ein Link zum Werkeintrag in der Werk- und Quellendatenbank des ASC, sowie eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
 
 ```
 <author role="composition">
@@ -518,7 +516,7 @@ Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen f
     [...]                     
 </note>
 ``` 
-Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedlichen Textautoren zusammenfassen, bedürfen einer entsprechend angepassten Codierung. Im `<note>`-Element werden für jedes Lied Informationen unter "bibliographic citation" (`bibl`) abgelegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
+Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedlichen Textautor:innen zusammenfassen, bedürfen einer entsprechend angepassten Codierung. Im `<note>`-Element werden für jedes Lied Informationen unter "bibliographic citation" (`bibl`) abgelegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor:in. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
 
 ```
 <note>
@@ -540,7 +538,7 @@ Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedl
 
 **Schriften**
 
-Im Schriftenregister sind Einträge in der Korrespondenz genannter Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis (Bungardt et al. 2011 (https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autoren und Übersetzer (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
+Im Schriftenregister sind Einträge in der Korrespondenz genannter Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis (Bungardt et al. 2011 (https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Innerhalb einer "bibliographic citation" werden Autor:innen und Übersetzer:innen (`<author role="translation"`), Name inkl. Verknüpfung mit dem Personenregister, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum bei der UE erschienene Druckausgaben codiert. 
 ```
 <bibl xml:id="schriften.1">
     <author role="text">
