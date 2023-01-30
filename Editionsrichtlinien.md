@@ -279,7 +279,7 @@ Bei Ansichtskarten wird die Bildunterschrift transkribiert
 
 **Hervorhebungen**
 
-Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Teilweise unterstrichene Wörter werden in der Transkription als vollständig unterstrichen aufgefasst, es sei denn es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen wiedergegeben. Unterstreichungen von Unterschriften werden nicht codiert.
+Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` sowie über dem Wort (bei Jahreszahlen) <hi rendition="#o"> codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Teilweise unterstrichene Wörter werden in der Transkription als vollständig unterstrichen aufgefasst, es sei denn es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen wiedergegeben. Unterstreichungen von Unterschriften werden nicht codiert.
 
 Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:
 
@@ -306,8 +306,7 @@ Eine Kombination mehrerer Werte kann ebenfalls erfolgen z. B.: `<hi rendition="#
 Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den/die Autor:in und können durch das Attribut @hand="#addressee|p_123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.  
 Tilgung  
 durch Streichung: `<del rendition="#s">`  
-durch Überschreibung: `<del rendition="#ow">`  
-durch Radieren: `<del rendition="#erased">`  
+durch Überschreibung: `<del rendition="#ow">` 
 durch Änderung der Position: `<del rendition="#x">` 
 Hinzufügungen    
 Über der Zeile: `<add place="superlinear">`  
@@ -420,14 +419,13 @@ Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten,
 Datumsangaben: siehe oben 
 
 Personen, Organisationen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft.  
-Sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten eine Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`  
+Sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten eine Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`, jedoch nur bei erster Nennung bzw. wenn keine namentliche Nennung in der Quelle vorhanden ist.
 
-Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs
-                        type="org" key="org.178">Verein</rs>` Nennung 
+Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs type="org" key="org.178">Verein</rs>` Nennung 
 
 Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird nicht jeder Adressbestandteil codiert, sondern die jeweils kleinstmögliche Einheit `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`
 
-Musikalische Werke: `<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>`
+Musikalische Werke: `<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>` Bei umgangssprachlicher Werktitelei ("Dmoll Quartett") umfasst das Element den gesamten Ausdruck. Bei Werken, die in mehreren Fassungen/Bearbeitungen vorliegen, umfasst die Codierung nur den Titel `<bibl sameAs="werke.16">Gurrelieder</bibl>`-Klavierauszug. Indirekte Nennung (z. B. "das Sextett") wird lediglich beim ersten Auftreten ausgezeichnet.
 
 Schriften: `<bibl sameAs="schriften.1">Harmonielehre</bibl>`
 
