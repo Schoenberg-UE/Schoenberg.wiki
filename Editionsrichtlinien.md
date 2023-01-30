@@ -325,7 +325,7 @@ Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und 
 ```
 Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. Bei Überschreibungen erscheint die korrigierte Fassung in der Transkription, der ursprüngliche Text wird durch ein Kommentarfenster vermittelt.
 
-Zeichen, die einen Text "abhaken" bzw. als erledigt markieren werden einheitlich mit linker &#9123; bzw. rechter &#9126; unterer Klammer dargestellt
+Zeichen, die einen Text "abhaken" bzw. als erledigt markieren werden einheitlich mit linker `&#9123;` bzw. rechter `&#9126;` unterer Klammer dargestellt
 
 ### Textauszeichnung durch Herausgeber 
 
