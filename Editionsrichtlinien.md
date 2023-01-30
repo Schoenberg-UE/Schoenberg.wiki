@@ -192,7 +192,7 @@ links: <p rendition="#l">
 Segment <seg rendition=#c>
 ```
 
-Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript positioniert, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht. Ort (Attribut @place="mTop|left|right|mBottom|inline") und Urheber (@hand="#author|#addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`. An entsprechender Stelle wird ein Stiftsymbol angezeigt über das die Anmerkung als Pop-up am linken Rand aufgerufen werden kann. Ist ein inhaltlicher Bezug nicht klar zuordenbar, wird die Anmerkung am unteren Seitenrand positioniert. Bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele `<anchor>` markiert und mittels `<note target="[...]"/>` angesteuert.
+Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript positioniert, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht. Ort (Attribut @place="mTop|left|right|mBottom|inline") und Urheber (@hand="#author|#addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`. An entsprechender Stelle wird ein Stiftsymbol angezeigt über das die Anmerkung als Pop-up am linken Rand aufgerufen werden kann. Ist ein inhaltlicher Bezug nicht klar zuordenbar (z. B. private Grüße von UE-Mitarbeiter:innen), wird die Anmerkung am unteren Seitenrand positioniert. Bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele `<anchor>` markiert und mittels `<note target="[...]"/>` angesteuert.
 Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies an Ort und Stelle als Text eingefügt sowie durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichnet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
 
 [Notenbeispiele, Bilder]
@@ -342,9 +342,7 @@ Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit
 
 Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe (auch handschriftliche) Korrekturen fehlender Satzzeichen und Zeichenabstände.
  
-Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen und Symbole mit Abstand ("d. h."), Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall normiert zu "12.5.1913".
-
-Wortwiederholungen am Seitenumbruch/Zeilenumbruch werden stillschweigend korrigiert.
+Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen, Abkürzungen, Namenskürzel und Symbole mit Abstand ("d. h."), Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall normiert zu "12.5.1913". Abkürzungen ohne Punkt (z. B. PT, UE) werden originalgetreu übernommen, ebenso Abkürzungen für Institutionen, Eigennamen und Länder.
 
 **Textauszeichnungen**
 
