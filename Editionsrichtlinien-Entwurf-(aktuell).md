@@ -129,7 +129,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei kurze Bind
 
 ### Brieftitel
 
-* "echte" Mehrfachautorschaft: bis zwei Autor/EmpfängerInnen stehen beide im Titel, bei mehr steht "XY und andere an UE"
+* "echte" Mehrfachautorschaft: bis zwei Autor/EmpfängerInnen stehen beide im Titel, bei mehr steht "XY et al. an UE"
 * Mehrfachautorschaft mit Beteiligung einer Organisation: nur die Organisation als Autor/Empfänger im Titel, konkreter Schreiber in den Metadaten
 
 ### Telegramme
