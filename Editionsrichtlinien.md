@@ -434,12 +434,13 @@ Diese Auszeichnungsarten werden nicht nur innerhalb der Brieftexte, sondern glei
 **Verweise**  
 Im Brieftext genannte Schreiben werden, wenn möglich, verlinkt:  
 Ihr gesch. `<ref target="letter.21762">Schreiben</ref>` vom 30. d. 
+Erschlossene Briefe werden nicht direkt, sondern über einen Kommentar verlinkt, um die Information bereitzustellen und Weiterleitung in ein leeres Dokument zu verhindern.
 Es können aber auch Verweise auf konkrete Textstellen gesetzt werden. 
 Verweisziel:  
 `<anchor type="target" xml:id="start_yr2_k34_3tb"/>1<anchor type="target" xml:id="stop_yr2_k34_3tb"/>`  
 Briefstelle, von der aus verwiesen wird:  
 `<metamark target="letter.23855#start_yr2_k34_3tb">1.X</metamark>`
-[besser "sprechendes" Beispiel finden?]             
+            
 
 **Kommentar**
 
@@ -456,7 +457,7 @@ Kommentare werden vom Element "arbitrary segment" mit Attribut @type="comment" u
 
 ### Register
 
-In der Online-Ausgabe erfüllen die Register weitreichendere Funktionen als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, musikalischen Werken, Schriften und Orten: Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
+In der Online-Ausgabe erfüllen die Register weitreichendere Funktionen als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, musikalischen Werken, Schriften, Orten und Stempeln/Vordrucken: Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
 
 **Personen**
 
