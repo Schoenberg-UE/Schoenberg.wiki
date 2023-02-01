@@ -10,11 +10,7 @@
 * Vertagt: wir könnten auch nochmal über die Benamsung von Werken und Werkbearbeitungen (im register und im kommentar) sprechen --> ASW
 * SOLVED: wir standardisieren "="-Striche zu normalen einfach-Strichen, sollten wir analog mit "~"-Strichen sowie "//"-Klammern verfahren (das scheint vor allem bei Marschalk vorzukommen)? -->  ja, die Tilde wird zum Gedankenstrich (&#8211;) ersetzt, "//" bleibt bis auf weiteres stehen.
 * SOLVED: bei der Redaktion der Zotero Bibliographie darauf achten, dass die Nummerierung von Zeitungen (Jahrgang, laufende Nummer, Nummer im Jahrgang) konsequent ist. Referenzeinträge: 
-Buch [Zemlinsky 1995](https://www.zotero.org/groups/4528359/schoenberg-ue/items/M42YVRQR/library)
-Buchteil [Dümling 2017](https://www.zotero.org/groups/4528359/schoenberg-ue/items/GYRTD253/library)
-Dissertation [Bouchon 2015](https://www.zotero.org/groups/4528359/schoenberg-ue/items/LQMNNW3Y/library)
-Zeitschriftenartikel [Stephan 1981](https://www.zotero.org/groups/4528359/schoenberg-ue/items/3F5L5XDT/library)
-Zeitungsartikel [Arbeiter-Zeitung 1930](https://www.zotero.org/groups/4528359/schoenberg-ue/items/7DTIQKYR/library)
+Buch [Zemlinsky 1995](https://www.zotero.org/groups/4528359/schoenberg-ue/items/M42YVRQR/library); Buchteil [Dümling 2017](https://www.zotero.org/groups/4528359/schoenberg-ue/items/GYRTD253/library); Dissertation [Bouchon 2015](https://www.zotero.org/groups/4528359/schoenberg-ue/items/LQMNNW3Y/library); Zeitschriftenartikel [Stephan 1981](https://www.zotero.org/groups/4528359/schoenberg-ue/items/3F5L5XDT/library); Zeitungsartikel [Arbeiter-Zeitung 1930](https://www.zotero.org/groups/4528359/schoenberg-ue/items/7DTIQKYR/library)
 * wir sollten klar definieren, wann wir Ortsregister verlinken. "die deutschen"? (deutschland) "französische Aufführung"? (frankreich) "englische übersetzung"? (nichts) "Amerika" (usa)
 
 
