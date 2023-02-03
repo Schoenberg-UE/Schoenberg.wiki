@@ -397,12 +397,12 @@ Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus G
 </choice>
 ```
 
-Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen können. Hierfür wird eine Codierung als Normalisierung mit dem Attribut @type="show" gewählt, die durch die Unterführungszeichen (`&#12291;`) substituierten Wörter werden in eckigen Klammern angezeigt.
+Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen können. Hierfür wird eine Codierung als "ellipsis" gewählt, es werden sowohl die Unterführungszeichen (`&#12291;`) angezeigt, als auch die substituierten Wörter in eckigen Klammern ergänzt.
 ```
-<choice>
-     <orig>&#12291; &#12291;</orig>
-     <reg type="show">Bei den</reg>
-</choice> 
+<ellipsis>
+   <metamark function="ellipsis">&#12291;</metamark>
+   <supplied>Kronen</supplied>
+</ellipsis>
 ```
 Korrektur  
 Offensichtliche Fehler des/der Autors/Autorin können korrigiert werden, wenn dies zum Leseverständnis notwendig erscheint. Innerhalb des `<choice>`-Elementes wird die falsche Schreibweise mit `<sic>`, die korrigierte mit `<corr cert="high|medium|low">` ausgezeichnet.
