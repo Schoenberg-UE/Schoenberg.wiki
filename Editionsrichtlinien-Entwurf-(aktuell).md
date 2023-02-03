@@ -36,6 +36,7 @@ Buch [Zemlinsky 1995](https://www.zotero.org/groups/4528359/schoenberg-ue/items/
 * Apostroph: `&#8217;`
 * linke bzw. rechte untere Klammer `&#9123;` und `&#9126;` (verwenden wir für das "Abhaken" einzelner Punkte, meist durch UE)
 * Trennungsstriche und Bindestriche sind bei uns per Definition Bindestrich-Minus, egal ob getippt (= halbgeviert) oder Handschrift. Ansonsten werden Gedankenstriche sowie Bis-Striche als Halbgeviertstriche (`&#8211;` oder alt + 0150) wiedergegeben.
+* In Tabellen werden gelegentlich Punkte/Striche benutzt um die Übersichtlichkeit über die räumliche Aufteilung zu schaffen, diese werden nicht mit transkribiert (weil in edierter Form Zeilen i.d.R. ohnehin leicht erkennbar sind).
 
 Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr kurze Bindestriche ersetzt. In solchen Fällen (Bsp.: "S 50.--" als Geldbetrag) wird bei uns zu EINEM Halbgeviertstrich (&#8211;) normalisiert.
 * Brüche werden standardisiert zu "1/2"
