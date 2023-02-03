@@ -342,11 +342,12 @@ _[ediarum.Base]_
 _[ediarum.Base]_
  Unterführungszeichen:
 
-
-`<choice>`
-     `<orig>&#12291;</orig>`
-     `<reg type="show">Bei den</reg>`
-`</choice> `
+```
+<ellipsis>
+   <metamark function="ellipsis">&#12291;</metamark>
+   <supplied>Kronen</supplied>
+</ellipsis>
+```
 
 
 _[ediarum.Base]_
