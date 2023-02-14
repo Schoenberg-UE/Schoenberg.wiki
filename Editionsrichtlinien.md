@@ -357,6 +357,8 @@ Eingefügte Formatierungszeichen werden in die jeweilige Formatierung aufgelöst
  
 Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen, Abkürzungen, Namenskürzel und Symbole mit Abstand ("d. h."), Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall normiert zu "12.5.1913". Abkürzungen ohne Punkt (z. B. PT, UE) werden originalgetreu übernommen, ebenso Abkürzungen für Institutionen, Eigennamen und Länder.
 
+In Manuskripten, die in Kurrentschrift verfasst sind, verwendet Schönberg lateinische Schrift für Eigennamen, Werktitel und Orte. Diese Schriftwechsel werden in der Transkription nicht berücksichtigt.
+
 **Textauszeichnungen**
 
 Unlesbarer Text    
