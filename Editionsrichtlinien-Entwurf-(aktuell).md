@@ -202,7 +202,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * Tilgung durch Überschreibung: `<del rendition="#ow">` _[ediarum.Base]_
 * Tilgung durch Radieren: `<del rendition="#erased">` _[ediarum.Base]_ GIBT ES NICHT MEHR
 * "Tilgung" durch Verschiebung an eine andere Position im Satz_ `<del rendition="#x">` --> gestrichen, stattdessen wird der ganze Zusammenhang mit der "überschreibung des ursprünglichen textes"-funktion ausgezeichnet, das macht die webansicht übersichtlicher.
-* Alle graphischen Auszeichnungen sollten auch mit `@hand` ausgezeichnet werden können.
+* Alle graphischen Auszeichnungen sollten auch mit `@hand` ausgezeichnet werden können. (= das geschieht nur dann, wenn der betreffende Textteil EINDEUTIG nicht von Autorhand stammt)
 
 ```
 <subst>
