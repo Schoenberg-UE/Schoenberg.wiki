@@ -115,7 +115,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 
 * direkte Bezüge auf vorangegangene/nachfolgende Briefe werden ausgezeichnet ("in Ihrem Schreiben vom 2.1."; "bitte antworten Sie sofort"; "Brief folgt") `<ref target="letter.1234">` !konkretes Schreiben! ist gemeint. erschlossene Briefe werden nie direkt im Text verlinkt, sondern bekommen einen Kommentar, der den Brieftitel [erschlossen] angibt und einen Link zum "leeren" DB Eintrag enthält.
 * in den Metadaten wird der Bezug NUR REKURSIV ausgezeichnet: `<correspDesc><correspContext><ref type="response-to" target="letter.114">`. Das gilt analog für erschlossene Briefe. die Funktion "answered-by" ist inhaltlich redundant und kann nachträglich hinzugefügt werden.
-* konkret zuordnbare Textstellen in anderen Briefen werden ausgezeichnet (anchor: Verweisziel markieren; Verweis auf Textstelle)
+* konkret zuordnbare Textstellen in anderen Briefen werden nur ausgezeichnet (anchor: Verweisziel markieren; Verweis auf Textstelle)
 1. wenn explizite Verweiszeichen auf Einzelstellen benutzt werden (Geidel)
 2. in Ausnahmefällen, wenn die Situation es aus anderen Gründen erfordert
 * implizit dialogische/intertextuelle Bezüge sind für Briefwechsel zu erwarten und werden NICHT jedesmal ausgezeichnet
