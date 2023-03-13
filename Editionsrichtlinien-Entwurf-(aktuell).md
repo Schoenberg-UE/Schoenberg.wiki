@@ -109,6 +109,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 
 * Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>"Datum laut Poststempel/Eingangsstempel"/"Datum erschlossen aus Arnold Schönberg an XY, 12. Juni 1910</note>`.
 * Wenn kein Datum ermittelbar, steht im Brieftitel: „ohne Datum“.
+* auch verschollene Briefdaten können erschlossen werden (Bsp. letter.lost_1924-01-30)
 
 
 ### Bezüge zwischen Briefen
