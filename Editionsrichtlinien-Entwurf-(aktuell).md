@@ -174,7 +174,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 über die "Anapher"-Funktion von Ediarum verwiesen `<rs @type="person" key="p_1538">` --> NUR das Hauptwort wird indexiert (meine **Frau**)
 * Anapher Auszeichnung wird bei indirekten Personen-, Organisations- und Ortsangaben ("Herr Direktor", "mein Verlag", "in die Heimat") benutzt, SOFERN nicht zuvor schon die richtige Bezeichnung des Objekts aufgetaucht ist.
 * Bei indirekter Nennung eines musikalischen/text-Werkes wird ebenfalls nur die erste Nennung im Brieftext ausgezeichnet ("mein Monodram", "meine symphonische Dichtung", "das Sextett", "das Werk", "das Textbuch", "die Stimmen")
-* Bei Nennung eines konkreten Materials/Ereignisses ("ich sende ihnen die Stimmen", "Korrekturen", "Zustandekommen einer Aufführung") wird das Werk nur im Kommentar referenziert. ("Max Marschalk bezieht sich auf <bibl>Arnold Schönberg, Harmonielehre</bibl>" o.ä.); die entsprechende Nennung des Werks im Kommentar zählt NICHT als Erstnennung IM BRIEF, d.h. eine eventuell im Brief folgende "Anapher" wird einmalig ausgezeichnet.
+* Bei Nennung eines konkreten Materials/Ereignisses ("ich sende ihnen die Stimmen", "Korrekturen", "Zustandekommen einer Aufführung") wird das Werk nur im Kommentar referenziert ("Max Marschalk bezieht sich auf <bibl>Arnold Schönberg, Harmonielehre</bibl>" o.ä.), weil Materiale/Ereignisse ja nicht selbst indexiert werden können; die entsprechende Nennung des Werks im Kommentar zählt NICHT als Erstnennung IM BRIEF, d.h. eine eventuell im Brief folgende "Anapher" wird einmalig ausgezeichnet.
 
 ### Hervorhebungen
 
