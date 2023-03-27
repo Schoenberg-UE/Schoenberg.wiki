@@ -40,7 +40,7 @@ Buch [Zemlinsky 1995](https://www.zotero.org/groups/4528359/schoenberg-ue/items/
 
 Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr kurze Bindestriche ersetzt. In solchen Fällen (Bsp.: "S 50.--" als Geldbetrag) wird bei uns zu EINEM Halbgeviertstrich (&#8211;) normalisiert.
 * Brüche werden standardisiert zu "1/2"
-* ursprünglich hatten wir vereinbart, dass nicht jedes metamark/Einweisungszeichen genau übertragen werden soll, in den meisten Fällen haben wir das aber getan. in ID 1705 kommt ein merkwürdiges "F"-Einfügungszeichen vor, es wird als leeres `<metamark>` wiedergegeben und standarmässig in irgendein platzhalterzeichen umgewandelt.
+* ursprünglich hatten wir vereinbart, dass nicht jedes metamark/Einweisungszeichen genau übertragen werden soll, in den meisten Fällen haben wir das aber getan. in ID 1705 kommt ein merkwürdiges "F"-Einfügungszeichen vor, es wird als leeres `<metamark>` wiedergegeben und standarmässig in irgendein platzhalterzeichen umgewandelt. --> konsequent wäre es, alle Einweisungszeichen zu standardisieren, nur Zahlen/Buchstaben (d.h. ordnende Einweisungseichen) nicht.
 
 
 ### Textposition
