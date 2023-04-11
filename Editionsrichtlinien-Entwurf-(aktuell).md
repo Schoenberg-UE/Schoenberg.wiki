@@ -128,7 +128,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * Seitenzahlen nur im Einzelfall, bei Fragmenten o.ä.
 * Poststempel, Telegrammkartenvordrucke, Werbung, **Eingangsstempel** und deren Inhalt etc. werden nicht transkribiert
 * wiederkehrende Briefköpfe in mehrseitigen Briefen werden nur beim ersten Auftreten transkribiert
-* Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite
+* Bei Ansichtskarten wird lediglich die Bildunterschrift transkribiert in `<figure><p>` auf der Bildseite. Nach aktueller Praxis wird der in der Bildunterschrift genannte Ort nicht ausgezeichnet, aber das ist noch nicht konsequent.
 * Postkarten: Vorgedruckte Angaben wie „Carte postale“ etc. werden nicht wiedergegeben. Ebenso entfallen Angaben zum Hersteller der Karte (Druckerei etc.). Werbemarken werden in der Textkritik beschrieben, nicht zitiert, Neben- oder Reklamestempel nur im Einzelfall erwähnt.
 
 ### Brieftitel
