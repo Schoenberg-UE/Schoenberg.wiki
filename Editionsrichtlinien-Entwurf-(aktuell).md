@@ -73,7 +73,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * Austriazismen (z.B. "einem" statt "einen", "ihm" statt "ihn")
 * falsche Groß/Kleinschreibung am Wortbeginn (und in Telegrammen). (Großbuchstaben in der Wortmitte in Typoskripten bspw. sind eindeutige Fehler und können korrigiert werden)
 * autographe Korrekturen fehlender Satzzeichen/Zeichenabstände
-* falsche Sachinformationen (z.B. falsche Opuszahlen oder Hausnummern)
+* falsche Sachinformationen (z.B. falsche Opuszahlen, Hausnummern, Datumsangaben etc.) werden mit dem autographen Fehler übernommen, aber inhaltlich "richtig" ausgezeichnet: `<date when="1923-01-01">1.IX.23</date>`
 
 
 ### Textverlust
