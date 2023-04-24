@@ -141,7 +141,6 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * Bei Telegrammen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene (und dann vom Sender archivierte) Schriftstück gilt als Entwurf. Mir ist noch unklar, wie es sich mit den bei der UE archivierten Telegrammen verhält: sind sie Entwürfe (= vom Postbeamten gelesen, telegrafiert und zurückgegeben) oder Kopien (= im Haus verblieben für die Archivierung)? --> BEIDES <term>Entwurf</term><term>Kopie</term>
 * Der Entwurf wird analog zu einem Briefentwurf behandelt: vollständige Transkription inkl. Paratext
 * Beim Original wird nur die eigentliche Nachricht transkribiert (also alle Worte, die laut Wortzahl vom Sender aufgegeben wurden), sowie evtl. Hinzufügungen des Empfängers. Telegramm Paratext wird ignoriert.
-* SOLVED: Absprache mit Therese: in dem seltenen Fall, dass mehrere Quellen desselben Telegrammes vorliegen (z.B. 2806, 21226), wird im Einzelfall entschieden, ob der Entwurf (nach Autorhand) oder das "Original" (Hand einer PostbeamtIn) transkribiert wird. Beide Dokumente werden im selben XML wiedergegeben und beide Scans in der webansicht.
 * Sonderzeichen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Telegrammadressen ("Musikedition Wien" --> anapher UE) sowohl des Senders als auch des Empfängers werden als address (inkl. addrlines) aufgefasst
 
@@ -156,6 +155,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * datelines können prinzipiell mehrzeilig sein (dann enthalten sie lb elemente), anstatt mehrere dateline elemente zu benutzen.
 * eine Kritzelei auf dem Brief: `<figure><desc>Bleistiftzeichnung von unbekannter Hand</desc></figure>` (20254)
 * geschweifte Klammern werden IGNORIERT
+* Generell gilt: wir geben wenn möglich Originalen den Vorzug gegenüber Kopien und Entwürfen. Gelegentlich weichen die verschiedenen Versionen ein und desselben Briefes/Dokumentes so voneinander ab, dass es sich lohnt mehrere Versionen wiederzugeben (z.B. 2806, 6553). In diesem Fall werden die Versionen als getrennte xml-Dateien (und in getrennten Ordnern) abgelegt, der Zusammenhang soll in den "Anmerkungen zum Brief" erläutert werden.
 
 
 # KODIERUNG
