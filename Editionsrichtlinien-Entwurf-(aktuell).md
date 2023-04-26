@@ -503,9 +503,10 @@ Kommentare:
 2)	Die Quellenangabe ist Ergänzung zu einem ausführlicheren Kommentar, deshalb steht sie in Klammern.
 
 Kommentare die ein Konzertprogramm enthalten (Radiosendung, Plattenaufnahme, Konzert)
-Erste Zeile: Datum, Ort, Veranstalter, Titel, Plattennummer, Radiosender nach Bedarf
+Erste Zeile: Datum, Stadt, genauer Ort, Veranstalter, Titel, Plattennummer, Radiosender nach Bedarf
 Zweite Zeile: Komponist, Werk
-Dritte Zeile: Ausführende (Quelle der angegebenen Daten). [die Quelle ist ENTWEDER ein Zotero-Eintrag ODER ein Link in die ASC DB. In letzterem Fall wird ein „Kurzname“ vergeben (nach dem Motto: „Portrait von“/“Programm“/“Aufnahme“)]
+Dritte Zeile: Ausführende (Quelle der angegebenen Daten).
+Vierte Zeile: Quelle [die Quelle ist ENTWEDER ein Zotero-Eintrag ODER ein Link in die ASC DB. In letzterem Fall wird ein „Kurzname“ vergeben (nach dem Motto: „Portrait von“/“Programm“/“Aufnahme“)]
 
 
 
@@ -549,9 +550,9 @@ Radiosendung:
 * Frage: wenn es für einen Sachverhalt (wie z. B. ein Konzert) mehrere Quellen gibt, sollen immer ALLE wiedergegeben werden oder können wir nach einer Regel priorisieren?
 
 
-Programmzettel verlinken `(<ref
+Programmzettel verlinken `Programm, 25. Jänner 1905 (<ref
                                     target="http://archive.schoenberg.at/resources/pages/view.php?search=pelleas&amp;k=&amp;modal=&amp;display=thumbs&amp;order_by=relevance&amp;offset=0&amp;per_page=48&amp;archive=&amp;sort=DESC&amp;restypes=1%2C2%2C5%2C6%2C7%2C8%2C9%2C12&amp;recentdaylimit=&amp;foredit=&amp;noreload=true&amp;access=&amp;ref=4893"
-                                    >Programm 25. Jänner 1905, ASCI 4893</ref>)`; Ankündigungen/Nachberichte in Zeitschriften in Zotero aufnehmen.
+                                    >ASCI 4893</ref>)`; Ankündigungen/Nachberichte in Zeitschriften in Zotero aufnehmen.
 
 
 Bei Wiederholungen des Konzerts Programm nur einmal angeben mit allen Daten in der ersten Zeile ("6. Oktober 1932, 7. Oktober 1932")
@@ -579,7 +580,7 @@ Arnold Schönberg, Pelleas und Melisande op. 5 [wenn nicht aus Kontext zu erschl
 Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18/2, Quelle C).
 `
 * Fotos:
-`<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>Portrait, aufgenommen von Man Ray 1927, ASCI 2862</ref>.`
+`Portrait, aufgenommen von Man Ray 1927 (<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>ASCI 2862</ref>).`
 
 * Im Falle von Büchern, die in Schönbergs Bibliothek zu finden sind, soll darauf auch im Kommentar hingewiesen werden: z.B. "Loewe 1926, BOOK L32" in ASCC 20229.
 
@@ -604,8 +605,8 @@ Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27
 
 
 Bsp:
-` <ref @target="[link]">Arnold Schönberg an Ferruccio Busoni, 1. April 1920 ASCC 1234</ref>; <ref @target="[link]">Busoni-Kurztitel</ref>, D0100002`
---> ASC pflegt BUsoni Briefe in ASC DB ein, dann müssen wir nur auf die DB verweisen.
+` <ref busoni digital>Arnold Schönberg an Ferruccio Busoni, 1. April 1920</ref> (<ref ASC>ASCC 1234</ref>)`
+--> ASC pflegt Busoni Briefe in ASC DB ein, dann müssen wir nur auf die DB verweisen.
 
 
 ### Sprache/Formulierungen
