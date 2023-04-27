@@ -500,7 +500,7 @@ Wenn ein externes (= nicht ASC) Dokument verlinkt wird, liegt das <ref> ebenfall
 * Umschreibungen für Zeiträume, die nicht auf einen Tag, Monat oder ein Jahr Bezug nehmen ("Anfang 1930", "2. Quartal", "20er Jahre") werden nicht genau wiedergegeben, sondern jeweils nur die ausgeschriebene Jahreszahl
 * Erschließung von Zeiträumen/Daten durch Briefe oder andere Quellen:
 "Also Sie sind wieder in Wien" -->
-"Plan Rückkehr nach Wien: 23. Juni 1903 (ASCC 18666); erster Brief aus Wien: 15. September 1903 (ASCC 6610)."
+"Plan Rückkehr nach Wien: Alexander Zemlinsky an Arnold Schönberg, 23. Juni 1903 (<ref>ASCC 18666</ref>); erster Brief aus Wien: Arnold Schönberg an Heinrich Schenker, 15. September 1903 (<ref>ASCC 6610</ref>)."
 
 Kommentare:
 1)	Die Quellenangabe ist der einzige Inhalt des Kommentars, deshalb steht sie nicht in Klammern.
@@ -546,6 +546,10 @@ Radiosendung:
 <p>Arnold Schönberg, Verklärte Nacht op. 4 (Bearbeitung für Streichorchester)</p> [...]
 <p>Anna Maria Topitz, Gesang [...] [zotero: Radio Wien 1930].<p/>
 
+Varianten:
+
+noch nicht gesicherte Planung: "Realisiert: 25. Jänner 1920 [Konzertprogramm]"
+indirekte Nennung (z.B. "das sind ja glänzende Kritiken"): "Max Marschalk bezieht sich auf 25. Jänner 1920 [Konzertprogramm]"
 
 ```
 * Bei Werkangaben werden KomponistIn und Werk BEIDE im Werkelement zusammengefasst, nicht getrennt ausgezeichnet:
