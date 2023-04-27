@@ -555,7 +555,7 @@ indirekte Nennung (z.B. "das sind ja glänzende Kritiken"): "Max Marschalk bezie
 * Bei Werkangaben werden KomponistIn und Werk BEIDE im Werkelement zusammengefasst, nicht getrennt ausgezeichnet:
 `<bibl sameAs="werke.5">Arnold Schönberg, Pelleas und Melisande op. 5</bibl>`
 
-* Frage: wenn es für einen Sachverhalt (wie z. B. ein Konzert) mehrere Quellen gibt, sollen immer ALLE wiedergegeben werden oder können wir nach einer Regel priorisieren?
+* Frage: wenn es für einen Sachverhalt (wie z. B. ein Konzert) mehrere Quellen gibt, sollen immer ALLE wiedergegeben werden oder können wir nach einer Regel priorisieren? --> i.d.R. reicht eine Quelle, bevorzugt solche die im Nachlass liegen.
 
 
 Programmzettel verlinken `Programm, 25. Jänner 1905 (<ref
@@ -571,6 +571,13 @@ wir hatten mal den Fall dass hinter den Interpreten noch das jeweils gemeinte we
 
 Bsp:
 Arnold Schönberg, Pelleas und Melisande op. 5 [wenn nicht aus Kontext zu erschliessen], Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Restauflage: 4. Oktober 1910.
+
+"Nachgewiesene Quellen:
+[Partiturreinschrift, autograph (GA B 10, Quelle C)](http://archive.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=571&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke)
+[Partiturabschrift, möglicherweise autograph; zugleich Autographiervorlage für den Erstdruck, verschollen (GA B 10, Quelle G*)](http://archive.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=575&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke).
+Weitere Quellen:
+Partiturabschrift (nicht in GA, unsicher)
+Partiturabschrift (nicht in GA, unsicher)"
 
 `<seg type="comment">
     <orig>Partitur</orig>
@@ -590,12 +597,12 @@ Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27
 * Fotos:
 `Portrait, aufgenommen von Man Ray 1927 (<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>ASCI 2862</ref>).`
 
-* Im Falle von Büchern, die in Schönbergs Bibliothek zu finden sind, soll darauf auch im Kommentar hingewiesen werden: z.B. "Loewe 1926, BOOK L32" in ASCC 20229.
+* Im Falle von Büchern, die in Schönbergs Bibliothek zu finden sind, soll darauf auch im Kommentar hingewiesen werden: z.B. "Loewe 1926, BOOK L32." in ASCC 20229.
 
 
 
 * Notenausgaben von Fremdwerken werden weder im Werkregister, noch im Zotero erfasst. Nur falls es sich um ein konkretes Exemplar aus der Schönberg Nachlassbibliothek handelt, geben wir die ASC ID im Kommentar an:
-`Alban Berg, Symphonische Stücke aus der Oper Lulu: nach den Tragödien "Erdgeist" und "Büchse der Pandora" von Frank Wedekind, PM/lg 2` (vgl. 20242, 2543)
+`Alban Berg, Symphonische Stücke aus der Oper Lulu: nach den Tragödien "Erdgeist" und "Büchse der Pandora" von Frank Wedekind, PM/lg 2.` (vgl. 20242, 2543)
 
 * Angaben zum Erscheinungsdatum NUR wenn unmittelbar relevant.
 
@@ -614,7 +621,7 @@ Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27
 
 Bsp:
 ` <ref busoni digital>Arnold Schönberg an Ferruccio Busoni, 1. April 1920</ref> (<ref ASC>ASCC 1234</ref>)`
---> ASC pflegt Busoni Briefe in ASC DB ein, dann müssen wir nur auf die DB verweisen.
+--> (ASC pflegt irgendwann Busoni Briefe in ASC DB ein, dann müssen wir nur auf die DB verweisen, bis dahin so wie hier angegeben.)
 
 
 ### Sprache/Formulierungen
