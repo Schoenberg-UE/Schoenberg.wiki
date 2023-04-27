@@ -478,7 +478,7 @@ außerdem wird eingeteilt in Original (default ohne Auszeichnung) Kopie, Entwurf
                             Kompositionslehre&#8220; vgl. Karl von Wiener an Arnold Schönberg, 10. September 1910 (<ref
                                 target="http://archive.schoenberg.at/letters/letters.php?id_letters=20933&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19"
                                 >ASCC 20933</ref>); Sendung der nicht erhaltenen Liste Schönbergs
-                            ca. 20. Februar 1911; vgl. <ref ASUE>Arnold Schönberg an Universal-Edition, Datum</ref>; Nachfrage des Erhalts 21. Februar 1911; vgl. <ref ASUE>Arnold Schönberg an Universal-Edition, Datum</ref>.</note></seg>`
+                            ca. 20. Februar 1911, vgl. <ref ASUE>Arnold Schönberg an Universal-Edition, Datum</ref>; Nachfrage des Erhalts 21. Februar 1911, vgl. <ref ASUE>Arnold Schönberg an Universal-Edition, Datum</ref>.</note></seg>`
 
 * MERKE:
 
