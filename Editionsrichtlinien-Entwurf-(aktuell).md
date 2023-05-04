@@ -138,6 +138,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 
 ### Telegramme
 
+* TO DO: den closer in telegrammen spezifischer bzw. zumindest einheitlich auszeichnen: idR enthält er ein address-Element, das auch als solches ausgezeichnet werden sollte.
 * Bei Telegrammen wird das empfangene Schriftstück NACH telegrafierung als Original aufgefasst, das vom Sender beim Postamt abgegebene (und dann vom Sender archivierte) Schriftstück gilt als Entwurf. Mir ist noch unklar, wie es sich mit den bei der UE archivierten Telegrammen verhält: sind sie Entwürfe (= vom Postbeamten gelesen, telegrafiert und zurückgegeben) oder Kopien (= im Haus verblieben für die Archivierung)? --> BEIDES <term>Entwurf</term><term>Kopie</term>
 * Der Entwurf wird analog zu einem Briefentwurf behandelt: vollständige Transkription inkl. Paratext
 * Beim Original wird nur die eigentliche Nachricht transkribiert (also alle Worte, die laut Wortzahl vom Sender aufgegeben wurden), sowie evtl. Hinzufügungen des Empfängers. Telegramm Paratext wird ignoriert.
