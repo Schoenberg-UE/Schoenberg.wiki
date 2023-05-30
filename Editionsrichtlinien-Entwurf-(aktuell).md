@@ -144,6 +144,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * Beim Original wird nur die eigentliche Nachricht transkribiert (also alle Worte, die laut Wortzahl vom Sender aufgegeben wurden), sowie evtl. Hinzufügungen des Empfängers. Telegramm Paratext wird ignoriert.
 * Sonderzeichen "+", "=" sind Satzzeichenäquivalente und werden transkribiert
 * Telegrammadressen ("Musikedition Wien" --> anapher UE) sowohl des Senders als auch des Empfängers werden als address (inkl. addrlines) aufgefasst
+* Einige gängige Abkürzungen, vgl. ID 17727: DL (Day Letter), NL (Night Letter), LC (Deferred Cable), NLT (Cable Night Letter)
 
 
 
