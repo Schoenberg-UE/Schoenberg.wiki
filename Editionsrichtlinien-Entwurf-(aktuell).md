@@ -655,3 +655,7 @@ Bsp:
 # REGISTER
 
 * gemäß der Praxis in den anderen BWS Bänden beginnen die bio-Texte im Personenregister mit dem Namen der Person (vgl: "Herzka, Emil --> war 1893..."); d.h. der erste Satz ist quasi unvollständig
+
+# Vermischtes
+
+* die seltene Abkürzung "pto." steht vermutlich für "praeterito", also "im Vergangenen". Belegt ist dieser Ausdruck zwar nur im Zusammenhang mit Jahren (" p. a." für praeterito anno), aber sehr wahrscheinlich funktioniert das für Monate analog.
