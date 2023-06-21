@@ -207,8 +207,8 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * Tilgung durch Radieren: `<del rendition="#erased">` _[ediarum.Base]_ GIBT ES NICHT MEHR
 * "Tilgung" durch Verschiebung an eine andere Position im Satz_ `<del rendition="#x">` --> gestrichen, stattdessen wird der ganze Zusammenhang mit der "überschreibung des ursprünglichen textes"-funktion ausgezeichnet, das macht die webansicht übersichtlicher.
 * Alle graphischen Auszeichnungen sollten auch mit `@hand` ausgezeichnet werden können. (= das geschieht nur dann, wenn der betreffende Textteil EINDEUTIG nicht von Autorhand stammt)
-* Abstreichungen längerer Textpassagen (im Sinne von "erledigt") werden mit `<metamark function="done" hand="#XXX" spanTo="xyz"> <anchor type="done" xmi:id="xyz">` ausgezeichnet _[ediarum.Base]_ (Sonderfunktionen/Textpassage erledigt)
-* Abstreichungen/Abhakungen einzelner Wörter/Punkte etc. mittels `<metamark function="done" hand="#XXX">&#10003;</metamark>` _[ediarum.Base]_
+* Abstreichungen längerer Textpassagen (im Sinne von "erledigt") werden mit `<metamark function="done" hand="#XXX" spanTo="xyz"> <anchor type="done" xmi:id="xyz">` ausgezeichnet _[ediarum.Base]_ (Sonderfunktionen/Textpassage erledigt (Streichung) --> markierter Textinhalt
+* Abhakungen (Haken links &#9123;, Haken rechts &#9126;, normales Hackerl &#10003;) mittels `<metamark function="done" hand="#XXX">&#10003;</metamark>` _[ediarum.Base]_ --> an fixer Cursorposition
 
 ```
 <subst>
