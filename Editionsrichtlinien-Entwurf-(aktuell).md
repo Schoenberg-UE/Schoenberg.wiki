@@ -232,6 +232,7 @@ _[ediarum.Base]_
 ### Lesbarkeit
 
 * `<unclear reason="illegible" cert="high|medium|low|unkown">` _[ediarum.Base]_
+--> auch ein stamp kann unclear sein! vgl. ID 366
 
 ### Korrektur durch den Herausgeber
 
