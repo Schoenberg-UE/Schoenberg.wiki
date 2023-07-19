@@ -662,3 +662,7 @@ Bsp:
 # Vermischtes
 
 * die seltene Abkürzung "pto." steht vermutlich für "praeterito", also "im Vergangenen". Belegt ist dieser Ausdruck zwar nur im Zusammenhang mit Jahren (" p. a." für praeterito anno), aber sehr wahrscheinlich funktioniert das für Monate analog.
+
+# Lesefassung
+
+* Randanstreichung wird unterstreichung
