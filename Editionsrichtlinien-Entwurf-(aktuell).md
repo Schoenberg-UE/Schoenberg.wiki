@@ -334,8 +334,8 @@ chars, words, lines, pages
 ### Abkürzungen
 
 Liste: 
-ASCC ASC Briefdatenbank
-ASCI ASC Bilddatenbank
+* ASCC ASC Briefdatenbank
+* ASCI ASC Bilddatenbank
 
 Auflösung:
 
