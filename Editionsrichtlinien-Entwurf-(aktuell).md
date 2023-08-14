@@ -333,6 +333,10 @@ chars, words, lines, pages
 
 ### Abkürzungen
 
+Liste: 
+ASCC ASC Briefdatenbank
+ASCI ASC Bilddatenbank
+
 Auflösung:
 
 `<choice>`
