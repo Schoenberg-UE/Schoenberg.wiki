@@ -624,6 +624,14 @@ Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27
 * Quellenangaben enthalten den Kurztitel inklusive Zoterolink, und eine Seitenangabe sofern es sich nicht um Zeitungsartikel handelt (deren Seitenangabe bereits im zotero gelistet ist)
 
 
+### Briefe
+
+* Briefbeilagen kommen als XML in den Sekundärkorpus
+* erwähnte verschollene Briefbeilagen, kriegen den Kommentar "Nicht nachweisbar" "ich erhielt beiliegenden Brief"
+* erwähnte Briefquellen, die keine Beilagen sind, werden verlinkt/kommentiert "ich erhielt ein Schreiben von Herrn X (link)"
+* erwähnte verschollene Briefquellen, die keine Beilagen sind, kriegen keinen Kommentar "ich erhielt ein Schreiben von Herrn X"
+* Quellen, deren Existenz nicht gesichert ist, kriegen keinen Kommentar "an Fried zu schreiben kann nicht schaden"
+
 
 ### Externe Briefe
 
