@@ -590,10 +590,9 @@ Partiturabschrift (nicht in GA, unsicher)"
 
 `<seg type="comment">
     <orig>Partitur</orig>
-    <note xml:id="nnly_qsv_3tb">
+    <note xml:id="nnly_qsv_3tb">Erstdruck der Partitur, 1. Ausgabe (
         <ref target="http://archive.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=1150&amp;werke_id=404&amp;id_gatt=&amp;id_untergatt=&amp;herkunft=allewerke">
-            Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea)
-        </ref>. Erscheinungsdatum Restauflage: 4. Oktober 1910 (Buchon 2015, S. ##).
+            GA B 20, Quelle Ea</ref>). Erscheinungsdatum Restauflage: 4. Oktober 1910 (Buchon 2015, S. ##).
     </note>
 </seg>
 `
