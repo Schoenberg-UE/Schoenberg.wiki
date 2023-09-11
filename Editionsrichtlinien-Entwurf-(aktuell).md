@@ -582,8 +582,8 @@ Bsp:
 Arnold Schönberg, Pelleas und Melisande op. 5 [wenn nicht aus Kontext zu erschliessen], Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Restauflage: 4. Oktober 1910.
 
 "Nachgewiesene Quellen:
-Partiturreinschrift, autograph ([GA B 10, Quelle C])(http://archive.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=571&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke)
-Partiturabschrift, möglicherweise autograph; zugleich Autographiervorlage für den Erstdruck, verschollen ([GA B 10, Quelle G*])(http://archive.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=575&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke).
+Partiturreinschrift, autograph [GA B 10, Quelle C](https://archive2.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=571&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke)
+Partiturabschrift, möglicherweise autograph; zugleich Autographiervorlage für den Erstdruck, verschollen [GA B 10, Quelle G*](https://archive2.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=575&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke).
 Weitere Quellen:
 Partiturabschrift (nicht in GA, unsicher)
 Partiturabschrift (nicht in GA, unsicher)"
