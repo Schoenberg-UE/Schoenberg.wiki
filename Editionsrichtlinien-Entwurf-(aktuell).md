@@ -604,7 +604,7 @@ Partiturabschrift (nicht in GA, unsicher)"
 Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18/2, Quelle C).
 `
 * Fotos:
-`Portrait, aufgenommen von Man Ray 1927 (<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>ASCI 2862</ref>).`
+`Portrait, aufgenommen von Man Ray, 1927 (<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>ASCI 2862</ref>).`
 
 * Im Falle von Büchern, die in Schönbergs Bibliothek zu finden sind, soll darauf auch im Kommentar hingewiesen werden: z.B. "Loewe 1926, BOOK L32." in ASCC 20229.
 
