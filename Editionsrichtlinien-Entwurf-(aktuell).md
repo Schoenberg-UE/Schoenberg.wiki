@@ -526,7 +526,7 @@ Vierte Zeile: Quelle [die Quelle ist ENTWEDER ein Zotero-Eintrag ODER ein Link i
 
 ### Konzerte/Veranstaltungen
 
-* Das vollständige Programm (inkl. etwaiger außermusikalischer Beiträge wie Lyrik oder Fachvorträge) soll dann wiedergegeben werden, wenn Schönberg aufgeführt wurde und/oder das Konzertprogramm im Brief diskutiert wird. Ansonsten reicht die Angabe von Ort/Datum/Veranstalter etc.; (?) = unsichere Angabe. Schreibweise von Namen und Werken folgt in der Schreibung 1. dem Register, wenn nicht im Register dann 2. GND/VIAF, wenn dort auch nicht vorhanden dann 3. dem Programm.
+* Das vollständige Programm (inkl. etwaiger außermusikalischer Beiträge wie Lyrik oder Fachvorträge) soll dann wiedergegeben werden, wenn Schönberg aufgeführt wurde und/oder das Konzertprogramm im Brief diskutiert wird. Ansonsten reicht die Angabe von Ort/Datum/Veranstalter etc.; (?) = unsichere Angabe. Schreibweise von Namen und Werken folgt in der Schreibung 1. dem Register, wenn nicht im Register dann 2. GND/VIAF (Personen) MGG (Werke), wenn dort auch nicht vorhanden dann 3. dem Programm.
 
 Bsp:
 ```
