@@ -503,6 +503,7 @@ Wenn ein externes (= nicht ASC) Dokument verlinkt wird, liegt das <ref> ebenfall
 # KOMMENTAR
 
 * Personen, Werke, Orte und Organisationen im Kommentar und im Register werden (nach aktuellem Stand) nicht ausgezeichnet, wenn sie keinen Registereintrag haben.
+* Publikationen, von denen ein Exemplar im Nachlass liegt und auf dieses verwiesen werden kann, werden NICHT in der zotero-Bibliographie erfasst. Dort werden also nur solche Publikationen verzeichnet, die NICHT im Nachlass liegen.
 
 ### Datumsangaben
 
