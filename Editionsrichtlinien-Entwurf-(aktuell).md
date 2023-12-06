@@ -623,6 +623,7 @@ Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27
 <p>[Aufführende] (<ref target="xyxyxyy">Aufnahme ASCID (?) 1763</ref>).</p>`
 
 * Quellenangaben enthalten den Kurztitel inklusive Zoterolink, und eine Seitenangabe sofern es sich nicht um Zeitungsartikel handelt (deren Seitenangabe bereits im zotero gelistet ist)
+* Zeitungsartikel, die keinen Zoteroeintrag haben (weil sie im Nachlass liegen), werden entsprechend dem Schema "Zeitungsname, Datum" benannt (es sei denn, sie werden bündelweise angesprochen: "Rezensionen aus dem Schönberg-Nachlass" (mit link zur Bib-Datenbank) o.ä.).
 
 
 ### Briefe
