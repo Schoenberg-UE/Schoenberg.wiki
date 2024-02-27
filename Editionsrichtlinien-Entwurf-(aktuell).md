@@ -329,7 +329,8 @@ Abtrennung im Wort mit Abtrennungszeichen beim Seitenumbruch: `<g ref="typoHyphe
 
 chars, words, lines, pages
 * Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>` _[ediarum.Base]_
-* Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>` _[ediarum.Base]_
+* Durchstreichung, Text darunter unleserlich: `<del rendition="#s"><gap reason="illegible" quantity="2" unit="chars"/></del>` _[ediarum.Base]_
+* Durchstreichung, Text darunter unklar: `<del rendition="#s"><unclear reason="illegible">`
 * !`<gap>` wird nur verwendet, wenn es absolut keine Anhaltspunkte für `<supplied>` gibt!
 
 ### Abkürzungen
