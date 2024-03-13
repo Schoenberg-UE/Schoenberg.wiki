@@ -279,7 +279,7 @@ Bei Ansichtskarten wird die Bildunterschrift transkribiert
 
 **Hervorhebungen**
 
-Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` sowie über dem Wort (bei Jahreszahlen) <hi rendition="#o"> codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Teilweise unterstrichene Wörter werden in der Transkription als vollständig unterstrichen aufgefasst, es sei denn es ist ein inhaltlicher Sinn der partiellen Unterstreichung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen wiedergegeben. Unterstreichungen von Unterschriften werden nicht codiert.
+Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` sowie über dem Wort (bei Jahreszahlen) <hi rendition="#o"> codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Teilweise unterstrichene bzw. gesperrte Wörter werden in der Transkription als vollständig unterstrichen bzw. gesperrt aufgefasst, es sei denn es ist ein inhaltlicher Sinn der partiellen Hervorhebung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen wiedergegeben. Unterstreichungen von Unterschriften werden nicht codiert.
 
 Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:
 
