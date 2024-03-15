@@ -630,11 +630,14 @@ Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27
 
 ### Briefe
 
-* Briefbeilagen kommen als XML in den Sekundärkorpus
+* Briefbeilagen kommen als XML in den Sekundärkorpus, sofern sie in der ASC briefdatenbank mit URN ansteuerbar sind.
 * erwähnte verschollene Briefbeilagen, kriegen den Kommentar "Nicht nachweisbar" "ich erhielt beiliegenden Brief"
 * erwähnte Briefquellen, die keine Beilagen sind, werden verlinkt/kommentiert "ich erhielt ein Schreiben von Herrn X (link)"
 * erwähnte verschollene Briefquellen, die keine Beilagen sind, kriegen keinen Kommentar "ich erhielt ein Schreiben von Herrn X"
 * Quellen, deren Existenz nicht gesichert ist, kriegen keinen Kommentar "an Fried zu schreiben kann nicht schaden"
+* Quellen, die zwar Beilagen aber nicht in der ASC Briefdatenbank sind, sind keine Sekundärkorpusdokumente, haben kein XML und können nicht direkt eingebunden werden, sondern nur kommentarmässig verlinkt.
+* als "Anmerkung zum Brief" wird mit "Beilage: XXX" auf Sekundärdokumente verwiesen und mit "Beilage zu XXX" umgekehrt.
+* Ob nicht-Brief-Beilagen auch in dieser Form in den Metadaten erläutert werden oder nur direkt aus dem Text verlinkt, ist noch unklar.
 
 
 ### Externe Briefe
