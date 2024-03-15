@@ -19,8 +19,8 @@ Buch [Zemlinsky 1995](https://www.zotero.org/groups/4528359/schoenberg-ue/items/
 
 ### Leerzeichen
 
-* „!“ erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“)
-* Genauso wie alle anderen Satzzeichen (auch Binde-Strich. Aber: Gedanken - Strich)
+* Satzzeichen erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“), inkl. Binde-Strich und Bis-Strich (z. B. "20–30" anstatt "20 – 30")
+* Gedankenstriche erscheinen normiert mit umschließenden Leerzeichen
 * Datumsangaben werden originalgetreu wiedergegeben, unklare Leerzeichen werden zu "12.5.1913" standardisiert (bei anderen Schreibweisen immer Original)
 * gängige alltagssprachliche Abkürzungen standardisiert "P. T.", "d. h.", "P. S.". Das gilt auch für Unterschriften/Kürzel: "Dr. K."
 * Abkürzungen für Institutionen/Eigennamen/Länder o.ä. werden quellengetreu transkribiert, jeweils mit oder ohne Leerzeichen (U.S.A. oder U. S. A.; G.D.T. oder G. D. T.)
