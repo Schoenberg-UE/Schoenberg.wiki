@@ -22,6 +22,7 @@ Buch [Zemlinsky 1995](https://www.zotero.org/groups/4528359/schoenberg-ue/items/
 * Satzzeichen erscheinen normiert ohne Abstand (z. B. „Verehrter Herr Schönberg!“), inkl. Binde-Strich und Bis-Strich (z. B. "20–30" anstatt "20 – 30")
 * Gedankenstriche erscheinen normiert mit umschließenden Leerzeichen
 * Datumsangaben werden originalgetreu wiedergegeben, unklare Leerzeichen werden zu "12.5.1913" standardisiert (bei anderen Schreibweisen immer Original)
+* Wenn "römische" Ziffern anstelle der entsprechenden arabischen benutzt werden (wie in letter.12411: "I3. Aug"), dann wird das stillschweigend in eine arabische Ziffer umgewandelt: "13. Aug". Tatsächliche römische Zahlen ("13.VIII.") bleiben stehen wie im Original.
 * gängige alltagssprachliche Abkürzungen standardisiert "P. T.", "d. h.", "P. S.". Das gilt auch für Unterschriften/Kürzel: "Dr. K."
 * Abkürzungen für Institutionen/Eigennamen/Länder o.ä. werden quellengetreu transkribiert, jeweils mit oder ohne Leerzeichen (U.S.A. oder U. S. A.; G.D.T. oder G. D. T.)
 * Abkürzungen ohne Punkt (PT, UE, USA) werden quellengetreu übernommen.
