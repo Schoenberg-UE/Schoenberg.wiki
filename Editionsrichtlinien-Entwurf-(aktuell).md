@@ -175,7 +175,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * Ortsname: `<placeName key="place.1.1">Wien</placeName>` [ediarum.Base]     
 * Werktitel: `<bibl sameAs="werke.31">Komm, Gott, Schöpfer, Heiliger Geist</bibl>` [ediarum.Base], bei umgangssprachlichen Werktiteleien "Dmoll Quartett", "Fismoll Quartett op. 10" umfasst das Element den gesamten, das Werk bezeichnenden Ausdruck
 * es soll vermieden werden, dass ein Registertag innerhalb eines zusammengeschriebenen Wortes endet, in solchen Fällen umfasst der tag das gesamte Wort. (das gilt nicht für Bindestrich-Konstruktionen)
-* Bei bearbeiteten Werken wird der eigentliche Titel getaggt, aber nicht die Fassungsbezeichnung (also: `<bibl sameAs="werke.16">Gurrelieder</bibl> Klavierauszug`). Es wird also in diesem Fall nur die Bearbeitung verlinkt, nicht die "Original" Version. (ein gutes Beispiel zum differenzieren ist 2254)
+* Bei bearbeiteten Werken wird der eigentliche Titel getaggt, aber nicht die Fassungsbezeichnung (also: `<bibl sameAs="werke.17">Gurrelieder</bibl> Klavierauszug`). Es wird also in diesem Fall nur die Bearbeitung verlinkt, nicht die "Original" Version. (ein gutes Beispiel zum differenzieren ist 2254)
 * Sachbegriffe:
 * Wenn nicht der Name selbst im Text auftaucht, sondern ein Platzhalter ("Herr Direktor", "der Verlag") wird auf den betreffenden Registereintrag
 über die "Anapher"-Funktion von Ediarum verwiesen `<rs @type="person" key="p_1538">` --> NUR das Hauptwort wird indexiert (meine **Frau**)
