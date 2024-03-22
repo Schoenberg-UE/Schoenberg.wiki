@@ -113,6 +113,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 
 * Erschlossene Briefdaten/Orte bekommen einen Kommentar in `<correspDesc><note>"Datum laut Poststempel/Eingangsstempel"/"Datum erschlossen aus Arnold Schönberg an XY, 12. Juni 1910</note>`.
 * Wenn kein Datum ermittelbar, steht im Brieftitel: „ohne Datum“.
+* notBefore und notAfter sind auch "alleine", d.h. unabhängig voneinander erlaubt. Im Titel heisst das dann: "X an Y, nach 3. Jänner 1911" oder "X an Y, vor 26. März 1925"
 * auch verschollene Briefdaten können erschlossen werden (Bsp. letter.lost_1924-01-30)
 
 
