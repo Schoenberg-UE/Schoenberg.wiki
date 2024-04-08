@@ -60,7 +60,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * alle vom Autor nicht korrigierten Fehler (mit `<choice><sic/><corr/>`), sofern den HerausgeberInnen nicht IRGENDEIN Grund einfällt, warum es so gemeint sein könnte
 * das gilt auch für falsche Satzzeichen (d.h. falsche Satzzeichen werden korrigiert oder ggf. gelöscht ":!", aber:
 * fehlende Satzzeichen werden nur dann ergänzt, wenn der Fehler sinnentstellend ist (mit `<supplied>` ) [vgl. ID 21772-2: "gebunden, werden dass"]
---> aber fehlende Klammern werden schon ergänzt, vgl. letter.114?
+--> aber fehlende Klammern werden schon ergänzt, vgl. letter.114? ja mit augenmaß, vgl. letter.7064
 3. Stillschweigend korrigiert/aufgelöst (ohne "sic") werden:
 * fehlende Leerzeichen
 * fehlende öäü Striche
