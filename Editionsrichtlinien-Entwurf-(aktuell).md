@@ -658,7 +658,7 @@ Bsp:
 * Monate und Jahreszahlen werden im Kommentar immer vollständig ausgeschrieben, z. B. 
 „3. April 1911“ statt 3.4.11, auch „1914–1924“ statt „1914-24“.
 * Seitenzahlen: S. 241–244 [nicht 241–44].
-* Kommentare enden stets mit Punkt.
+* Kommentare enden stets mit Punkt. ACHTUNG; 18.4.2024 der letzte Punkt im Kommentar wird jetzt per script eingefügt, d.h. im XML muss er nicht mehr gesetzt werden.
 * Formulierungsvorschläge: "Nicht ermittelt." (Events, wenn unsicher); "Nicht nachweisbar" (Events, Quellen/Dokumente wenn nicht existent); "Nicht identifiziert." (Personen); "unsicher" (Identität zweier Quellen); "nicht in GA"
 * "Arnold Schönberg bezieht sich auf die <bibl>Harmonielehre</bibl>."
 * Bei unsicheren Zuschreibungen formuliert Weber im Zemlinsky BW: "Vielleicht Edward Falk, ein Quartettgenosse Schönbergs."
