@@ -70,7 +70,7 @@ Gelegentlich wird der lange Strich in getippten Dokumenten durch zwei oder mehr 
 * bei unsicherer Lesart wird im Zweifelsfall für die moderne Rechtschreibung bzw. Autorgewohnheit entschieden ("ss" vs "ß", Groß- vs Kleinschreibung)
 4. Unkommentiert übernommen werden:
 * alte Rechtschreibungen, falsche Orts- und Personennamen, falsch geschriebene Fremdwörter
-* idiomatische Fehler/Varianten (Bsp: "Synphonie")
+* idiomatische Fehler/Varianten (Bsp: "Synphonie", "gezalt")
 * falsche Satzzeichen
 * Grammatikfehler
 * Austriazismen (z.B. "einem" statt "einen", "ihm" statt "ihn")
