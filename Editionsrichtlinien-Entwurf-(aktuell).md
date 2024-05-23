@@ -412,9 +412,9 @@ anschließt,   den   `<closer>`   mit   dem   Attribut   `@rendition   =   „#i
 
 ### mehrere Schreibakte, mehrere AutorInnen
 * in der `<div type="letter">` werden weitere div-Elemente eingefügt: `<div type="writingSession" n="1">`, `<div type="writingSession" n="2">` etc. (Bsp. ID 6564)
-* Falls sich einzelne Briefteile klar den verschiedenen Schreiberhänden zuordnen lassen, wird der Brief aufgeteilt
-`<div @hand="p_1234">`
-* gelegentlich gibt es am Ende eines Briefes handschriftliche Grüße von fremder Hand, diese werden als notes ausgezeichnet und ggf. mit signed/salute etc. versehen.
+* Falls sich einzelne Briefteile klar den verschiedenen Schreiberhänden zuordnen lassen, wird das im @hand attribut festgehalten: "#pers.xxxx" steht für eine genau bestimmte Person, "#author" kann im Falle der UE eine/n unbestimmte/n mitarbeiterIn meinen.
+* wenn alle Briefteile dem Briefautor zugeordnet werden können, braucht kein @hand Attribut zu stehen.
+* gelegentlich gibt es am Ende eines Briefes handschriftliche Grüße von fremder Hand, auch diese werden als writingsessions ausgezeichnet und ggf. mit signed/salute etc. versehen.
 
 
 ### Header
