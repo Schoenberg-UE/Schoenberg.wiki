@@ -386,7 +386,7 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 * `<stamp sameAs="stamp.1">` für Adressstempel und Briefköpfe gemäß Stempelregister
 * Autorergänzungen innerhalb eines `<stamp>` = `<seg hand="#author">`
 * stamp und dateline/address schliessen einander aus. wenn wie bei stamp.49 u.a. ein vorgedrucktes "Wien" auf der rechten Seite steht, dann wird das dort jeweils eingetragene Datum als seg @hand="#author" im stamp behandelt.
-* Wenn ein Teil eines stamps durch Lochung o.ä. fehlt, dann sollte der fehlende Textabschnitt mit `<supplied>` ergänzt werden. Wenn ein Stempel nur "schlecht abdruckt" und Buchstaben fehlen, dann darf ohne supplied der ganze Text transkribiert werden
+* Wenn ein Teil eines stamps durch Lochung o.ä. fehlt, dann sollte der fehlende Textabschnitt mit `<supplied>` ergänzt werden (letter.17803). Wenn ein Stempel nur "schlecht abdruckt" und Buchstaben fehlen, dann darf ohne supplied der ganze Text transkribiert werden (letter.7048, 7704)
 
 ### Opener 
 
