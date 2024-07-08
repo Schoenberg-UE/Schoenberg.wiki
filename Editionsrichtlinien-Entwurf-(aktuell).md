@@ -511,6 +511,7 @@ Wenn ein externes (= nicht ASC) Dokument verlinkt wird, liegt das <ref> ebenfall
 
 * Personen, Werke, Orte und Organisationen im Kommentar und im Register werden (nach aktuellem Stand) nicht ausgezeichnet, wenn sie keinen Registereintrag haben.
 * Publikationen, von denen ein Exemplar im Nachlass liegt und auf dieses verwiesen werden kann, werden NICHT in der zotero-Bibliographie erfasst. Dort werden also nur solche Publikationen verzeichnet, die NICHT im Nachlass liegen. Der Titel der Publikation wird im Kommentar festgehalten.
+* ACHTUNG: in der Bibliotheksdatenbank sind i.d.R. Aufsätze, nicht ganze Zeitschriften u.ä. verzeichnet, deshalb Gesamtpublikationen (e.g. Jahrbuch 1926, Specht 1911) ins Zotero unter Angabe der Nachlass-Signaturen ("Exemplar aus dem Schönberg-Nachlass BOOK F11, c.1") ggf. ohne link.
 
 ### Datumsangaben
 
