@@ -6,7 +6,7 @@ Die heterogenen Dokumente werden in ein primäres Korpus von Quellen direkten Au
 Die digitale Edition des primären Korpus bietet Digitalisate, eine kritische Fassung und eine Lesefassung handschriftlicher Briefe und Typoskripte; das sekundäre Korpus wird in Form von Digitalisaten und emendierten Versionen einzelner handschriftlicher Texte zur leichteren Lesbarkeit zur Verfügung gestellt.
 Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von Dritten, die Form und Status eines eigenständigen Schreibens aufweisen, werden als eigene Briefe gewertet und behandelt. 
 Briefe und Dokumente existieren häufig in mehreren Überlieferungsformen: in unterschiedlichen Entwurfsstadien, originalen Manuskripten und/oder Typoskripten, Kopien unterschiedlicher Herstellungsverfahren, Abschriften. Der Edition liegt in erster Instanz das tatsächlich verschickte Korrespondenzstück zu Grunde, wobei auf weitere Exemplare nur dann verwiesen wird, wenn selbige inhaltlich hiervon abweichen.
-In die Edition werden auch Daten erschlossener Briefe aufgenommen. Als Kriterium für die Erschließung gelten jedenfalls Erwähnungen von gegenwärtig nicht verfügbaren Schreiben ("Ihr Geschätztes vom"). Darüber hinaus werden auch erschlossene Briefe angelegt, wenn die Thematik und Formulierung eine konkrete Bezugnahme auf eine im verschollenen Gegenbrief getätigte Aussage nahelegt ("Sie haben ganz recht"). Erwähnte Sendungen von Notenmaterialien, Korrekturfahnen, Büchern und dergleichen werden nicht als Teil des Briefwechsels behandelt.
+In die Edition werden auch Daten erschlossener Briefe aufgenommen. Als Kriterium für die Erschließung gelten jedenfalls Erwähnungen von gegenwärtig nicht verfügbaren Schreiben (z. B. "Ihr Geschätztes vom"). Darüber hinaus werden auch erschlossene Briefe angelegt, wenn die Thematik und Formulierung eine konkrete Bezugnahme auf eine im verschollenen Gegenbrief getätigte Aussage nahelegt (z. B. "Sie haben ganz recht"). Erwähnte Sendungen von Notenmaterialien, Korrekturfahnen, Büchern und dergleichen werden nicht als Teil des Briefwechsels behandelt.
 
 ### Digitale Methodik allgemein
 [Ediarum generell etc. Schema]
@@ -20,7 +20,7 @@ Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Pr
 Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch.
 
 Kopfzeile des Dokuments: Absender:in, Empfänger:in und Schreibdatum  
-Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende Datumsbestandteile werden durch "?" ersetzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
+Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
