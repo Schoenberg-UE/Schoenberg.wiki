@@ -14,7 +14,7 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem B
 
 ### Codierung von Metadaten
 
-Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Projekt-spezifisch für alle Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
+Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Projekt-spezifisch für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 
 Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch.
 
