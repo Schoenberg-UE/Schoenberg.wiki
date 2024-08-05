@@ -126,11 +126,12 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, 
    </keywords>
 </textClass>
 ```
-Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert:
+Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert: 
 `<revisionDesc>
-     <change when="2021-09-07" who="PK">Datum korr.</change>
+     <change when="2021-09-07" who="PK">Datum korrigiert</change>
  </revisionDesc>`
 
+### Digitalisate
 ### Textübertragung, Codierung und Textdarstellung
 
 Die Transkription umfasst:  
