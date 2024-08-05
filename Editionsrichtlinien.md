@@ -91,25 +91,25 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
 Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
 
 Absender:in Name, Ort und Datum; Empfänger:in Name und Ort:  
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Datierungen werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich möglich angegeben, jedoch nicht durch recherchierten Aufenthaltsorte ergänzt.
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Datierungen werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich möglich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
 ```
 <correspDesc>
    <correspAction type="sent">
-      <persName key="p_3263">Schönberg, Arnold</persName>
+      <persName key="pers.3263">Schönberg, Arnold</persName>
       <placeName key="place.2.15.1">Berlin, Charlottenstraße 18</placeName>
       <date when="1913-07-08" cert="high"/>
    </correspAction>
    <correspAction type="received">
-       <persName key="p_1538">Hertzka, Emil</persName>
-       <persName key="p_3067">Rothe, Betti</persName>
+       <persName key="pers.1538">Hertzka, Emil</persName>
+       <persName key="pers.3067">Rothe, Betti</persName>
        <orgName key="org.1">Universal-Edition</orgName>
        <placeName key="place.9.11">Wien</placeName>
    </correspAction> […]
 </correspDesc>
 ```
-Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datum erschlossen aus Poststempel/Eingangsstempel"/"Arnold Schönberg an XY, Datum, ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
+Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datierung erschlossen aus Poststempel/Eingangsstempel"/"Arnold Schönberg an XY, Datum, ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
 
-`<note>Dokument enthält den Antwortbrief von <ref target="letter.23855">Arnold Schönberg an F. M. Geidel, 6. Juni 1914</ref></note>`
+`<note>Rückseite: Entwurf zu <ref target="letter.23855">Arnold Schönberg an F. M. Geidel, 6. Juni 1914</ref></note>`
 
 Ist ein Brief (auch unabhängig von chronologischer Reihenfolge) Antwort auf einen konkret definierbaren Brief, wird dies im Korrespondenzzusammenhang des Briefes codiert.
 ```
@@ -117,7 +117,7 @@ Ist ein Brief (auch unabhängig von chronologischer Reihenfolge) Antwort auf ein
          <ref type="response-to" target="letter.23855"/>
 </correspContext>
 ```
-Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf. Bei Telegrammen wird das Schriftstück nach  Sendung als Original aufgefasst. 
+Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
 ```
 <textClass>
    <keywords>
@@ -126,7 +126,7 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, 
    </keywords>
 </textClass>
 ```
-Nach Veröffentlichung von den Herausgebern vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert:
+Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert:
 `<revisionDesc>
      <change when="2021-09-07" who="PK">Datum korr.</change>
  </revisionDesc>`
@@ -616,5 +616,13 @@ Es werden an der Erstellung beteiligte relevante Personen und Institutionen codi
             <placeName key="place.9.11">Wien</placeName>
  </creation>
 ```
- 
+Dokumentenkategorien: Abrechnung, Antrag, Arbeitsbestätigung, Bestimmungen, Brief, Empfangsbestätigung, Erklärung, Geburtsanzeige, Liste, Memorandum, Notiz, Postkarte, Protokoll, Quittung, Rechnung, Rundschreiben, Schrift, Schuldschein, Statut, Telegramm, Trauungsanzeige, Vereinbarung, Vertrag, Vertragsentwurf, Visitenkarte, Übersetzung; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf. 
+```
+<textClass>
+   <keywords>
+      <term>Vertrag</term>
+      <term>Entwurf</term>
+   </keywords>
+</textClass>
+```
 Diese Richtlinien sind lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/).
