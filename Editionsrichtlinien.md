@@ -8,7 +8,7 @@ Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von 
 In die Edition werden auch Daten erschlossener Briefe aufgenommen. Als Kriterium für die Erschließung gelten jedenfalls Erwähnungen von gegenwärtig nicht verfügbaren Schreiben ("Ihr Geschätztes vom"). Darüber hinaus werden auch erschlossene Briefe angelegt, wenn die Thematik und Formulierung eine konkrete Bezugnahme auf eine im verschollenen Gegenbrief getätigte Aussage nahelegt ("Sie haben ganz recht"). Erwähnte Sendungen von Notenmaterialien, Korrekturfahnen, Büchern und dergleichen werden nicht als Teil des Briefwechsels behandelt.
 
 ### Digitale Methodik allgemein
-[Ediarum generell etc.]
+[Ediarum generell etc. Schema]
 
 Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem Basisformat des [Deutschen Textarchivs (DTA)](https://www.deutschestextarchiv.de/doku/basisformat/), auf Standards der [TEI-Guidelines P5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html) sowie den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Auszeichnungen. Spezifika der gegenständliche Korrespondenz erforderten gelegentlich Adaptionen und Erweiterungen.
 
