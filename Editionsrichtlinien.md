@@ -132,6 +132,16 @@ Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Ko
  </revisionDesc>`
 
 ### Digitalisate
+* Die Einbindung von Digitalisaten erfolgt im Element `<facsimile>`
+```
+<facsimile>
+        <graphic url="https://archive.schoenberg.at/manifest/letters/6538_po.json"
+                 mimeType="application/ld+json"
+                 type="IIIF-Manifest"
+                 xml:id="manifest.6538_po"/>
+</facsimile>
+```
+
 ### Textübertragung, Codierung und Textdarstellung
 
 Die Transkription umfasst:  
