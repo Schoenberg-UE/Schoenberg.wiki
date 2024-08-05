@@ -91,7 +91,7 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
 Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
 
 Absender:in Name, Ort und Datum; Empfänger:in Name und Ort:  
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie möglich angegeben, d. h. bei unvollständigen Angaben im Brief ggf. ergänzt.
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Datierungen werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich möglich angegeben, jedoch nicht durch recherchierten Aufenthaltsorte ergänzt.
 ```
 <correspDesc>
    <correspAction type="sent">
@@ -602,5 +602,19 @@ In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind
 `<rs type="bibl" key="zotero-4528359-LLD84FJP">Zemlinsky 1995</rs>, S. 44`
 
 ### Abweichende Regeln für Dokumente des Sekundärkorpus
+
+Das Segment "profile description" `<profileDesc>` enthält dokumentenspezifische Metadaten.
+
+Es werden an der Erstellung beteiligte relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie möglich angegeben, d. h. bei unvollständigen Angaben im Brief ggf. ergänzt.
+```
+ <creation>
+            <persName key="pers.3290">Schönberg, Mathilde</persName>
+            <persName key="pers.3263">Schönberg, Arnold</persName>
+            <persName>Greissle, Josef Rudolf Georg</persName>
+            <persName>Greissle, Theresia Josefa</persName>
+            <date notBefore="1921-11-01" notAfter="1921-11-10" cert="high"/>
+            <placeName key="place.9.11">Wien</placeName>
+ </creation>
+```
  
 Diese Richtlinien sind lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/).
