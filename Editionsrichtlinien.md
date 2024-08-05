@@ -1,4 +1,4 @@
-Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Innerhalb der Hybrid-Edition erfüllt die digitale Ausgabe schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe und mit darüber hinausweisenden kommentarrelevanten Quellen.
+Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Die vorliegende Website samt aufgeführter Richtlinien repräsentiert den digitalen Part der hybrid konzipierten Edition. Dieser erfüllt schwerpunktmäßig die Funktion der vollständigen Verfügbarmachung sowie der mehrdimensionalen Vernetzung der edierten Korrespondenz innerhalb der Ausgabe und mit darüber hinausweisenden kommentarrelevanten Quellen.
 
 ### Edierte Textsorten
  
@@ -10,7 +10,7 @@ In die Edition werden auch Daten erschlossener Briefe aufgenommen. Als Kriterium
 ### Digitale Methodik allgemein
 [Ediarum generell etc.]
 
-Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Codierungen, die für die gegenständliche Korrespondenz adaptiert und erweitert wurden.
+Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem Basisformat des [Deutschen Textarchivs (DTA)](https://www.deutschestextarchiv.de/doku/basisformat/), auf Standards der [TEI-Guidelines P5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html) sowie den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Auszeichnungen. Spezifika der gegenständliche Korrespondenz erforderten gelegentlich Adaptionen und Erweiterungen.
 
 ### Codierung von Metadaten
 
