@@ -142,9 +142,10 @@ Weist einen Brief als Antwort auf einen oder mehrere andere Briefe aus.
          <ref type="response-to" target="letter.23855"/>
 </correspContext>
 ```
-Web: Die beantworteten Briefe werden mit Ihrem Titel angezeigt und können per link aufgerufen werden. Durch die reziproke Verarbeitung der Codierung wird in der Metadatenansicht der Korrespondenzkontext jeweils nicht nur als "Antwort auf" angezeigt, sondern an entsprechender Stella auch als "Beantwortet durch" angezeigt.
+Web: Die beantworteten Briefe werden mit Ihrem Titel angezeigt und können per link aufgerufen werden. Durch die reziproke Verarbeitung der Codierung wird in der Metadatenansicht der Korrespondenzkontext jeweils nicht nur als "Antwort auf", sondern an entsprechender Stelle auch als "Beantwortet durch" angezeigt.
 
-Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
+4. Kategorisierung des Korrespondenzstücks
+Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, etc. Falls keine Originalquelle vorhanden wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
 ```
 <textClass>
    <keywords>
@@ -153,13 +154,15 @@ Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, 
    </keywords>
 </textClass>
 ```
-Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert: 
+Web: Darstellung als Text in der Metadatenansicht
+ 
+* Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert: 
 `<revisionDesc>
      <change when="2021-09-07" who="PK">Datum korrigiert</change>
  </revisionDesc>`
 
 ### Digitalisate
-* Die Einbindung von Digitalisaten erfolgt im Element `<facsimile>`
+* Die Einbindung von Digitalisaten erfolgt im Element `<facsimile>`. Die Digitalisate werden aus dem Repositorium des Arnold Schönberg Centers, in einzelnen Fällen auch anderer bestandshaltender Institutionen abgerufen. Die Systematik der zu Konvolute zusammengefassten Scans kann – insbesondere bei angeklebten Briefen und ähnlichen Sonderfällen – von der Systematik der Briefedition abweichen. Vakatseiten werden nicht berücksichtigt.  
 ```
 <facsimile>
         <graphic url="https://archive.schoenberg.at/manifest/letters/6538_po.json"
@@ -168,6 +171,7 @@ Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Ko
                  xml:id="manifest.6538_po"/>
 </facsimile>
 ```
+Web: Synoptische Ansicht von Digitalisat und Transkription
 
 ### Textübertragung, Codierung und Textdarstellung
 
