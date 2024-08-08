@@ -17,16 +17,20 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem B
 
 Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Projekt-spezifisch für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 
-Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch:
+##Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch:
 
-Die Titelzeile des xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum  
+#Die Titelzeile des xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form.
 Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
 <titleStmt>
 ```
-Namen und Position/Verantwortlichkeit der Projektmitarbeiter:innen
+In der Webansicht bildet der Titel die Überschrift der Briefansicht sowie die Repräsentation des Korrespondenzstücks in der Listenansicht aller Briefe.
+
+#Metadaten zu Projekt und Gesamtpublikation
+
+Namen und Position/Zuständigkeit der Projektmitarbeiter:innen: 
 ```
 <respStmt>
    <persName>
@@ -35,11 +39,11 @@ Namen und Position/Verantwortlichkeit der Projektmitarbeiter:innen
    </persName>
    <resp>
       <term>Projektleitung</term>
-      <term>Herausgeberschaft</term>
+      <term>Gesamtherausgabe</term>
    </resp>
 </respStmt> 
 ```
-Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel, Herausgeberschaft
+Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel, Gesamtherausgeberschaft
 ```
 <publicationStmt>
    <publisher ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</publisher>
@@ -57,7 +61,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
        <editor>Katharina Bleier</editor>
 </seriesStmt>
 ```
-"source description" `<sourceDesc>` dokumentiert die Überlieferung des Texts:  
+#"source description" `<sourceDesc>` dokumentiert die Überlieferung des Texts:  
 Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
 <msDesc>
