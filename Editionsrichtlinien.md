@@ -61,7 +61,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
        <editor>Katharina Bleier</editor>
 </seriesStmt>
 ```
-#"source description" `<sourceDesc>` dokumentiert die Überlieferung des Texts:  
+3. Überlieferung des Texts:  
 Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
 <msDesc>
@@ -80,6 +80,8 @@ Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeich
     </msIdentifier>
 </msDesc>
 ```
+Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Identifikator referenziert ebendort auf den entsprechenden Eintrag im Arnold Schönberg Center Briefverzeichnis.
+
 Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen:
 
 ```
