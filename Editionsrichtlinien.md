@@ -62,7 +62,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 </seriesStmt>
 ```
 3. Quellenbeschreibung
-* Überlieferung des Texts:  
+Überlieferung des Texts:  
 Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
 ```
 <msDesc>
@@ -83,7 +83,7 @@ Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeich
 ```
 Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Identifikator referenziert ebendort auf den entsprechenden Eintrag im Arnold Schönberg Center Briefverzeichnis.
 
-* Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen:
+Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen:
 
 ```
 <listWit>
@@ -96,10 +96,12 @@ Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Ident
 ```
 Web: In der Metadatenansicht erscheint entsprechend der Kurztitel mit Link zur Zotero-Bibliographie.
 
-Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
+* Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
 
-Absender:in Name, Ort und Datum; Empfänger:in Name und Ort:  
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Datierungen werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich möglich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
+1. Absender:in Name, Ort und Datum; Empfänger:in Name und Ort  
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; 
+Datierungen werden nach internationalem Standard (ISO 8601) angegeben: > genaues Datum `<date when="JJJJ-MM-TT""/>`  genaue Zeitspanne `<date from="JJJJ-MM-TT" to="JJJJ-MM-TT"/>` ungefährer Zeitraum `<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>`
+Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
 ```
 <correspDesc>
    <correspAction type="sent">
