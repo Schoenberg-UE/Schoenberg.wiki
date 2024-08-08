@@ -110,7 +110,7 @@ genaues Datum `<date when="JJJJ-MM-TT""/>`
 genaue Zeitspanne `<date from="JJJJ-MM-TT" to="JJJJ-MM-TT"/>`
 ungefährer Zeitraum `<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>`
 
-Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
+Sende- bzw. Empfangsort werden so genau wie aus dem Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
 ```
 <correspDesc>
    <correspAction type="sent">
@@ -126,11 +126,15 @@ Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich angegebe
    </correspAction> […]
 </correspDesc>
 ```
-Ggf. können Anmerkungen zum Brief eingefügt werden betreffend Briefbeilagen, Angaben zu erschlossenen Daten ("Datierung erschlossen aus Poststempel/Eingangsstempel"/"Arnold Schönberg an XY, Datum, ASCC 1233") sowie im Dokument enthaltene Antwortbriefe (z. B. angeklebter Brief), die über den Status von Annotationen hinausgehen. 
+Web: Darstellung in der Metadatenansicht entsprechend.
+
+2. Anmerkungen zum Brief: Angaben zu erschlossenen Datierungen, Beilagen, Umschlägen, in der Quelle enthaltenen Entwürfen oder angeklebten Antwortbriefen, textkritische Befunde längere Passagen betreffend (z. B. Durchstreichung des gesamten Brieftextes) 
 
 `<note>Rückseite: Entwurf zu <ref target="letter.23855">Arnold Schönberg an F. M. Geidel, 6. Juni 1914</ref></note>`
 
-Ist ein Brief (auch unabhängig von chronologischer Reihenfolge) Antwort auf einen konkret definierbaren Brief, wird dies im Korrespondenzzusammenhang des Briefes codiert.
+Web: Darstellung als Text in der Metadatenansicht
+
+3. Korrespondenzkontext. Ist ein Brief (auch unabhängig von chronologischer Reihenfolge) Antwort auf einen konkret definierbaren Brief, wird dies im Korrespondenzzusammenhang des Briefes codiert.
 ```
 <correspContext>
          <ref type="response-to" target="letter.23855"/>
