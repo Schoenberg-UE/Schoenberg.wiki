@@ -17,9 +17,9 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem B
 
 Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Projekt-spezifisch für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 
-1. Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch:
+* Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch:
 
-* Die Titelzeile des xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form.
+1. Die Titelzeile des xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form.
 Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 ```
 <titleStmt>
@@ -28,7 +28,7 @@ Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum
 ```
 In der Webansicht bildet der Titel die Überschrift der Briefansicht sowie die Repräsentation des Korrespondenzstücks in der Listenansicht aller Briefe.
 
-* Metadaten zu Projekt und Gesamtpublikation
+2. Metadaten zu Projekt und Gesamtpublikation
 
 Namen und Position/Zuständigkeit der Projektmitarbeiter:innen: 
 ```
