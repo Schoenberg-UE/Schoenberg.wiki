@@ -105,12 +105,9 @@ Web: In der Metadatenansicht erscheint entsprechend der Kurztitel mit Link zur Z
 
 Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; 
 
-Datierungen werden nach internationalem Standard (ISO 8601) angegeben: 
-
-genaues Datum `<date when="JJJJ-MM-TT""/>` 
-
+Datierungen werden nach internationalem Standard (ISO 8601) angegeben:
+genaues Datum `<date when="JJJJ-MM-TT""/>`
 genaue Zeitspanne `<date from="JJJJ-MM-TT" to="JJJJ-MM-TT"/>`
-
 ungefährer Zeitraum `<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>`
 
 Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
