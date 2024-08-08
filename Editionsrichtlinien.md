@@ -43,7 +43,7 @@ Namen und Position/Zuständigkeit der Projektmitarbeiter:innen:
    </resp>
 </respStmt> 
 ```
-Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel, Gesamtherausgeberschaft
+Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel
 ```
 <publicationStmt>
    <publisher ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</publisher>
