@@ -134,12 +134,16 @@ Web: Darstellung in der Metadatenansicht entsprechend.
 
 Web: Darstellung als Text in der Metadatenansicht
 
-3. Korrespondenzkontext. Ist ein Brief (auch unabhängig von chronologischer Reihenfolge) Antwort auf einen konkret definierbaren Brief, wird dies im Korrespondenzzusammenhang des Briefes codiert.
+3. Korrespondenzkontext
+
+Weist einen Brief als Antwort auf einen oder mehrere andere Briefe aus.
 ```
 <correspContext>
          <ref type="response-to" target="letter.23855"/>
 </correspContext>
 ```
+Web: Die beantworteten Briefe werden mit Ihrem Titel angezeigt und können per link aufgerufen werden. Durch die reziproke Verarbeitung der Codierung wird in der Metadatenansicht der Korrespondenzkontext jeweils nicht nur als "Antwort auf" angezeigt, sondern an entsprechender Stella auch als "Beantwortet durch" angezeigt.
+
 Kategorisierung des Korrespondenzstücks: Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnung, Kontoauszug, Programm, Liste; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
 ```
 <textClass>
