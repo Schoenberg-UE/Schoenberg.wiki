@@ -5,7 +5,7 @@ Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritisc
 Die heterogenen Dokumente werden in ein primäres Korpus von Quellen direkten Austauschs (Briefe, Postkarten, Ansichtskarten, Kartenbriefe, Telegramme, Visitenkarten etc.) und ein sekundäres Korpus von anderen Quellen (Beilagen, Rechnungen, Verträge, Werbebroschüren, Konzertprogramme, Kritiken, Notizen, Drittbriefe etc.) gegliedert. 
 Die digitale Edition des primären Korpus bietet Digitalisate, eine kritische Fassung und eine Lesefassung handschriftlicher Briefe und Typoskripte; das sekundäre Korpus wird in Form von Digitalisaten und emendierten Versionen einzelner handschriftlicher Texte zur leichteren Lesbarkeit zur Verfügung gestellt.
 Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von Dritten, die Form und Status eines eigenständigen Schreibens aufweisen, werden als eigene Briefe gewertet und behandelt. 
-Briefe und Dokumente existieren häufig in mehreren Überlieferungsformen: in unterschiedlichen Entwurfsstadien, originalen Manuskripten und/oder Typoskripten, Kopien unterschiedlicher Herstellungsverfahren, Abschriften. Der Edition liegt in erster Instanz das tatsächlich verschickte Korrespondenzstück zu Grunde, wobei auf weitere Exemplare nur dann verwiesen wird, wenn selbige inhaltlich hiervon abweichen.
+Briefe und Dokumente existieren häufig in mehreren Überlieferungsformen: in unterschiedlichen Entwurfsstadien, originalen Manuskripten und/oder Typoskripten, Kopien unterschiedlicher Herstellungsverfahren, Abschriften. Der Edition liegt in erster Instanz das tatsächlich verschickte Korrespondenzstück zu Grunde, wobei auf weitere Exemplare nur dann verwiesen wird, wenn selbige inhaltlich hiervon abweichen. Ist das Original verschollen, werden Kopien oder Entwürfe in die Edition aufgenommen. Diese werden in den Metadaten als solche deklariert, inhaltlich jedoch stellvertretend für das Original gleichwertig in die digitale Infrastruktur integriert.
 In die Edition werden auch Daten erschlossener Briefe aufgenommen. Als Kriterium für die Erschließung gelten jedenfalls Erwähnungen von gegenwärtig nicht verfügbaren Schreiben (z. B. "Ihr Geschätztes vom"). Darüber hinaus werden auch erschlossene Briefe angelegt, wenn die Thematik und Formulierung eine konkrete Bezugnahme auf eine im verschollenen Gegenbrief getätigte Aussage nahelegt (z. B. "Sie haben ganz recht"). Erwähnte Sendungen von Notenmaterialien, Korrekturfahnen, Büchern und dergleichen werden nicht als Teil des Briefwechsels behandelt.
 
 ### Digitale Methodik allgemein
@@ -17,9 +17,9 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem B
 
 Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Projekt-spezifisch für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 
-Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch.
+Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch:
 
-Kopfzeile des Dokuments: Absender:in, Empfänger:in und Schreibdatum  
+Die Titelzeile des xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum  
 Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 ```
 <titleStmt>
