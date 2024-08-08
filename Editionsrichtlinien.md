@@ -4,8 +4,11 @@ Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritisc
  
 Die heterogenen Dokumente werden in ein primäres Korpus von Quellen direkten Austauschs (Briefe, Postkarten, Ansichtskarten, Kartenbriefe, Telegramme, Visitenkarten etc.) und ein sekundäres Korpus von anderen Quellen (Beilagen, Rechnungen, Verträge, Werbebroschüren, Konzertprogramme, Kritiken, Notizen, Drittbriefe etc.) gegliedert. 
 Die digitale Edition des primären Korpus bietet Digitalisate, eine kritische Fassung, eine Lesefassung und Metadaten handschriftlicher Briefe und Typoskripte; das sekundäre Korpus wird in Form von Digitalisaten, Metadaten und emendierten Versionen einzelner handschriftlicher Texte zur leichteren Lesbarkeit zur Verfügung gestellt. Xml-Dokumente der edierten Quellen werden zum Download angeboten.
+
 Angeklebte oder auf den Senderbrief geschriebene Antworten bzw. Nachrichten von Dritten, die Form und Status eines eigenständigen Schreibens aufweisen, werden als eigene Briefe gewertet und behandelt. 
+
 Briefe und Dokumente existieren häufig in mehreren Überlieferungsformen: in unterschiedlichen Entwurfsstadien, originalen Manuskripten und/oder Typoskripten, Kopien unterschiedlicher Herstellungsverfahren, Abschriften. Der Edition liegt in erster Instanz das tatsächlich verschickte Korrespondenzstück zu Grunde, wobei auf weitere Exemplare nur dann verwiesen wird, wenn selbige inhaltlich hiervon abweichen. Ist das Original verschollen, werden Kopien oder Entwürfe in die Edition aufgenommen. Diese werden in den Metadaten als solche deklariert, inhaltlich jedoch stellvertretend für das Original gleichwertig in die digitale Infrastruktur integriert.
+
 In die Edition werden auch Daten erschlossener Briefe aufgenommen. Als Kriterium für die Erschließung gelten jedenfalls Erwähnungen von gegenwärtig nicht verfügbaren Schreiben (z. B. "Ihr Geschätztes vom"). Darüber hinaus werden auch erschlossene Briefe angelegt, wenn die Thematik und Formulierung eine konkrete Bezugnahme auf eine im verschollenen Gegenbrief getätigte Aussage nahelegt (z. B. "Sie haben ganz recht"). Erwähnte Sendungen von Notenmaterialien, Korrekturfahnen, Büchern und dergleichen werden nicht als Teil des Briefwechsels behandelt.
 
 ### Digitale Methodik allgemein
@@ -20,6 +23,7 @@ Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Pr
 * Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch:
 
 1. Die Titelzeile des xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form.
+
 Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 ```
 <titleStmt>
@@ -62,8 +66,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 </seriesStmt>
 ```
 3. Quellenbeschreibung
-Überlieferung des Texts:  
-Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen:
+Überlieferung des Texts: Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen
 ```
 <msDesc>
     <msIdentifier>
@@ -98,9 +101,18 @@ Web: In der Metadatenansicht erscheint entsprechend der Kurztitel mit Link zur Z
 
 * Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
 
-1. Absender:in Name, Ort und Datum; Empfänger:in Name und Ort  
+1. Absender:in Name, Ort und Datum; Empfänger:in Name, Ort und Datum
+
 Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; 
-Datierungen werden nach internationalem Standard (ISO 8601) angegeben: > genaues Datum `<date when="JJJJ-MM-TT""/>`  genaue Zeitspanne `<date from="JJJJ-MM-TT" to="JJJJ-MM-TT"/>` ungefährer Zeitraum `<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>`
+
+Datierungen werden nach internationalem Standard (ISO 8601) angegeben: 
+
+genaues Datum `<date when="JJJJ-MM-TT""/>` 
+
+genaue Zeitspanne `<date from="JJJJ-MM-TT" to="JJJJ-MM-TT"/>`
+
+ungefährer Zeitraum `<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>`
+
 Sende- bzw. Empfangsort werden so genau wie im Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
 ```
 <correspDesc>
