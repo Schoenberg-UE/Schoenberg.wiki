@@ -194,7 +194,15 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 **allgemeine Textstrukturen**
 
-Die oberste Gliederungsebene der Transkription ist die "text division", welche meist den gesamten Brieftext umschließt und als `<div type="letter">` codiert wird. Wurde ein Brief in mehreren voneinander zu unterscheidenden Schreibakten verfasst, kann eine Differenzierung `<div type="writingSession" n="1">` erfolgen, ebenso können Abschnitte von verschiedenen Briefschreiber:innen codiert werden `<div hand="pers.123">`. Listen, Tabellen und ähnliche Anhänge, die nicht den Status eines eigenen Dokuments im Sekundärkorpus aufweisen, werden als `<div type="appendix">` ausgezeichnet. Briefkuverts werden durch `<div type="envelope">` gekennzeichnet. Von den Briefen des Primärkorpus unterscheiden sich die Quellen des Sekundärkorpus durch die Codierung als `<div type="document">`. 
+`<div type="letter">` Oberste Gliederungsebene der Transkription, welche meist den gesamten Brieftext umschließt
+
+`<div type="writingSession" n="1">` Differenzierung von Schreibakten innerhalb des Briefes
+
+`<div hand="pers.123">` Abschnitte verschiedener Briefschreiber:innen
+
+`<div type="appendix">` Listen, Tabellen und ähnliche Anhänge, die nicht den Status eines eigenen Dokuments im Sekundärkorpus aufweisen
+
+`<div type="envelope">`Briefumschlag
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "xml:id" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1"/>` Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. Wird ein auf der verso-Seite begonnene Text recto fortgesetzt, lautet die Codierung `<pb n="3" sameAs="#p.1"/>`.
 
