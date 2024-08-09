@@ -175,6 +175,7 @@ Web: Synoptische Ansicht von Digitalisat und Transkription
 
 ### Textübertragung, Codierung und Textdarstellung
 
+Transkriptionsvorlage der edierten Quellen bilden generell die Faksimiles, in unsicheren Fällen wurden die Originale eingesehen. 
 Die Transkription umfasst:  
 * das Manuskript bzw. Typoskript der Verfasser:innen, Telegrammnachricht inkl. Sonderzeichen
 * Korrekturen und Annotationen von Verfasser:in, Empfänger:in sowie in die Korrespondenz involvierten Dritten  
@@ -182,12 +183,12 @@ Die Transkription umfasst:
 * Bildunterschriften auf Ansichtskarten
 
 Nicht berücksichtigt werden:  
-* autographe Seitenzahlen  
+* autographe und vorgedruckte Seitenzahlen  
 * Post- sowie Eingangs-/Beantwortet-Stempel  
 * allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
 * archivarische Zusätze 
 
-Die kritische Fassung zielt auf eine originalnahe Darstellung des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden prinzipiell nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand originalgetreuer Nachbildung begründet sind, werden vorgenommen (siehe unten). Eine alternative Ansicht bietet die Lesefassung, die originale Zeilenumbrüche und textkritische Anmerkungen zugunsten eines emendierten Textes ausblendet.
+Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden in der Regel nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand originalgetreuer Nachbildung begründet sind, werden vorgenommen (siehe unten). 
 
 ### Textstrukturen
 
