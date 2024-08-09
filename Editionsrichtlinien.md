@@ -194,6 +194,8 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 **allgemeine Textstrukturen**
 
+"text division"
+
 `<div type="letter">` Oberste Gliederungsebene der Transkription, welche meist den gesamten Brieftext umschließt
 
 `<div type="writingSession" n="1">` Differenzierung von Schreibakten innerhalb des Briefes
@@ -202,7 +204,15 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 `<div type="appendix">` Listen, Tabellen und ähnliche Anhänge, die nicht den Status eines eigenen Dokuments im Sekundärkorpus aufweisen
 
-`<div type="envelope">`Briefumschlag
+`<div type="envelope">` Briefumschlag
+
+"page beginning"
+
+`<pb n="1" xml:id="p.1"/>` Beginn einer neuen Seite mit fortlaufender Seitenzahl, Verweis auf das Digitalisat der jeweiligen Seite; Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. 
+
+`<pb n="3" sameAs="#p.1"/>`. Fortsetzung eines auf der verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
+
+Web: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
 
 Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "xml:id" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1"/>` Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. Wird ein auf der verso-Seite begonnene Text recto fortgesetzt, lautet die Codierung `<pb n="3" sameAs="#p.1"/>`.
 
