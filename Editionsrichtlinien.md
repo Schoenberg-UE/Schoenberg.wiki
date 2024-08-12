@@ -442,7 +442,6 @@ Web: KT Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb
 
 Web: Einfügung innerhalb der Zeile, Textkritische Anmerkung durch Hover-Effekt; LF emendierte Fassung
 
-
 ```
 <subst>
   <del rendition="#s">das</del> 
@@ -508,13 +507,15 @@ Web: Anzeige "[...]" und textkritische Anmerkung in durch Hover-Effekt aktiviert
  
  Web: Anzeige "[...]" und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
 
+"Unsichere Lesart"  
+`<unclear reason="illegible" cert="high|low">` Unsichere Lesart, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig
 
-Unsichere Lesart  
-`<unclear reason="illegible" cert="high|medium|low|unknown">` 
+Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF textkritische Auszeichnung durch "[?]"
 
-Herausgeberergänzungen von fehlenden Wörtern oder Buchstaben werden mit `<supplied>` unter Angabe der Wahrscheinlichkeit des Zutreffens mit "certainty" @cert="high|low" codiert und in eckigen Klammern angezeigt.
-`<salute>Sehr geehrt<supplied cert="high">er</supplied> Herr,</salute>`
-Fehlende Satzzeichen werden nur ausnahmsweise ergänzt, wenn durch das Fehlen Lesefluss oder Textverständnis gestört werden.
+"Herausgeberergänzung/ -streichung"
+`<supplied cert="high|low">` Herausgeberergänzungen von fehlenden Wörtern oder Buchstaben, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig;  
+
+Web: [ergänzter Text] 
 
 Wortwiederholungen am Zeilen- bzw. Seitenumbruch werden mittels Herausgeberstreichung getilgt
 ```
