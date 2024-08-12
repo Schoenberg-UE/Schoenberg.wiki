@@ -222,6 +222,15 @@ Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt; LF
 
 Web: Abstand zum vorhergehenden/nachfolgenden Absatz, ohne Einzug 
 
+```
+<p rendition="#c">
+<p rendition="#r">
+<p rendition="#l">
+```
+Die Textausrichtung ist standardmäßig linksbündig (ausgenommen Datumszeile), Paragraphen und andere Textstrukturen können in Annäherung an den originale Fundort linkt, zentriert oder rechts positioniert werden
+
+Web: linksbündig, zentriert, rechtsbündig
+
 <p rendition=“inline“/> Absatz, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt (z. B. Grußformel)
 
 Web: Text setzt in derselben Zeile unmittelbar fort.
@@ -277,13 +286,6 @@ Web: Tabellarische Textanordnung ohne Rahmung
 
 Listen und Tabellen werden möglichst als eigene Abschnitte außerhalb von Paragraphen gesetzt.
 
-**Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet. Textteile (z. B. Teil eines Absatzes) können außerdem als Segmente positioniert werden. **
-**```**
-**zentriert: <p rendition="#c">**
-**rechts: <p rendition="#r">**
-**links: <p rendition="#l">**
-```
-
 "segment"
 
 `<seg>` Segment; Textteil, dessen Eigenschaften sich von seiner übergeordneten Struktur (z.B. Absatz) unterscheiden
@@ -314,22 +316,27 @@ Web: Beschreibung durch Bildunterschrift oder editorisch verfassten Freitext
 
 **Brief-spezifische Textstrukturen**
 
-Der Briefanfang `<opener>` umfasst in der Vorlage vorhandene Angaben zu Absender:in und Empfänger:in, Schreibort und -datum. 
+"opener"
 
-Adressstempel und Briefköpfe: Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adresselemente und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. Die Korrespondenz zwischen Schönberg und seinen Verlagen enthält über 80 verschiedene Stempel und Briefköpfe. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. dass jeder Stempel und Briefkopf einen Identifier und einen Eintrag in einem Stempelregister bekommt und als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Umsetzung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes  "segment" kenntlich gemacht. Stempel und Briefköpfe können auch hinsichtlich Autorergänzungen textkritisch bearbeitet werden, beispielsweise im Falle der Anzeige temporärer Abwesenheit von der Wohnadresse.
+`<opener>` Umfasst in der Vorlage vorhandene Angaben zu Absender:in und Empfänger:in, Schreibort und -datum
+
 ``` 
-<stamp xml:id="stamp.16">
-  <orgName key="org.65">F. M. GEIDEL</orgName>, LEIPZIG
-    <lb/>Anstalt für
-    <lb/>Notenstich, Notendruck und Anastatischen Druck
-    <lb/>Stein- und Buchdruckerei, Notensatz, Stereotypie
-    <lb/>Lithographie, Autographie und Buchbinderei 
-    <lb/>Fernsprecher 36 ···· Bank-Konto: Frege &amp; Co., Leipzig
-    <lb/>Leipzig, den <seg hand="#author">5. Juni</seg> 191<seg hand="#author">4.</seg>
-    <lb/><placeName key="place.2.20.7">Wittenbergerstraße 23</placeName>
+<stamp sameAs="stamp.116">
+          <orgName key="org.1">UNIVERSAL-EDITION, A.-G.</orgName>
+     <lb/><orgName key="org.96">Jos·Aibl Verlag, G. m. b. H.</orgName>
+     <lb/>LEIPZIG
+     <lb/><placeName key="place.2.20.8">Karlstrasse 10</placeName>
+     <lb/>WIEN<lb/>I·<placeName key="place.9.11.6.12">Karlsplatz 6</placeName>
+     <lb/>Musikvereinsgebäude
+     <lb/>Telegr. Adr.: Musikedition Wien, A. B. C. Code 5<hi rendition="#sup">th</hi> Ed.
+     <lb/>Telefon N<hi rendition="#sup #uu">o</hi> 3228, 4533·Bank-Konto: <orgName key="org.199">Oesterr. Länder-
+     <lb/>bank. Wien</orgName>. Postsparkassen Konto: 57557.
 </stamp>
 ``` 
-Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codiert, dies gilt auch für Telegrammadressen ("Musikedition Wien").
+Adressstempel und Briefköpfe; projektspezifische Erweiterung des TEI-Stamp-Elements. Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adressbestandteile und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. jeder Stempel und Briefkopf erhält einen Identifier und einen Eintrag in einem Stempelregister ( siehe dort) und wird als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Codierung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes "segment" kenntlich gemacht
+
+Web: Textblöcke werden linksbündig und untereinander gereiht. Der gesamte Stempel-/Vordruck-Block wird per Hover-Effekt mit einem Hintergrund hinterlegt, eingefügte Textteile bleiben hiervon ausgespart
+
 ```
 <address>
   <addrLine>Sr. Wolgeboren</addrLine>
@@ -338,12 +345,20 @@ Im Zuge des Schreibakts informell gesetzte Adresszeilen werden als Adressen codi
   <addrLine><placeName key="place.2.3">Berlin<placeName/>.</addrLine>
 </address>
 ```
-Ist eine Datumszeile (`<dateline>`) am Briefanfang vorhanden, wird diese transkribiert und ausgezeichnet. Die `<dateline>` wird standardmäßig rechtsbündig  angezeigt und gegebenenfalls mit dem Attribut @rendition gemäß dem originalen Fundort positioniert. Das Datum wird in der originalen Schreibweise transkribiert und als `<date when="JJJJ-MM-DD>` codiert.
+Im Zuge des Schreibakts gesetzte Adressen/Adresszeilen (inklusive Telegrammadressen, z. B. "Musikedition Wien"), können zeilenweise Ihrem ungefähren Fundort gemäß links in der 
+
+"dateline"
+
 ```
-<dateline rendition="#l">
-  <placeName key="place.2.4.1">Halensee</placeName>, <lb/><date when="1905-06-15">15.VI.05</date>
+<dateline>
+        <placeName key="place.2.4.1">Halensee</placeName>, <date when="1905-06-15">15.VI.05</date>
 </dateline>
 ```
+Datumszeile/Datum; Das Datum wird gemäß dem originalen Fundort codiert, die originale Schreibweise wird transkribiert sowie das Datum im Standardformat JJJJ-MM-DD codiert. 
+
+"salute"
+
+
 Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, in dieser Edition jedoch zwischen der Brieferöffnung und dem ersten Textabsatz eingefügt, um den unterschiedlichen Formatierungen als vom Haupttext abgesetzte Anrede bzw. in die erste Zeile integrierte Floskel (@rendition="inline") gerecht zu werden.
 ```
 </opener>
