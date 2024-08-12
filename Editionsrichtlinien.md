@@ -200,7 +200,7 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 `<div type="writingSession" n="1">` Differenzierung von Schreibakten innerhalb des Briefes.
 
-<div type="writingSession" n="1" hand=“pers.123“> Schreibakte, die anderen Personen als dem/der Autor:in zugeordnet werden können z.B. Den Geschäftsbriefen gelegentlich handschriftlich hinzugefügte Grüße von UE-Mitarbeiter:innen) 
+`<div type="writingSession" n="1" hand=“pers.123“>` Schreibakte, die anderen Personen als dem/der Autor:in zugeordnet werden können z.B. Den Geschäftsbriefen gelegentlich handschriftlich hinzugefügte Grüße von UE-Mitarbeiter:innen) 
 
 `<div hand="pers.123">` Abschnitte verschiedener Briefschreiber:innen
 
