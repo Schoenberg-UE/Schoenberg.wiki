@@ -231,7 +231,7 @@ Die Textausrichtung ist standardmäßig linksbündig (ausgenommen Datumszeile), 
 
 Web: linksbündig, zentriert, rechtsbündig
 
-<p rendition=“inline“/> Absatz, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt (z. B. Grußformel)
+`<p rendition=“inline“/>` Absatz, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt (z. B. Grußformel)
 
 Web: Text setzt in derselben Zeile unmittelbar fort.
 
@@ -380,19 +380,15 @@ Briefschluss mit Grußformel, Unterschrift des Verfassers/der Verfasserin, ggf. 
 
 Web: Text, Positionierung in Annäherung an originalen Fundort
 
-`<closer rendition="#inline">` 
+`<closer rendition="#inline">` Briefschluss, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt;  Geht die Grußformel aus einem Satz hervor (z. B. "Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn
 
-Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition=„#inline“ versehen. Zeilenumbrüche innerhalb des  `<closer>` werden mittels `</lb>` codiert. Geht die Grußformel aus einem Satz hervor ("Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn.
-```
-<closer rendition="#inline">
-   <salute>Ich empfehle mich mit bestem Gruß ergebenst</salute>
-   <lb/><signed><persName key="p_3263">Arnold Schönberg</persName></signed>
-</closer>
-```
+Web: Text setzt in derselben Zeile unmittelbar fort.
 
-Postskriptum
+"Postskriptum"
 
-Das Postskriptum wird nach dem `<closer>` als `<postcript>` codiert und enthält mindestes einen Absatz. 
+`<postcript>` Folgt ggf. auf den "closer", enthält mindestes einen "paragraph". 
+
+Web: Text
 
 Ansichstkarten
 
