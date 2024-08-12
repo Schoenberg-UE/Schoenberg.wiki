@@ -597,16 +597,10 @@ Sämtliche in der Korrespondenz direkt und indirekt genannte Personen, Organisat
 
 Web: Link zum jeweiligen Registereintrag
 
-
 **Verweise**  
-Im Brieftext genannte Schreiben werden, wenn möglich, verlinkt:  
-Ihr gesch. `<ref target="letter.21762">Schreiben</ref>` vom 30. d. 
-Erschlossene Briefe werden nicht direkt, sondern über einen Kommentar verlinkt, um die Information bereitzustellen und Weiterleitung in ein leeres Dokument zu verhindern.
-Es können aber auch Verweise auf konkrete Textstellen gesetzt werden. 
-Verweisziel:  
-`<anchor type="target" xml:id="start_yr2_k34_3tb"/>1<anchor type="target" xml:id="stop_yr2_k34_3tb"/>`  
-Briefstelle, von der aus verwiesen wird:  
-`<metamark target="letter.23855#start_yr2_k34_3tb">1.X</metamark>`
+`<ref target="letter.21762">Schreiben</ref>` Verweis auf im Brieftext genannte Schreiben und Dokumente; auf erschlossene Briefe wird nicht direkt im Text, sondern über einen Stellenkommentar verwiesen, somit die Information ohne Weiterleitung auf ein Platzhalterdokument bereitgestellt wird.
+
+Web: Link zum jeweiligen Brief/Dokument
             
 
 **Kommentar**
