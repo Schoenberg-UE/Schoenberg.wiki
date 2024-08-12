@@ -394,7 +394,30 @@ Web: Text
 
 **Hervorhebungen**
 
-Unterstreichungen werden als einfache `<hi rendition="#u">`, doppelte (mehrfache) `<hi rendition="#uu">`, gepunktete `<hi rendition="#ud">` oder strichlierte `<hi rendition="#uda">` sowie über dem Wort (bei Jahreszahlen) <hi rendition="#o"> codiert und wiedergegeben. Mehrfache Unterstreichungen werden als doppelte ausgezeichnet. Teilweise unterstrichene bzw. gesperrte Wörter werden in der Transkription als vollständig unterstrichen bzw. gesperrt aufgefasst, es sei denn es ist ein inhaltlicher Sinn der partiellen Hervorhebung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen wiedergegeben. Unterstreichungen von Unterschriften werden nicht codiert.
+`<hi rendition="#u">` Einfache Unterstreichung; Teilweise unterstrichene Wörter werden in der Transkription als vollständig unterstrichen aufgefasst, es sei denn es ist ein inhaltlicher Sinn der partiellen Hervorhebung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen wiedergegeben. Unterstreichungen von Unterschriften werden nicht codiert.
+ 
+`<hi rendition="#uu">`  Doppelte und mehrfache Unterstreichung 
+
+`<hi rendition="#ud">` gepunktete Unterstreichung
+
+`<hi rendition="#uda">` strichlierte Unterstreichung 
+
+Web KT: Einfache, doppelte, strichlierte oder gepunktete Unterstreichung, LF: kursiv
+
+`<hi rendition="#o">` Überstrich
+
+Web: Überstrich
+
+`<hi rendition="#g">` gesperrter Text 
+
+Web: gesperrt LF kursiv
+
+`<hi rendition="#sup>` hochgestellt
+
+Web: hochgestellt   
+
+
+
 
 Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:
 
@@ -409,10 +432,7 @@ Randanstreichungen, die sich nicht über ganze Absätze erstrecken, können mitt
 
 Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen codiert werden.
 
-gesperrter Text: `<hi rendition="#g">`  
-hochgestellt: `<hi rendition="#sup>`  
-Fett: `<hi rendition="#b">`
-kursiv: `<hi rendition="#i">`
+
 
 Eine Kombination mehrerer Werte kann ebenfalls erfolgen z. B.: `<hi rendition="#sup #u">`
 
