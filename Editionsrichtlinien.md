@@ -432,9 +432,9 @@ Web: KT: Textumrahmung rund/eckig LF: kursiv
 
 Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den/die Autor:in und können durch das Attribut @hand="#addressee|p_123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.  
 Tilgung  
-durch Streichung: `<del rendition="#s">`  
-durch Überschreibung: `<del rendition="#ow">` 
-durch Änderung der Position: `<del rendition="#x">` 
+`<del rendition="#s">`durch Streichung:   
+`<del rendition="#ow">` durch Überschreibung: 
+`<del rendition="#x">`durch Änderung der Position:  
 Hinzufügungen    
 Über der Zeile: `<add place="superlinear">`  
 Unter der Zeile: `<add place="sublinear">`  
