@@ -461,7 +461,7 @@ Web: KT Darstellung als Abhakung gemäß Vorlage, LF Empfängermarkierungen ausg
 Web: Markierter Text per Hover-Effekt mit einem Hintergrund unterlegt
 
 
-### Textauszeichnung durch Herausgeber 
+### Textauszeichnung durch Herausgeber:innen 
 
 **Stillschweigende Vereinheitlichungen**
 
@@ -512,18 +512,28 @@ Web: Anzeige "[...]" und textkritische Anmerkung in durch Hover-Effekt aktiviert
 
 Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF textkritische Auszeichnung durch "[?]"
 
-"Herausgeberergänzung/ -streichung"
-`<supplied cert="high|low">` Herausgeberergänzungen von fehlenden Wörtern oder Buchstaben, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig;  
+"Herausgeber:innenergänzung/ -streichung"
+`<supplied cert="high|low">` Herausgeber:innenergänzungen von fehlenden Wörtern oder Buchstaben, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig;  
 
 Web: [ergänzter Text] 
 
-Wortwiederholungen am Zeilen- bzw. Seitenumbruch werden mittels Herausgeberstreichung getilgt
+```
+<choice>
+     <sic>hate</sic>
+     <corr>hatte</corr>
+</choice>
+```
+Herausgeber:innenkorrektur, erfolgt nur bei sinnstörenden Fehlern, falschen Opuszahlen, Hausnummern und Datumsangaben; unkommentiert übernommen werden in der Regel alte Rechtschreibungen, Grammatikfehler, Austriazismen, falsch geschriebene Fremdwörter, falsche Groß- und Kleinschreibung am Wortbeginn
+
+Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF emendierte Fassung
 ```
 <choice>
      <sic>hatte</sic>
      <corr type="deleted"/>
 </choice>
 ```
+Herausgeber:innenstreichung; Wort- und Zeichenwiederholungen am Zeilen- bzw. Seitenumbruch werden getilgt
+
 
 Abkürzungen  
 Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-Elements als "abbreviation" codiert, die Auflösung als "expansion". In der Transkription wird die originale Schreibweise angezeigt, die Auflösung erscheint als textkritische Anmerkung.
