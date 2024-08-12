@@ -307,7 +307,7 @@ Web: Darstellung als Ziffer oder *
 "Zeichnung"
 
 `<figure><desc>` Bild, Zeichnung 
-Web: Beschreibung durch Bildunterschrift oder editorisch verfassten Freitext 
+Web: Beschreibung durch Bildunterschrift (z. B. Ansichtskarten) oder editorisch verfassten Freitext 
 
 
 [Notenbeispiele, Bilder]
@@ -389,11 +389,6 @@ Web: Text setzt in derselben Zeile unmittelbar fort.
 `<postcript>` Folgt ggf. auf den "closer", enthält mindestes einen "paragraph". 
 
 Web: Text
-
-Ansichstkarten
-
-Bei Ansichtskarten wird die Bildunterschrift transkribiert 
-`<figure><p>Blick vom Turm des neuen Rathauses nach Westen</p></figure>`
 
 ### Textbearbeitungen des Autors
 
