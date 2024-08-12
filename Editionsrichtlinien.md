@@ -216,6 +216,8 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt; LF: ausgeblendet
 
+"paragraph"
+
 `<p/>` Absatz; Paragraphen erscheinen in der Korrespondenz unterschiedlich, meist durch verschieden große Einzüge von wenigen Zeichen bist zu einer halben Zeile oder durch Abstände zwischen den Absätzen gekennzeichnet.
 
 Web: Abstand zum vorhergehenden/nachfolgenden Absatz, ohne Einzug 
@@ -232,6 +234,8 @@ Web: Horizontale Trennlinie
 
 Web: Eingerückter Paragraph
 
+"line beginning"
+
 `<lb/>` Zeilenbeginn laut originalem Zeilenfall
 
 `<g ref="#typoHyphen"/><lb break="no"/>` Worttrennung am Zeilenende mit Trennungsstrich; Trennungszeichen "-" und "=" werden vereinheitlicht.
@@ -240,6 +244,7 @@ Web: Eingerückter Paragraph
 
 Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegeben; durch dynamische Seitengestaltung und variable Seitenbreite auf verschiedenen Anzeigegeräten können zusätzliche, nicht editorisch bedingte Zeilenumbrüche entstehen. LF: Zeilenumbrüche und Abtrennungen werden aufgelöst
 
+"list"
 ```
 <list>
     <item>I. 6 Klavierstücke</item>
@@ -247,11 +252,12 @@ Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiederge
     <item>III. Pierrot lunaire.</item>
 </list>
 ```
-Listen und listenartige Kurzabschnitte; Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, welche nicht als Listen aufgefasst werden. Die einfache, gelegentlich auch zweifache Untergliederung in untergeordnete Listenpunkte wird entsprechend codiert. 
+Listen und listenartige Kurzabschnitte; Einfache, gelegentlich auch zweifache Untergliederung von Listenpunkten weitere Listen wird entsprechend codiert. Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, diese werden nicht als Listen aufgefasst.  
 
 Web: Listenpunkte erscheinen eingerückt 
 
-Tabellen werden mit dem Element "table" generiert, deren Reihen- und Spaltenanzahl durch Attribute spezifiziert werden.
+"tables"
+
 ```
 <table rows="15" cols="6">
                     <row role="label">
@@ -265,6 +271,10 @@ Tabellen werden mit dem Element "table" generiert, deren Reihen- und Spaltenanza
                     [...]
 </table>
 ```
+Tabellen und tabellenartige Abschnitte.
+
+Web: Tabellarische Textanordnung ohne Rahmung
+
 Listen und Tabellen werden möglichst als eigene Abschnitte außerhalb von Paragraphen gesetzt.
 
 Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet. Textteile (z. B. Teil eines Absatzes) können außerdem als Segmente positioniert werden. 
