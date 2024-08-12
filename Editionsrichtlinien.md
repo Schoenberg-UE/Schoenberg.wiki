@@ -233,22 +233,24 @@ Web: Horizontale Trennlinie
 Web: Eingerückter Paragraph
 
 `<lb/>` Zeilenbeginn laut originalem Zeilenfall
-`<g ref="#typoHyphen"/><lb break="no"/>` Worttrennung am Zeilenende mit Trennungsstrich; Trennungszeichen "-" und "=" werden vereinheitlicht. 
-`<lb break="no"/>' Worttrennung am Zeilenende ohne Trennungsstrich;
+
+`<g ref="#typoHyphen"/><lb break="no"/>` Worttrennung am Zeilenende mit Trennungsstrich; Trennungszeichen "-" und "=" werden vereinheitlicht.
+ 
+`<lb break="no"/>' Worttrennung am Zeilenende ohne Trennungsstrich
 
 Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegeben; durch dynamische Seitengestaltung und variable Seitenbreite auf verschiedenen Anzeigegeräten können zusätzliche, nicht editorisch bedingte Zeilenumbrüche entstehen. LF: Zeilenumbrüche und Abtrennungen werden aufgelöst
 
-
-Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Im Gegensatz zu Bindestrichen werden Trennungsstriche nicht als Text transkribiert, sondern durch das Element `<g ref="#typoHyphen"/>` repräsentiert. Die Funktion der Worttrennung wird außerdem dadurch angegeben, dass das folgende "line beginning" mit dem Attribut @break versehen wird: `<lb break="no"/>`.
-
-Listen und listenartige Textteile werden mit dem Element `<list>` ausgezeichnet, Listen können ohne Aufzählungszeichen bzw. mit Punkten oder Ziffern dargestellt werden über das Attribut @rendition="simple|bulleted|numbered"
 ```
-<list rendition="simple">
+<list>
     <item>I. 6 Klavierstücke</item>
     <item>II. Lied für Harm. Celesta u. Harfe</item>
     <item>III. Pierrot lunaire.</item>
 </list>
 ```
+Listen und listenartige Kurzabschnitte; Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, welche nicht als Listen aufgefasst werden. Die einfache, gelegentlich auch zweifache Untergliederung in untergeordnete Listenpunkte wird entsprechend codiert. 
+
+Web: Listenpunkte erscheinen eingerückt 
+
 Tabellen werden mit dem Element "table" generiert, deren Reihen- und Spaltenanzahl durch Attribute spezifiziert werden.
 ```
 <table rows="15" cols="6">
