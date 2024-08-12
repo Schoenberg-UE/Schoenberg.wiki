@@ -416,19 +416,15 @@ Web: gesperrt LF kursiv
 
 Web: hochgestellt   
 
+`<p rendition="#ll">, <p rendition="#lr">` Einfache Randanstreichung für einen Absatz, Codierung gemäß originaler Position links, rechts oder beidseitig
+
+`<p rendition="#lll">, <p rendition="#llr">` Doppelte und mehrfache Randanstreichung, Codierung gemäß originaler Position links, rechts oder beidseitig
+
+`<hi rendition="#ll>` Randanstreichungen, die weniger als einen Absatz umfassen; Codierung gemäß originaler Position links, rechts oder beidseitig
+
+Web: KT: Einfache, doppelte/mehrfache Anstreichung laut Codierung LF: kursiv
 
 
-
-Anstreichungen am Rand werden für ganze Absätze gemäß der originalen Position codiert, wobei wiederum zwischen einfacher und doppelter/mehrfacher Anstreichung differenziert wird:
-
-Anstreichung links am Rand: `<p rendition="#ll">`  
-Anstreichung rechts am Rand: `<p rendition="#lr">`  
-Doppelte Anstreichung links am Rand: `<p rendition="#lll">`  
-Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">`  
-
-Randanstreichungen, die sich nicht über ganze Absätze erstrecken, können mittels `<hi>` ausgezeichnet werden:
-
-`<hi rendition="#ll #lr>`
 
 Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen codiert werden.
 
