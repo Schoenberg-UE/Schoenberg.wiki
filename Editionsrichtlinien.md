@@ -312,7 +312,6 @@ Web: Beschreibung durch Bildunterschrift oder editorisch verfassten Freitext
 
 [Notenbeispiele, Bilder]
 
-[Digitalisate]
 
 **Brief-spezifische Textstrukturen**
 
@@ -322,15 +321,15 @@ Web: Beschreibung durch Bildunterschrift oder editorisch verfassten Freitext
 
 ``` 
 <stamp sameAs="stamp.116">
-          <orgName key="org.1">UNIVERSAL-EDITION, A.-G.</orgName>
-     <lb/><orgName key="org.96">Jos·Aibl Verlag, G. m. b. H.</orgName>
+          UNIVERSAL-EDITION, A.-G.
+     <lb/>Jos·Aibl Verlag, G. m. b. H.
      <lb/>LEIPZIG
-     <lb/><placeName key="place.2.20.8">Karlstrasse 10</placeName>
-     <lb/>WIEN<lb/>I·<placeName key="place.9.11.6.12">Karlsplatz 6</placeName>
+     <lb/>Karlstrasse 10
+     <lb/>WIEN<lb/>I·Karlsplatz 6
      <lb/>Musikvereinsgebäude
-     <lb/>Telegr. Adr.: Musikedition Wien, A. B. C. Code 5<hi rendition="#sup">th</hi> Ed.
-     <lb/>Telefon N<hi rendition="#sup #uu">o</hi> 3228, 4533·Bank-Konto: <orgName key="org.199">Oesterr. Länder-
-     <lb/>bank. Wien</orgName>. Postsparkassen Konto: 57557.
+     <lb/>Telegr. Adr.: Musikedition Wien, A. B. C. Code 5th Ed.
+     <lb/>Telefon No 3228, 4533·Bank-Konto: Oesterr. Länder-
+     <lb/>bank. Wien. Postsparkassen Konto: 57557.
 </stamp>
 ``` 
 Adressstempel und Briefköpfe; projektspezifische Erweiterung des TEI-Stamp-Elements. Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adressbestandteile und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. jeder Stempel und Briefkopf erhält einen Identifier und einen Eintrag in einem Stempelregister ( siehe dort) und wird als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Codierung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes "segment" kenntlich gemacht
@@ -341,47 +340,48 @@ Web: Textblöcke werden linksbündig und untereinander gereiht. Der gesamte Stem
 <address>
   <addrLine>Sr. Wolgeboren</addrLine>
   <addrLine>Herrn Kapellmeister</addrLine>
-  <addrLine><persName key="p_3263">Arnold Schönberg</persName>,</addrLine>
-  <addrLine><placeName key="place.2.3">Berlin<placeName/>.</addrLine>
+  <addrLine>Arnold Schönberg,</addrLine>
+  <addrLine>Berlin.</addrLine>
 </address>
 ```
-Im Zuge des Schreibakts gesetzte Adressen/Adresszeilen (inklusive Telegrammadressen, z. B. "Musikedition Wien"), können zeilenweise Ihrem ungefähren Fundort gemäß links in der 
+Im Zuge des Schreibakts gesetzte Adressen/Adresszeilen (inklusive Telegrammadressen, z. B. "Musikedition Wien")
+
+Web: Text, Positionierung in Annäherung an originalen Fundort
 
 "dateline"
 
 ```
 <dateline>
-        <placeName key="place.2.4.1">Halensee</placeName>, <date when="1905-06-15">15.VI.05</date>
+        Halensee, <date when="1905-06-15">15.VI.05</date>
 </dateline>
 ```
 Datumszeile/Datum; Das Datum wird gemäß dem originalen Fundort codiert, die originale Schreibweise wird transkribiert sowie das Datum im Standardformat JJJJ-MM-DD codiert. 
 
+Web: Text, Positionierung in Annäherung an originalen Fundort
+
 "salute"
 
+`<salute>Lieber Herr Schönberg</salute>` Grußformel; Laut TEI-Guidelines teil des "opener", projektspezifisch jedoch zwischen Brieferöffnung und dem ersten Textabsatz eingefügt, um den unterschiedlichen Formatierungen als vom Haupttext abgesetzte Anrede bzw. in die erste Zeile integrierte Floskel gerecht zu werden.
 
-Die Grußformel "salutation" wird üblicherweise in den `<opener>` inkludiert, in dieser Edition jedoch zwischen der Brieferöffnung und dem ersten Textabsatz eingefügt, um den unterschiedlichen Formatierungen als vom Haupttext abgesetzte Anrede bzw. in die erste Zeile integrierte Floskel (@rendition="inline") gerecht zu werden.
-```
-</opener>
-  <salute>Lieber Herr <persName key="p_3263">Schönberg</persName></salute>
-  <p>
-```
-```
-</opener>
- <salute>Geehrter Herr <rs type="person" key="p_1538">Direktor</rs>,</salute>
- <p rendition="#inline">
-```
-Briefschluss
+Web: Text, Positionierung in Annäherung an originalen Fundort
 
-Korrespondierend zur Brieferöffnung wird der Briefschluss "closer" als Brief-typisches Textstrukturelement ausgezeichnet. Der Briefschluss enthält eine Grußformel, Unterschrift des Verfassers/der Verfasserin und gegebenenfalls eine Datumszeile, wenn diese im Original am Briefende steht. Ohne spezifische Auszeichnung enthält der "closer" auch Angaben zu Beilagen.
+"closer"
+
 ```
 <closer>
   <salute>Hochachtungsvoll</salute>
-  <stamp>ppa. <orgName key="org.65">F. M. Geidel</orgName></stamp>
-  <signed><persName key="p_1206">Johannes Geidel</persName></signed>
+  <stamp>ppa. F. M. Geidel></stamp>
+  <signed>Johannes Geidel</signed>
   <date when="1914-06-06">6./6.1914</date>
-  2 Belagen
+  2 Beilagen
 </closer>
 ```
+Briefschluss mit Grußformel, Unterschrift des Verfassers/der Verfasserin, ggf. Stempel/Vordruck, Datumszeile, Beilagenvermerk.
+
+Web: Text, Positionierung in Annäherung an originalen Fundort
+
+`<closer rendition="#inline">` 
+
 Wie in der Brieferöffnung finden sich auch bei Briefschlüssen unterschiedliche Zeilenumbrüche zwischen letztem Absatz, Grußformel und Unterschrift. Schließt der `<closer>`unmittelbar an den letzten Absatz an, wird er mit dem Attribut @rendition=„#inline“ versehen. Zeilenumbrüche innerhalb des  `<closer>` werden mittels `</lb>` codiert. Geht die Grußformel aus einem Satz hervor ("Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn.
 ```
 <closer rendition="#inline">
