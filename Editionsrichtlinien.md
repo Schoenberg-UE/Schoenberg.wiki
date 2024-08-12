@@ -424,13 +424,9 @@ Web: hochgestellt
 
 Web: KT: Einfache, doppelte/mehrfache Anstreichung laut Codierung LF: kursiv
 
+`<hi rendition="#circle">, <hi rendition="#rectangle">` Textumrahmung rund/eckig
 
-
-Textumrahmungen können als runde `<hi rendition="#circle">`oder eckige `<hi rendition="#rectangle">` Rahmen codiert werden.
-
-
-
-Eine Kombination mehrerer Werte kann ebenfalls erfolgen z. B.: `<hi rendition="#sup #u">`
+Web: KT: Textumrahmung rund/eckig LF: kursiv
 
 **Tilgungen und Hinzufügungen**
 
