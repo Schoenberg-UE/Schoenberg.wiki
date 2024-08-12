@@ -461,7 +461,10 @@ Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, T
 
 Web: KT Darstellung als Abhakung gemäß Vorlage, LF Empfängermarkierungen ausgeblendet
 
-`<metamark function="done" hand="#XXX" spanTo="xyz">Text<anchor type="done" xmi:id="xyz">`
+`<metamark function="done" hand="#XXX" spanTo="xyz">Text<anchor type="done" xmi:id="xyz">` Abstreichung mehrzeiliger Textpassagen; Abstreichung von ganzen Briefen oder längeren Textteilen wird in der Anmerkung des Metadatenansicht mitgeteilt 
+
+Web: Markierter Text per Hover-Effekt mit einem Hintergrund hinterlegt
+
 
 ### Textauszeichnung durch Herausgeber 
 
