@@ -573,22 +573,30 @@ Web: Unterführungszeichen und [substituierte Wörter] und textkritische Anmerku
 
 ### Auszeichnung von Textinhalten
 
-Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften, sowie Verweise und Kommentare.
+Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften, Veranstaltungen sowie Verweise und Kommentare.
  
 Datumsangaben: siehe oben 
 
-Personen, Organisationen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft.  
-Sämtliche namentlich genannte Personen werden mit `<persName>` codiert und über die im Personenregister zugeordnete ID identifiziert: `<persName key="p_1538">Hertzka</persName>`; eindeutig identifizierbare, jedoch indirekt durch Titel oder Funktion angesprochene Personen erhalten eine Auszeichnung durch "reference string" `<rs @type="person" key="p_1538">Direktor</rs>`, jedoch nur bei erster Nennung bzw. wenn keine namentliche Nennung in der Quelle vorhanden ist.
+Sämtliche in der Korrespondenz direkt und indirekt genannte Personen, Organisationen, Orte, musikalische Werke und Schriften werden mit dem jeweiligen Register verknüpft. Die Codierung erfolgt nicht nur innerhalb der Brieftexte, sondern gleichlautend auch in Metadaten, Kommentaren und Registereinträgen.
 
-Organisationen: entsprechend bei namentlicher `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` bzw. indirekter `<rs type="org" key="org.178">Verein</rs>` Nennung 
+`<persName key="pers.1538">Hertzka</persName>` namentlich genannte Person
 
-Orte: `<placeName key="place.9.11">Wien</placeName>`, bei Adressen wird nicht jeder Adressbestandteil codiert, sondern die jeweils kleinstmögliche Einheit `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`
+`<rs @type="person" key="p_1538">Direktor</rs>` eindeutig identifizierbare, indirekt genannte Person; nur bei jeweils erster Nennung 
 
-Musikalische Werke: `<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>` Bei umgangssprachlicher Werktitelei ("Dmoll Quartett") umfasst das Element den gesamten Ausdruck. Bei Werken, die in mehreren Fassungen/Bearbeitungen vorliegen, umfasst die Codierung nur den Titel `<bibl sameAs="werke.16">Gurrelieder</bibl>`-Klavierauszug. Indirekte Nennung (z. B. "das Sextett") wird lediglich beim ersten Auftreten ausgezeichnet.
+`<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` namentlich genannte Organisation
 
-Schriften: `<bibl sameAs="schriften.1">Harmonielehre</bibl>`
+`<rs type="org" key="org.178">Verein</rs>` eindeutig identifizierbare, indirekt genannte Organisation; nur bei jeweils erster Nennung
 
-Diese Auszeichnungsarten werden nicht nur innerhalb der Brieftexte, sondern gleichlautend auch in Metadaten, Kommentaren und Registereinträgen verwendet.
+`<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`, Ort; bei Adressen wird nicht jeder Adressbestandteil codiert, sondern die jeweils kleinste genannte Einheit
+
+`<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>` Musikalisches Werk; Bei umgangssprachlicher Werktitelei ("Dmoll Quartett") umfasst das Element den gesamten Ausdruck. Bei Werken, die in mehreren Fassungen/Bearbeitungen vorliegen, umfasst die Codierung nur den Titel `<bibl sameAs="werke.16">Gurrelieder</bibl>`-Klavierauszug. Indirekte Nennung (z. B. "das Sextett") wird lediglich beim ersten Auftreten ausgezeichnet.
+
+`<bibl sameAs="schriften.1">Harmonielehre</bibl>` Schrift 
+
+`<ref target="event.1"/>` Veranstaltung
+
+Web: Link zum jeweiligen Registereintrag
+
 
 **Verweise**  
 Im Brieftext genannte Schreiben werden, wenn möglich, verlinkt:  
