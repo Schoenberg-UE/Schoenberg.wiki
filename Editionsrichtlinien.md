@@ -277,17 +277,26 @@ Web: Tabellarische Textanordnung ohne Rahmung
 
 Listen und Tabellen werden möglichst als eigene Abschnitte außerhalb von Paragraphen gesetzt.
 
-Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet. Textteile (z. B. Teil eines Absatzes) können außerdem als Segmente positioniert werden. 
-```
-zentriert: <p rendition="#c">
-rechts: <p rendition="#r">
-links: <p rendition="#l">
-
-Segment <seg rendition=#c>
+**Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Abweichungen hiervon werden gemäß der Vorlage mittels @rendition ausgezeichnet. Textteile (z. B. Teil eines Absatzes) können außerdem als Segmente positioniert werden. **
+**```**
+**zentriert: <p rendition="#c">**
+**rechts: <p rendition="#r">**
+**links: <p rendition="#l">**
 ```
 
-Anmerkungen des Autors oder eines zeitgenössischen Bearbeiters werden nicht nach ihrer Platzierung auf dem Manuskript positioniert, sondern an der Textstelle, auf die sich die Anmerkung tatsächlich bezieht. Ort (Attribut @place="mTop|left|right|mBottom|inline|across") und Urheber (@hand="#author|#addressee", eine dritte Person p_1234) der Anmerkung werden als textkritischer Kommentar ausgewiesen. `<note place="left" hand="p_1234">`. An entsprechender Stelle wird ein Stiftsymbol angezeigt über das die Anmerkung als Pop-up am linken Rand aufgerufen werden kann. Ist ein inhaltlicher Bezug nicht klar zuordenbar (z. B. private Grüße von UE-Mitarbeiter:innen), wird die Anmerkung am unteren Seitenrand positioniert. Bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele `<anchor>` markiert und mittels `<note target="[...]"/>` angesteuert.
+"segment"
+
+`<seg>` Segment; Textteil, dessen Eigenschaften sich von seiner übergeordneten Struktur (z.B. Absatz) unterscheiden
+
+Web: Darstellung gemäß definierter Attribute
+
+"Anmerkungen"
+
+`<note place= place="mTop|left|right|mBottom|inline|across" hand="pers.123">` Anmerkungen von Autor:in, Empfänger:in oder anderen zeitgenössischen Bearbeiter:innen; Positionierung an der Textstelle, auf die sich die Anmerkung bezieht. Die Platzierung auf dem Manuskript wird als Attribut codiert. Die häufig entlang dem Seitenrand und daher zum Haupttext um 90 Grad abweichende Schreibrichtung wird nicht erfasst. Ist ein konkreter inhaltlicher Bezug nicht festzustellen, erfolgt die Positionierung am Seitenende. 
+Bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele `<anchor>` markiert und mittels `<note target="[...]"/>` angesteuert.
 Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies an Ort und Stelle als Text eingefügt sowie durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichnet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
+
+Web: Click auf ein Stift-Symbol öffnet ein Pop-up Fenster, welches die Anmerkung samt Positionsangabe enthält. Weiterer Click schließt das Fenster wieder. 
 
 Zeichnungen werden nicht als Bild wiedergegeben, sondern durch Beschreibung mitgeteilt: `<figure><desc>Bleistiftzeichnung von unbekannter Hand</desc></figure>`
 
