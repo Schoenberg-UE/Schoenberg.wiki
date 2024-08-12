@@ -498,10 +498,16 @@ Punkte oder Striche, die gelegentlich in Tabellen die räumliche Zuordnung klär
 
 **Textauszeichnungen**
 
-Unlesbarer Text    
-Buchstaben und Wörter, die durch Papierschäden oder Streichung nicht entziffert und auch nicht aus dem Kontext erschlossen werden können, werden als `<gap>` ausgezeichnet, wobei möglichst die an Anzahl der fehlenden Zeichen/Wörter angegeben werden soll. Die Darstellung erfolgt durch "[...]" und textkritische Anmerkung.
-Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="char"/>`
-Durchstreichung, Text darunter unleserlich: `<del rendition="#s"><gap reason="illegible" quantity="2" unit="char"/></del>`
+"Unlesbarer Text"    
+
+`<gap reason="lost" quantity="2" unit="char|word"/>` Buchstaben/Wörter in angegebener Anzahl, die durch Papierschäden nicht entziffert und auch nicht aus dem Kontext erschlossen werden können
+
+Web: Anzeige "[...]" und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+
+`<del rendition="#s"><gap reason="illegible" quantity="2" unit="char"/></del>` durch Durchstreichung unleserliche Buchstaben/Wörter in angegebener Anzahl
+ 
+ Web: Anzeige "[...]" und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+
 
 Unsichere Lesart  
 `<unclear reason="illegible" cert="high|medium|low|unknown">` 
