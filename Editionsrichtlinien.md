@@ -284,8 +284,6 @@ Tabellen und tabellenartige Abschnitte
 
 Web: Tabellarische Textanordnung ohne Rahmung
 
-Listen und Tabellen werden möglichst als eigene Abschnitte außerhalb von Paragraphen gesetzt.
-
 "segment"
 
 `<seg>` Segment; Textteil, dessen Eigenschaften sich von seiner übergeordneten Struktur (z.B. Absatz) unterscheiden
@@ -295,8 +293,6 @@ Web: Darstellung gemäß definierter Attribute
 "Anmerkungen"
 
 `<note place= place="mTop|left|right|mBottom|inline|across" hand="pers.123">` Anmerkungen von Autor:in, Empfänger:in oder anderen zeitgenössischen Bearbeiter:innen; Positionierung an der Textstelle, auf die sich die Anmerkung bezieht. Die Platzierung auf dem Manuskript wird als Attribut codiert. Die häufig entlang dem Seitenrand und daher zum Haupttext um 90 Grad abweichende Schreibrichtung wird nicht erfasst. Ist ein konkreter inhaltlicher Bezug nicht festzustellen, erfolgt die Positionierung am Seitenende. 
-Bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele `<anchor>` markiert und mittels `<note target="[...]"/>` angesteuert.
-Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies an Ort und Stelle als Text eingefügt sowie durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichnet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
 
 Web: Click auf ein Stift-Symbol öffnet ein Pop-up Fenster, welches die Anmerkung samt Positionsangabe enthält. Weiterer Click schließt das Fenster wieder. LF: Anmerkungen von Empfänger oder Unbekannt werden ausgeblendet
 
@@ -463,7 +459,7 @@ Web: KT Darstellung als Abhakung gemäß Vorlage, LF Empfängermarkierungen ausg
 
 `<metamark function="done" hand="#XXX" spanTo="xyz">Text<anchor type="done" xmi:id="xyz">` Abstreichung mehrzeiliger Textpassagen; Abstreichung von ganzen Briefen oder längeren Textteilen wird in der Anmerkung des Metadatenansicht mitgeteilt 
 
-Web: Markierter Text per Hover-Effekt mit einem Hintergrund hinterlegt
+Web: Markierter Text per Hover-Effekt mit einem Hintergrund unterlegt
 
 
 ### Textauszeichnung durch Herausgeber 
@@ -474,9 +470,9 @@ Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Tren
 
 Endsilbenverschleifungen werden stillschweigend aufgelöst.
 
-Mehrere Zeilen zusammenfassende geschweifte Klammern werden nicht transkribiert.
+Mehrere Zeilen zusammenfassende geschweifte Klammern werden nicht transkribiert, eckige Klammern werden als runde Klammern übertragen.
  
-Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von originaler Abstand- und Zeichenlänge normalisiert.
+Bindestrich (Minus) und Gedankenstrich (`&#8211;`) werden unabhängig von originaler Abstand- und Zeichenlänge normalisiert. 
 
 Bei der Bezeichnung von Geldbeträgen (z.B. 1000.--) wird unabhängig von Anzahl und Länge der Striche ein Halbgeviertstrich gesetzt.
 
@@ -494,9 +490,11 @@ Ersatzweise in Typoskripten verwendete Zeichen, wie z. B. "l" statt "1" oder "o"
 
 Eingefügte Formatierungszeichen werden in die jeweilige Formatierung aufgelöst.
  
-Zeichenabstände werden normiert: "!" ohne Abstand; Abkürzungen, Sonderzeichen, Abkürzungen, Namenskürzel und Symbole mit Abstand ("d. h."), Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall normiert zu "12.5.1913". Abkürzungen ohne Punkt (z. B. PT, UE) werden originalgetreu übernommen, ebenso Abkürzungen für Institutionen, Eigennamen und Länder.
+Zeichenabstände werden normiert: handschriftliche Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall und in Typoskripten normiert zu "12.5.1913"; "!" und andere Satzzeichen ohne Abstand zum vorhergehenden Wort; Sonderzeichen, Abkürzungen, Namenskürzel und Symbole mit Abstand ("d. h."),  Abkürzungen ohne Punkt (z. B. PT, UE) werden originalgetreu übernommen, ebenso Abkürzungen für Institutionen, Eigennamen und Länder.
 
-In Manuskripten, die in Kurrentschrift verfasst sind, verwendet Schönberg lateinische Schrift für Eigennamen, Werktitel und Orte. Diese Schriftwechsel werden in der Transkription nicht berücksichtigt.
+In Manuskripten, die in Kurrentschrift verfasst sind, verwendet Schönberg häufig lateinische Schrift für Eigennamen, Werktitel und Orte. Diese Schriftwechsel werden in der Transkription nicht berücksichtigt.
+
+Punkte oder Striche, die gelegentlich in Tabellen die räumliche Zuordnung klären sollen, werden nicht transkribiert. 
 
 **Textauszeichnungen**
 
