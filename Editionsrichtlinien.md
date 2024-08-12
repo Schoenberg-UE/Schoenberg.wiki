@@ -198,7 +198,9 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 `<div type="letter">` Oberste Gliederungsebene der Transkription, welche meist den gesamten Brieftext umschließt
 
-`<div type="writingSession" n="1">` Differenzierung von Schreibakten innerhalb des Briefes
+`<div type="writingSession" n="1">` Differenzierung von Schreibakten innerhalb des Briefes.
+
+<div type="writingSession" n="1" hand=“pers.123“> Schreibakte, die anderen Personen als dem/der Autor:in zugeordnet werden können z.B. Den Geschäftsbriefen gelegentlich handschriftlich hinzugefügte Grüße von UE-Mitarbeiter:innen) 
 
 `<div hand="pers.123">` Abschnitte verschiedener Briefschreiber:innen
 
@@ -208,18 +210,34 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 "page beginning"
 
-`<pb n="1" xml:id="p.1"/>` Beginn einer neuen Seite mit fortlaufender Seitenzahl, Verweis auf das Digitalisat der jeweiligen Seite; Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. 
+`<pb n="1" xml:id="p.1"/>` Beginn einer neuen Seite, fortlaufende Seitenzahl; Verweis auf das Digitalisat der jeweiligen Seite; Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. 
 
 `<pb n="3" sameAs="#p.1"/>`. Fortsetzung eines auf der verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
 
-Web: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
+Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt; LF: ausgeblendet
 
-Seitenwechsel der Vorlage werden jeweils am Beginn der Seite mit einem leeren "page beginning"-Element ausgezeichnet, dessen Attribut "@n" enthält die Seitenzahl, das Attribut "xml:id" verweist auf das Digitalisat der jeweiligen Seite: `<pb n="1" xml:id="p_1"/>` Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. Wird ein auf der verso-Seite begonnene Text recto fortgesetzt, lautet die Codierung `<pb n="3" sameAs="#p.1"/>`.
+`<p/>` Absatz; Paragraphen erscheinen in der Korrespondenz unterschiedlich, meist durch verschieden große Einzüge von wenigen Zeichen bist zu einer halben Zeile oder durch Abstände zwischen den Absätzen gekennzeichnet.
 
-Absätze werden getreu der Vorlage als "paragraph" (`<p/>`) ausgezeichnet und einheitlich durch vertikalen Abstand zum vorhergehenden/nachfolgenden Absatz kenntlich gemacht. Vom Autor gesetzte Trennlinien und andere Markierungen von Absätzen werden einheitlich als 
-`<milestone unit="section" rendition="#hr"/>`codiert und als horizontale Trennlinie dargestellt.
+Web: Abstand zum vorhergehenden/nachfolgenden Absatz, ohne Einzug 
 
-Längere Zitate von mindestens einem Absatz im Umfang werden als `<quote rendition="blockquote">`ausgezeichnet und im Layout eingerückt dargestellt.
+<p rendition=“inline“/> Absatz, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt (z. B. Grußformel)
+
+Web: Text setzt in derselben Zeile unmittelbar fort.
+
+`<milestone unit="section" rendition="#hr"/>` Trennlinien und andere graphische Markierungen von Textabschnitten
+
+Web: Horizontale Trennlinie
+
+`<quote rendition="blockquote">` Längere Zitate vom Umfang eines Absatzes; in den Fließtext integrierte Zitate werden nicht eigens codiert.
+
+Web: Eingerückter Paragraph
+
+`<lb/>` Zeilenbeginn laut originalem Zeilenfall
+`<g ref="#typoHyphen"/><lb break="no"/>` Worttrennung am Zeilenende mit Trennungsstrich; Trennungszeichen "-" und "=" werden vereinheitlicht. 
+`<lb break="no"/>' Worttrennung am Zeilenende ohne Trennungsstrich;
+
+Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegeben; durch dynamische Seitengestaltung und variable Seitenbreite auf verschiedenen Anzeigegeräten können zusätzliche, nicht editorisch bedingte Zeilenumbrüche entstehen. LF: Zeilenumbrüche und Abtrennungen werden aufgelöst
+
 
 Das leere Element "line beginning" `<lb/>` markiert den Zeilenbeginn. Im Original als Trennungsstriche verwendete "=" Zeichen werden als einfache Trennungsstriche wiedergegeben. Im Gegensatz zu Bindestrichen werden Trennungsstriche nicht als Text transkribiert, sondern durch das Element `<g ref="#typoHyphen"/>` repräsentiert. Die Funktion der Worttrennung wird außerdem dadurch angegeben, dass das folgende "line beginning" mit dem Attribut @break versehen wird: `<lb break="no"/>`.
 
