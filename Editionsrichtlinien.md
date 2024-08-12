@@ -457,11 +457,11 @@ Hinzugefügter Text ersetzt einen gestrichenen
 
 Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; LF emendierte Fassung
 
-`<metamark function="done" hand="#pers.123">&#10003;|&#9123;|&#9126;</metamark>` Abhaken; meist vom Empfänger, der Empfängerin als erledigt gekennzeichneter TExt
+`<metamark function="done" hand="#pers.123">&#10003;|&#9123;|&#9126;</metamark>` Abhaken; meist vom Empfänger/der Empfängerin als erledigt gekennzeichneter Text
 
-Web KT Darstellung gemäß Vorlage, LF Empfängermarkierungen ausgeblendet
+Web: KT Darstellung als Abhakung gemäß Vorlage, LF Empfängermarkierungen ausgeblendet
 
-<metamark function="done" hand="#XXX" spanTo="xyz"> <anchor type="done" xmi:id="xyz">
+`<metamark function="done" hand="#XXX" spanTo="xyz">Text<anchor type="done" xmi:id="xyz">`
 
 ### Textauszeichnung durch Herausgeber 
 
