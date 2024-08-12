@@ -618,19 +618,18 @@ Kommentare werden vom Element "arbitrary segment" mit Attribut @type="comment" u
 
 ### Register
 
-In der Online-Ausgabe erfüllen die Register weitreichendere Funktionen als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, musikalischen Werken, Schriften, Orten und Stempeln/Vordrucken: Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
+In der digitalen Edition erfüllen die Register weitreichendere Funktionen als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, musikalischen Werken, Schriften, Orten und Stempeln/Vordrucken: Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
 
 **Personen**
 
-Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel GND). Zusätzliche "identifier" können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten Standardnamen erfassen können, sondern auch "birthname" "pseudonym" und "referencemark" (Mitarbeiter:innenkürzel). Aufgenommen werden auch Geburts- und Sterbedatum sowie -ort. Das Element `<occupation>` umfasst möglichst normalisierte Berufsbezeichnungen, mittels `<affiliation>` wird eine Verknüpfung zwischen Personen und Organisationen hergestellt. `<note>` bietet Platz für Kurzbiographien, die insbesondere auf Informationen zur Beziehung zu Arnold Schönberg und zum Gegenstand der Korrespondenz fokussiert sind. Die Ausführlichkeit der Einträge richtet sich nach Bedeutung und Häufigkeit der Erwähnung der jeweiligen Person sowie Verfügbarkeit und Zugänglichkeit von Daten; Kurzbiographien werden nur für ausgewählte Personen bereitgestellt. 
 ```
-<person xml:id="p_1538">
+<person xml:id="pers.1538">
     <idno type="uri">http://d-nb.info/gnd/116755121</idno>
     <idno type="uri">https://musiklexikon.ac.at/0xc1aa5576_0x00025509</idno>
     <persName type="reg><surname>Hertzka</surname><forename>Emil</forename></persName>
     <persName type="alt" subtype="birthname">[   ]</persName>
     <persName type="alt" subtype="pseudonym">[   ]</persName>
-    <persName type="alt" subtype="referencemark">Dir. H.[check]</persName>
+    <persName type="alt" subtype="referencemark">D</persName>
     <birth>
         <date when="1869-08-03"/>
         <placeName>Pest</placeName>
@@ -643,12 +642,13 @@ Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenban
         <term ref="http://www.wikidata.org/entity/Q222836">Musikverleger</term>
     </occupation>
     <affiliation key="org.1">Universal-Edition</affiliation>
-    <note>Studierte Chemie, nebenbei auch Musikwissenschaft und Literatur an der Universität Wien, musste jedoch das Chemiestudium krankheitshalber aufgeben. 1893 in den Musikverlag von <persName key="p_4066">Josef Weinberger</persName> eingetreten, wechselte 1901 in die soeben als Aktiengesellschaft gegründete <orgName key="org.1">Universal-Edition</orgName>. Seit 1908 im Verwaltungsrat, wurde er zugleich offiziell zum geschäftsführenden Direktor des Verlages bestellt. Unter seiner Leitung führte die <orgName key="org.1">UE</orgName> nicht nur hochwertige Neuausgaben des klassisch-romantischen Repertoires im Programm, sondern etablierte sich als führender Verlag für zeitgenössische Musik. Aufgrund gesundheitlicher Probleme teilte Hertzka sich die Position des Direktors ab 1931 mit <persName key="p_1750">Alfred Kalmus</persName> und <persName key="p_4190">Hugo Winter</persName>.</note>
-</person>
+   </person>
 ```
-**Organisationen**
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel [GND](https://portal.dnb.de/opac.htm)). Zusätzliche Identifikatoren können inkludiert werden, werden sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten Standardnamen erfassen können, sondern auch Geburtsname, Pseudonym und Bezugszeichen von UE-Mitarbeiter:innen. Aufgenommen werden auch Geburts- und Sterbedatum sowie -ort, normalisierte Berufsbezeichnungen sowie Verknüpfungen zwischen Personen und Organisationen. 
 
-Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften. Jeder `<org>`-Eintrag wird mit einer @xml:id sowie mit einem Attribut @type versehen, welches die jeweilige Organisation als "ensemble", "theatre", "publisher", "agency", "association", "education", "business", "journal", "collectingsociety" oder "other" kategorisiert. Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen, Standort(e) gemäß Ortsregister sowie ein `<note>`-Element für frei formulierte Angaben zur Organisation vor. Letztere werden optional nur für wesentliche Organisationen und für die Korrespondenz relevante Sachverhalte bereitgestellt.
+Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu referenzierten Briefen und anderen Registern
+
+**Organisationen**
 
 ```
 <org xml:id="org.1" type="publisher">
@@ -663,9 +663,12 @@ Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und
  <note>[Information zur UE]</note> 
 </org>
 ```
+Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (ensemble, theatre, publisher, agency, association, education, business, journal, collectingsociety, other). Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen, Standort(e) gemäß Ortsregister vor.
+
+Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu referenzierten Briefen und anderen Registern
+
 **Orte** 
  
-Die Einträge des Ortsregisters sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder `<place>`-Eintrag wird mit einer @xml:id spezifiziert, die in der Zifferfolge die Position innerhalb der Hierarchie ausdrückt, sowie mit einem @type versehen, der die semantische Definition als "country", "settlement", "district" oder "building" festlegt. Jeder einzelne dieser Einträge wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank "GeoNames" codiert.
  ```
 <place xml:id="place.2.4" type="settlement">
     <placeName type="reg">Berlin-Wilmersdorf</placeName>
@@ -676,6 +679,10 @@ Die Einträge des Ortsregisters sind in einer hierarchischen Struktur gegliedert
     <idno type="uri">http://sws.geonames.org/2808473</idno>
 </place>
 ```
+Die Einträge des Ortsregisters sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (country, settlement, district, building) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bei gleichzeitiger Unschärfe hinsichtlich historischer geopolitischer Veränderungen im Korrespondenzzeitraum.
+
+Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Landkarte Verlinkung zu referenzierten Briefen 
+
 
 **Musikalische Werke**
 
