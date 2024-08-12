@@ -240,7 +240,7 @@ Web: Eingerückter Paragraph
 
 `<g ref="#typoHyphen"/><lb break="no"/>` Worttrennung am Zeilenende mit Trennungsstrich; Trennungszeichen "-" und "=" werden vereinheitlicht.
  
-`<lb break="no"/>' Worttrennung am Zeilenende ohne Trennungsstrich
+`<lb break="no"/>` Worttrennung am Zeilenende ohne Trennungsstrich
 
 Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegeben; durch dynamische Seitengestaltung und variable Seitenbreite auf verschiedenen Anzeigegeräten können zusätzliche, nicht editorisch bedingte Zeilenumbrüche entstehen. LF: Zeilenumbrüche und Abtrennungen werden aufgelöst
 
@@ -271,7 +271,7 @@ Web: Listenpunkte erscheinen eingerückt
                     [...]
 </table>
 ```
-Tabellen und tabellenartige Abschnitte.
+Tabellen und tabellenartige Abschnitte
 
 Web: Tabellarische Textanordnung ohne Rahmung
 
@@ -296,9 +296,17 @@ Web: Darstellung gemäß definierter Attribute
 Bezieht sich eine Anmerkung auf mehrere Textstellen, werden diese als Verweisziele `<anchor>` markiert und mittels `<note target="[...]"/>` angesteuert.
 Ist in der Vorlage ein Einweisungszeichen vorhanden, wird dies an Ort und Stelle als Text eingefügt sowie durch ein "metamark"-Element innerhalb der Anmerkung ausgezeichnet `<note place="right" hand="#addressee"><metamark>1)</metamark> Text</note>`
 
-Web: Click auf ein Stift-Symbol öffnet ein Pop-up Fenster, welches die Anmerkung samt Positionsangabe enthält. Weiterer Click schließt das Fenster wieder. 
+Web: Click auf ein Stift-Symbol öffnet ein Pop-up Fenster, welches die Anmerkung samt Positionsangabe enthält. Weiterer Click schließt das Fenster wieder. LF: Anmerkungen von Empfänger oder Unbekannt werden ausgeblendet
 
-Zeichnungen werden nicht als Bild wiedergegeben, sondern durch Beschreibung mitgeteilt: `<figure><desc>Bleistiftzeichnung von unbekannter Hand</desc></figure>`
+`<metamark>1)</metamark>; <metamark/>` Einweisungszeichen bei Anmerkungen; Ziffern werden originalgetreu erfasst, andere Zeichen standardisiert
+
+Web: Darstellung als Ziffer oder *
+
+"Zeichnung"
+
+`<figure><desc>` Bild, Zeichnung 
+Web: Beschreibung durch Bildunterschrift oder editorisch verfassten Freitext 
+
 
 [Notenbeispiele, Bilder]
 
