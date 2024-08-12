@@ -430,27 +430,32 @@ Web: KT: Textumrahmung rund/eckig LF: kursiv
 
 **Tilgungen und Hinzufügungen**
 
-Tilgungen und Hinzufügungen gelten ohne zusätzliches Attribut als Änderungen durch den/die Autor:in und können durch das Attribut @hand="#addressee|p_123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.  
-Tilgung  
-`<del rendition="#s">`durch Streichung:   
-`<del rendition="#ow">` durch Überschreibung: 
-`<del rendition="#x">`durch Änderung der Position:  
-Hinzufügungen    
-Über der Zeile: `<add place="superlinear">`  
-Unter der Zeile: `<add place="sublinear">`  
-Innerhalb der Zeile: `<add place="intralinear">`   
-Rechts der Zeile: `<add place="right">`   
-Links der Zeile: `<add place="left">`  
-Über den ursprünglichen Text: `<add place="across">`  
+"Tilgung"  
 
-Soll ein hinzugefügter Text einen gestrichenen ersetzen, werden "deletion" und "addition" in einem "substitution"-Element zusammengefasst:
+`<del rendition="#s">` Tilgung durch Streichung; die Art der Durchstreichung wird nicht codiert; Tilgungen gelten ohne zusätzliches Attribut als Änderungen durch den/die Autor:in und können durch das Attribut @hand="#addressee|pers.123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.    
+
+Web: Standardisierte Darstellung der Durchstreichung LF emendierte Fassung
+
+`<del rendition="#ow">` Tilgung durch Überschreibung 
+
+Web: KT Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; LF emendierte Fassung
+
+"Hinzufügungen"
+    
+`<add place="superlinear">, <add place="sublinear">, <add place="intralinear">, <add place="right">, <add place="left">, <add place="across">`  Einfügung über der Zeile, unter der Zeile, innerhalb der Zeile, rechts der Zeile, links der Zeile, über den ursprünglichen Text 
+
+Web: Einfügung innerhalb der Zeile, Textkritische Anmerkung durch Hover-Effekt; LF emendierte Fassung
+
+
 ```
 <subst>
   <del rendition="#s">das</del> 
   <add place="superlinear">etwas</add>
 </subst>
 ```
-Der getilgte Text wird durchgestrichen angezeigt, die Hinzufügung direkt daran anschließend innerhalb der Zeile eingefügt. Die Art der Tilgung bzw. Hinzufügung wird in einem Kommentarfenster erläutert. Bei Überschreibungen erscheint die korrigierte Fassung in der Transkription, der ursprüngliche Text wird durch ein Kommentarfenster vermittelt.
+Hinzugefügter Text ersetzt einen gestrichenen
+
+Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; LF emendierte Fassung
 
 Zeichen, die einen Text "abhaken" bzw. als erledigt markieren werden einheitlich mit linker `&#9123;` bzw. rechter `&#9126;` unterer Klammer dargestellt
 
