@@ -515,7 +515,7 @@ Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfens
 "Herausgeber:innenergänzung/ -streichung"
 `<supplied cert="high|low">` Herausgeber:innenergänzungen von fehlenden Wörtern oder Buchstaben, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig;  
 
-Web: [ergänzter Text] 
+Web: [ergänzter Text] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF: emendierte Fassung
 
 ```
 <choice>
@@ -534,18 +534,23 @@ Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfens
 ```
 Herausgeber:innenstreichung; Wort- und Zeichenwiederholungen am Zeilen- bzw. Seitenumbruch werden getilgt
 
+Web: [getilgter Text] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF emendierte Fassung
+
 
 Abkürzungen  
 Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-Elements als "abbreviation" codiert, die Auflösung als "expansion". In der Transkription wird die originale Schreibweise angezeigt, die Auflösung erscheint als textkritische Anmerkung.
 ```
 <choice>
-     <abbr>P.T.</abbr>
-     <expan>pleno titulo</expan>
+     <abbr>à. C.</abbr>
+     <expan>à Conto</expan>
 </choice>
 ```
-Normalisierung
+Auflösung von Abkürzungen, erfolgt nur bei nicht allgemein verständlichen Abkürzungen
 
-Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus Gründen der technischen Weiterverarbeitung mit normalisierten Instrumentenbezeichnungen codiert. Diese werden in der Webansicht nicht angezeigt. Die Codierung unterscheidet zwischen originaler Schreibweise und "regularization". 
+Web: Auflösung in durch Hover-Effekt aktiviertem Kommentarfenster LF emendierte Fassung
+
+"Normalisierung Instrumente"
+
 ```
 <choice>
   <orig>Clar.</orig>
@@ -553,21 +558,19 @@ Abkürzungen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus G
 </choice>
 ```
 
-Einen Sonderfall einer Abkürzung stellen die von Schönberg häufig verwendeten Unterführungszeichen dar, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen (insbesondere in der Lesefassung) führen können. Hierfür wird eine Codierung als "ellipsis" gewählt, es werden sowohl die Unterführungszeichen (`&#12291;`) angezeigt, als auch die substituierten Wörter in eckigen Klammern ergänzt.
+Abkürzungen/unterschiedliche Schreibweisen von Instrumentenbezeichnungen werden nicht aufgelöst, jedoch aus Gründen der technischen Weiterverarbeitung mit normalisierten Instrumentenbezeichnungen codiert. 
+
 ```
 <ellipsis>
    <metamark function="ellipsis">&#12291;</metamark>
    <supplied>Kronen</supplied>
 </ellipsis>
 ```
-Korrektur  
-Offensichtliche Fehler des/der Autors/Autorin können korrigiert werden, wenn dies zum Leseverständnis notwendig erscheint. Innerhalb des `<choice>`-Elementes wird die falsche Schreibweise mit `<sic>`, die korrigierte mit `<corr cert="high|medium|low">` ausgezeichnet.
-```
-<choice>
-   <sic>to</sic>
-   <corr cert="high">too</corr>
-</choice>
-```
+
+Unterführungszeichen; Schönberg verwendet häufig Unterführungszeichen als abgekürzte Schreibweise, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen führen können. Die Transkription des Unterführungszeichens wird deshalb durch eine Codierung der substituierten Wörter ergänzt.
+
+Web: Unterführungszeichen und [substituierte Wörter] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF emendierte Fassung
+
 ### Auszeichnung von Textinhalten
 
 Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften, sowie Verweise und Kommentare.
