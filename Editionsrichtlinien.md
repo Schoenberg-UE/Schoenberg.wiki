@@ -435,7 +435,7 @@ Web: Standardisierte Darstellung der Durchstreichung
 
 `<del rendition="#ow">` Tilgung durch Überschreibung 
 
-Web: KT Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb der Zeile, textkritische Anmerkung in Tooltipp 
+Web: Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb der Zeile, textkritische Anmerkung in Tooltipp 
 
 "Hinzufügungen"
     
@@ -454,7 +454,7 @@ Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, t
 
 `<metamark function="done" hand="#pers.123">&#10003;|&#9123;|&#9126;</metamark>` Abhaken; meist vom Empfänger/der Empfängerin als erledigt gekennzeichneter Text
 
-Web: KT Darstellung als Abhakung gemäß Vorlage
+Web: Darstellung als Abhakung gemäß Vorlage
 
 `<metamark function="done" hand="#XXX" spanTo="xyz">Text<anchor type="done" xmi:id="xyz">` Abstreichung mehrzeiliger Textpassagen; Abstreichung von ganzen Briefen oder längeren Textteilen wird in der Anmerkung des Metadatenansicht mitgeteilt 
 
