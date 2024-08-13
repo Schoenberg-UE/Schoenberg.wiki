@@ -435,14 +435,13 @@ Web: Standardisierte Darstellung der Durchstreichung
 
 `<del rendition="#ow">` Tilgung durch Überschreibung 
 
-Web: KT Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; 
+Web: KT Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb der Zeile, textkritische Anmerkung in Tooltipp 
 
 "Hinzufügungen"
     
 `<add place="superlinear">, <add place="sublinear">, <add place="intralinear">, <add place="right">, <add place="left">, <add place="across">`  Einfügung über der Zeile, unter der Zeile, innerhalb der Zeile, rechts der Zeile, links der Zeile, über den ursprünglichen Text 
 
-Web: Einfügung innerhalb der Zeile, Textkritische Anmerkung durch Hover-Effekt
-
+Web: Einfügung innerhalb der Zeile, textkritische Anmerkung in Tooltipp
 ```
 <subst>
   <del rendition="#s">das</del> 
@@ -451,7 +450,7 @@ Web: Einfügung innerhalb der Zeile, Textkritische Anmerkung durch Hover-Effekt
 ```
 Hinzugefügter Text ersetzt einen gestrichenen
 
-Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; 
+Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, textkritische Anmerkung in Tooltipp
 
 `<metamark function="done" hand="#pers.123">&#10003;|&#9123;|&#9126;</metamark>` Abhaken; meist vom Empfänger/der Empfängerin als erledigt gekennzeichneter Text
 
@@ -502,21 +501,21 @@ Punkte oder Striche, die gelegentlich in Tabellen die räumliche Zuordnung klär
 
 `<gap reason="lost" quantity="2" unit="char|word"/>` Buchstaben/Wörter in angegebener Anzahl, die durch Papierschäden nicht entziffert und auch nicht aus dem Kontext erschlossen werden können
 
-Web: Anzeige "[...]" und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+Web: Anzeige "[...]" und textkritische Anmerkung in Tooltipp
 
 `<del rendition="#s"><gap reason="illegible" quantity="2" unit="char"/></del>` durch Durchstreichung unleserliche Buchstaben/Wörter in angegebener Anzahl
  
- Web: Anzeige "[...]" und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+ Web: Anzeige "[...]" und textkritische Anmerkung in Tooltipp
 
 "Unsichere Lesart"  
 `<unclear reason="illegible" cert="high|low">` Unsichere Lesart, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig
 
-Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+Web: textkritische Anmerkung in Tooltipp
 
 "Herausgeber:innenergänzung/ -streichung"
 `<supplied cert="high|low">` Herausgeber:innenergänzungen von fehlenden Wörtern oder Buchstaben, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig;  
 
-Web: [ergänzter Text] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+Web: [ergänzter Text] und textkritische Anmerkung in Tooltipp
 
 ```
 <choice>
@@ -526,7 +525,7 @@ Web: [ergänzter Text] und textkritische Anmerkung in durch Hover-Effekt aktivie
 ```
 Herausgeber:innenkorrektur, erfolgt nur bei sinnstörenden Fehlern, falschen Opuszahlen, Hausnummern und Datumsangaben; unkommentiert übernommen werden in der Regel alte Rechtschreibungen, Grammatikfehler, Austriazismen, falsch geschriebene Fremdwörter, falsche Groß- und Kleinschreibung am Wortbeginn
 
-Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+Web: textkritische Anmerkung in Tooltipp
 ```
 <choice>
      <sic>hatte</sic>
@@ -535,7 +534,7 @@ Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfens
 ```
 Herausgeber:innenstreichung; Wort- und Zeichenwiederholungen am Zeilen- bzw. Seitenumbruch werden getilgt
 
-Web: [getilgter Text] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+Web: [getilgter Text] und textkritische Anmerkung in Tooltipp
 
 
 Abkürzungen  
@@ -548,7 +547,7 @@ Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-El
 ```
 Auflösung von Abkürzungen, erfolgt nur bei nicht allgemein verständlichen Abkürzungen
 
-Web: Auflösung in durch Hover-Effekt aktiviertem Kommentarfenster
+Web: Auflösung in Tooltipp
 
 "Normalisierung Instrumente"
 
@@ -570,7 +569,8 @@ Abkürzungen/unterschiedliche Schreibweisen von Instrumentenbezeichnungen werden
 
 Unterführungszeichen; Schönberg verwendet häufig Unterführungszeichen als abgekürzte Schreibweise, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen führen können. Die Transkription des Unterführungszeichens wird deshalb durch eine Codierung der substituierten Wörter ergänzt.
 
-Web: Unterführungszeichen und [substituierte Wörter] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
+Web: Unterführungszeichen und [substituierte Wörter] und textkritische Anmerkung in Tooltipp
+
 ### Auszeichnung von Textinhalten
 
 Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften, Veranstaltungen sowie Verweise und Kommentare.
