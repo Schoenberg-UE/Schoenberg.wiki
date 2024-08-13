@@ -618,7 +618,7 @@ Kommentare werden vom Element "arbitrary segment" mit Attribut @type="comment" u
 
 ### Register
 
-In der digitalen Edition erfüllen die Register weitreichendere Funktionen als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, musikalischen Werken, Schriften, Orten und Stempeln/Vordrucken: Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie miteinander verknüpft werden.
+In der digitalen Edition erfüllen die Register weitreichendere Funktionen als die Indizierung von im Briefwechsel vorkommenden Personen, Organisationen, musikalischen Werken, Schriften, Orten und Stempeln/Vordrucken: Sie können über Basisdaten hinausgehende Informationen bereitstellen und damit die Kommentierung verschlanken sowie untereinander verknüpft werden.
 
 **Personen**
 
@@ -644,7 +644,7 @@ In der digitalen Edition erfüllen die Register weitreichendere Funktionen als d
     <affiliation key="org.1">Universal-Edition</affiliation>
    </person>
 ```
-Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel [GND](https://portal.dnb.de/opac.htm)). Zusätzliche Identifikatoren können inkludiert werden, werden sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten Standardnamen erfassen können, sondern auch Geburtsname, Pseudonym und Bezugszeichen von UE-Mitarbeiter:innen. Aufgenommen werden auch Geburts- und Sterbedatum sowie -ort, normalisierte Berufsbezeichnungen sowie Verknüpfungen zwischen Personen und Organisationen. 
+Einträge zu Personen werden nach Möglichkeit mit mindestens einer Normdatenbank verlinkt (in der Regel [GND](https://portal.dnb.de/opac.htm)). Zusätzliche Identifikatoren können inkludiert werden, vorzugsweise sind hierbei persistent identifiers zu verwenden. Für die Codierung von Personennamen stehen mehrere Namenstypen und -subtypen zur Auswahl, die nicht nur den für alle Register, Metadaten etc. verwendeten Standardnamen erfassen können, sondern auch Geburtsname, Pseudonym und Bezugszeichen von UE-Mitarbeiter:innen. Aufgenommen werden auch Geburts- und Sterbedatum sowie -ort, normalisierte Berufsbezeichnungen und Verknüpfungen zwischen Personen und Organisationen. 
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu referenzierten Briefen und anderen Registern
 
@@ -660,10 +660,9 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
   <placeName key="place.2.20.8">Leipzig, Karlstr. 10</placeName>
   <placeName key="place.9.11.6.24">Wien, Innere Stadt (I.), Karlsplatz 6</placeName> [...]
  </location>
- <note>[Information zur UE]</note> 
 </org>
 ```
-Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (ensemble, theatre, publisher, agency, association, education, business, journal, collectingsociety, other). Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen, Standort(e) gemäß Ortsregister vor.
+Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (ensemble, theatre, publisher, agency, association, education, business, journal, collectingsociety, other). Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen sowie Standort(e) gemäß Ortsregister vor.
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu referenzierten Briefen und anderen Registern
 
@@ -679,16 +678,15 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
     <idno type="uri">http://sws.geonames.org/2808473</idno>
 </place>
 ```
-Die Einträge des Ortsregisters sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (country, settlement, district, building) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bei gleichzeitiger Unschärfe hinsichtlich historischer geopolitischer Veränderungen im Korrespondenzzeitraum.
+Einträge im Ortsregister sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (country, settlement, district, building) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bedingt jedoch Unschärfe hinsichtlich geopolitischer Veränderungen im Korrespondenzzeitraum.
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Landkarte Verlinkung zu referenzierten Briefen 
 
 
 **Musikalische Werke**
 
-Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke `<bibl xml:id="werke.54">` bzw. Bearbeitungen `<bibl xml:id="werke.3" type="arrangement">`. Die Codierung von Autor:innen wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird mit "reference" `<ref type="partOf" target="#werke.13"/>` ein Bezug zu verwandten Einträgen hergestellt. Es folgen Entstehungsdatum bzw. -zeitraum, ein Link zum Werkeintrag in der Werk- und Quellendatenbank des ASC. Einträge von Schönberg-Werken enthalten zudem eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
-
 ```
+<bibl xml:id="werke.54">
 <author role="composition">
     <persName key="p_3263">
         <surname>Schönberg</surname>
@@ -719,7 +717,10 @@ Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen f
     <bibl type="print">Originaldruck. Große Partitur. Universal-Edition Wien-Leipzig, U. E. 5334</bibl>
     [...]                     
 </note>
-``` 
+```
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke und Bearbeitungen (arrangement). Die Codierung von Autor:innen wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird mit "reference" `<ref type="partOf" target="#werke.13"/>` ein Bezug zu verwandten Einträgen hergestellt. Es folgen Entstehungsdatum bzw. -zeitraum, ein Link zum Werkeintrag in der Werk- und Quellendatenbank des ASC. Einträge von Schönberg-Werken enthalten zudem eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
+
+`
 Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedlichen Textautor:innen zusammenfassen, bedürfen einer entsprechend angepassten Codierung. Im `<note>`-Element werden für jedes Lied Informationen unter "bibliographic citation" (`bibl`) abgelegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor:in. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
 
 ```
