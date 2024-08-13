@@ -22,6 +22,8 @@ Die im TEI-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die f�
 
 *  `<fileDesc>` Beschreibt die elektronische Datei bibliografisch
 
+1. Titel
+
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title>
@@ -30,11 +32,10 @@ Die im TEI-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die f�
 
 Die Titelzeile des Xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form. Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben; fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt, ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 
-In der Webansicht bildet der Titel die Überschrift der Briefansicht sowie die Repräsentation des Korrespondenzstücks in der Listenansicht aller Briefe.
+Web: Der Titel bildet die Repräsentation des Korrespondenzstücks in der Listenansicht aller Briefe und Überschrift der Detailansicht des Briefs
 
 2. Metadaten zu Projekt und Gesamtpublikation
 
-Namen und Position/Zuständigkeit der Projektmitarbeiter:innen: 
 ```
 <respStmt>
    <persName>
@@ -47,7 +48,8 @@ Namen und Position/Zuständigkeit der Projektmitarbeiter:innen:
    </resp>
 </respStmt> 
 ```
-Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel
+Namen und Position/Zuständigkeit der Projektmitarbeiter:innen 
+
 ```
 <publicationStmt>
    <publisher ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</publisher>
@@ -65,8 +67,10 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
        <editor>Katharina Bleier</editor>
 </seriesStmt>
 ```
+Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel
+
 3. Quellenbeschreibung
-Überlieferung des Texts: Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen
+
 ```
 <msDesc>
     <msIdentifier>
@@ -84,9 +88,10 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
     </msIdentifier>
 </msDesc>
 ```
+Überlieferung des Texts: Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen
+
 Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Identifikator referenziert ebendort auf den entsprechenden Eintrag im Arnold Schönberg Center Briefverzeichnis.
 
-Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen:
 
 ```
 <listWit>
@@ -97,20 +102,14 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
   </witness>
 </listWit>
 ```
+Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen
+
 Web: In der Metadatenansicht erscheint entsprechend der Kurztitel mit Link zur Zotero-Bibliographie.
 
-* Das Segment "profile description" `<profileDesc>` enthält korrespondenz-spezifische Metadaten.
+* `<profileDesc>` Enthält Korrespondenz-spezifische Metadaten
 
 1. Absender:in Name, Ort und Datum; Empfänger:in Name, Ort und Datum
 
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; 
-
-Datierungen werden nach internationalem Standard (ISO 8601) angegeben:
-genaues Datum `<date when="JJJJ-MM-TT""/>`
-genaue Zeitspanne `<date from="JJJJ-MM-TT" to="JJJJ-MM-TT"/>`
-ungefährer Zeitraum `<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>`
-
-Sende- bzw. Empfangsort werden so genau wie aus dem Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
 ```
 <correspDesc>
    <correspAction type="sent">
@@ -126,6 +125,12 @@ Sende- bzw. Empfangsort werden so genau wie aus dem Brief selbst ersichtlich ang
    </correspAction> […]
 </correspDesc>
 ```
+Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Datierungen erfolgt nach internationalem Standard (ISO 8601):
+`<date when="JJJJ-MM-TT""/>` genaues Datum 
+`<date from="JJJJ-MM-TT" to="JJJJ-MM-TT"/>` genaue Zeitspanne
+`<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>`ungefährer Zeitraum 
+
+Sende- bzw. Empfangsort werden so genau wie aus dem Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
 Web: Darstellung in der Metadatenansicht entsprechend.
 
 2. Anmerkungen zum Brief: Angaben zu erschlossenen Datierungen, Beilagen, Umschlägen, in der Quelle enthaltenen Entwürfen oder angeklebten Antwortbriefen, textkritische Befunde längere Passagen betreffend (z. B. Durchstreichung des gesamten Brieftextes) 
