@@ -768,6 +768,9 @@ Struktur und Inhalt der Einträge im Schriftenregister orientieren sich am 2011 
 `<rs type="bibl" key="zotero-4528359-LLD84FJP">Zemlinsky 1995</rs>, S. 44`
 In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem zeitgenössische Texte, die nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag.  
 
+### Abweichende Regeln für die Lesefassung
+Die Lesefassung ist eine emendierte Fassung, der mitgeteilte Text ist jener nach Änderung/Korrektur durch Autor:in oder Herausgeber:in, Anmerkungen von Empfänger:in, Dritten oder Unbekannt werden ausgeblendet. Textkritische Anmerkungen entfallen, lediglich unsichere Lesarten werden durch [?] angezeigt. Zeilenumbrüche und Seitenumbrüche werden zugunsten eines durchlaufenden Fließtextes ausgeblendet, Abkürzungen und Unterführungszeichen werden aufgelöst. Sämtliche Hervorhebungen erscheinen als Kursivierung. 
+
 ### Abweichende Regeln für Dokumente des Sekundärkorpus
 
 `<profileDesc>` Enthält dokumentenspezifische Metadaten:
