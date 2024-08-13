@@ -65,7 +65,6 @@ Namen und Position/Zuständigkeit der Projektmitarbeiter:innen
 ```
 Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel
 
-
 ```
 <msDesc>
     <msIdentifier>
@@ -181,7 +180,7 @@ Web: Synoptische Ansicht von Digitalisat und Transkription
 
 ### Textübertragung, Codierung und Textdarstellung
 
-Transkriptionsvorlage der edierten Quellen bilden generell die Faksimiles, in unsicheren Fällen wurden die Originale eingesehen. 
+Die Transkription der edierten Quellen basiert generell auf digitalen Faksimiles, in unsicheren Fällen wurden die Originale eingesehen 
 Die Transkription umfasst:  
 * das Manuskript bzw. Typoskript der Verfasser:innen, Telegrammnachricht inkl. Sonderzeichen
 * Korrekturen und Annotationen von Verfasser:in, Empfänger:in sowie in die Korrespondenz involvierten Dritten  
@@ -189,12 +188,12 @@ Die Transkription umfasst:
 * Bildunterschriften auf Ansichtskarten
 
 Nicht berücksichtigt werden:  
-* autographe und vorgedruckte Seitenzahlen  
+* autographe und vorgedruckte Seitenzahlen 
 * Post- sowie Eingangs-/Beantwortet-Stempel  
 * allgemeine postalische Postkarten- und Telegrammvordrucke, Werbeanzeigen, Werbemarken, Briefmarken  
 * archivarische Zusätze 
 
-Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden in der Regel nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand originalgetreuer Nachbildung begründet sind, werden vorgenommen (siehe unten). 
+Die mitgeteilte kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hinsichtlich Orthographie, Zeichensetzung und Anordnung. Dialektale Wörter, idiomatische Schreibweisen und Formulierungen sowie Grammatikfehler bzw. Schreibungen von Personen- und Ortsnamen und falsche Schreibung von Fremdwörtern werden in der Regel nicht korrigiert. Einzelne stillschweigende Vereinheitlichungen, die sowohl im pragmatischen Charakter der Geschäftskorrespondenz als auch im Wechsel des Mediums und dem daraus resultierenden unverhältnismäßigen Aufwand originalgetreuer Nachbildung begründet sind, werden vorgenommen (siehe unten). 
 
 ### Textstrukturen
 
@@ -204,11 +203,9 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 `<div type="letter">` Oberste Gliederungsebene der Transkription, welche meist den gesamten Brieftext umschließt
 
-`<div type="writingSession" n="1">` Differenzierung von Schreibakten innerhalb des Briefes.
+`<div type="writingSession" n="1">` Differenzierung von Schreibakten innerhalb des Briefes
 
-`<div type="writingSession" n="1" hand=“pers.123“>` Schreibakte, die anderen Personen als dem/der Autor:in zugeordnet werden können z.B. Den Geschäftsbriefen gelegentlich handschriftlich hinzugefügte Grüße von UE-Mitarbeiter:innen) 
-
-`<div hand="pers.123">` Abschnitte verschiedener Briefschreiber:innen
+`<div type="writingSession" n="1" hand=“pers.123“>` Schreibakte, die anderen Personen als dem/der Autor:in zugeordnet werden können z.B. den Geschäftsbriefen gelegentlich handschriftlich hinzugefügte Grüße von UE-Mitarbeiter:innen) 
 
 `<div type="appendix">` Listen, Tabellen und ähnliche Anhänge, die nicht den Status eines eigenen Dokuments im Sekundärkorpus aufweisen
 
@@ -222,7 +219,7 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt; LF: ausgeblendet
 
-`<head>`Überschrift
+`<head>` Überschrift
 
 "paragraph"
 
