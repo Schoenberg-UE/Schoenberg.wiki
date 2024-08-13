@@ -662,7 +662,7 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
  </location>
 </org>
 ```
-Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (ensemble, theatre, publisher, agency, association, education, business, journal, collectingsociety, other). Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen sowie Standort(e) gemäß Ortsregister vor.
+Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (Ensemble, Theater, Verlag, Verwetungsgesellschaft, etc.). Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen sowie Standort(e) gemäß Ortsregister vor.
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu referenzierten Briefen und anderen Registern
 
@@ -678,7 +678,7 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
     <idno type="uri">http://sws.geonames.org/2808473</idno>
 </place>
 ```
-Einträge im Ortsregister sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (country, settlement, district, building) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bedingt jedoch Unschärfe hinsichtlich geopolitischer Veränderungen im Korrespondenzzeitraum.
+Einträge im Ortsregister sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (Land, Gemeinde, Bezirk, Gebäude) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bedingt jedoch Unschärfe hinsichtlich geopolitischer Veränderungen im Korrespondenzzeitraum.
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Landkarte Verlinkung zu referenzierten Briefen 
 
@@ -687,38 +687,39 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Landkarte Ver
 
 ```
 <bibl xml:id="werke.54">
-<author role="composition">
-    <persName key="p_3263">
+ <author role="composition">
+    <persName key="pers.3263">
         <surname>Schönberg</surname>
         <forename>Arnold</forename>
     </persName>
-</author>
-<author role="text">
-    <persName key="p_1228">
+ </author>
+ <author role="text">
+    <persName key="pers.1228">
         <surname>Giraud</surname>
         <forename>Albert</forename>
   </persName>
-</author>
-<author role="translation">
-    <persName key="p_1465">
+ </author>
+ <author role="translation">
+    <persName key="pers.1465">
         <surname>Hartleben</surname>
         <forename>Otto Erich</forename>
     </persName>
-</author>
-<author role="arrangement">[...]</author>
-<title>Pierrot lunaire. Dreimal sieben Gedichte aus Albert Girauds „Lieder des Pierrot Lunaire“ op. 21</title>
-<idno>ASW 21</idno>
-<ref type="partOf" target="#werke.xx"/>
-<date from="1912-03-12" to="1912-07-24"/>
-<note>
+ </author>
+ <author role="arrangement">[...]</author>
+ <title>Pierrot lunaire. Dreimal sieben Gedichte aus Albert Girauds „Lieder des Pierrot Lunaire“ op. 21</title>
+ <idno>ASW 21</idno>
+ <ref type="partOf" target="#werke.xx"/>
+ <date from="1912-03-12" to="1912-07-24"/>
+ <note>
     <bibl>
         <title ref="[url]"/>
     </bibl>
     <bibl type="print">Originaldruck. Große Partitur. Universal-Edition Wien-Leipzig, U. E. 5334</bibl>
     [...]                     
-</note>
+ </note>
+</bibl>
 ```
-Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke und Bearbeitungen (arrangement). Die Codierung von Autor:innen wird durch ein Attribut @role mit den Werten "composition", "text", "translation" und "arrangement" spezifiziert. Der Werktitel wird inklusive Opus-Zahl bzw. Werkverzeichnis-Nummer eingegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird mit "reference" `<ref type="partOf" target="#werke.13"/>` ein Bezug zu verwandten Einträgen hergestellt. Es folgen Entstehungsdatum bzw. -zeitraum, ein Link zum Werkeintrag in der Werk- und Quellendatenbank des ASC. Einträge von Schönberg-Werken enthalten zudem eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben `<bibl type="print">`.
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke und Bearbeitungen. Die Codierung von Autor:innen wird durch die Rollenzuweisung zu Komposition, Text, Übersetzung und Bearbeitung spezifiziert. Der Werktitel wird inklusive Opus-Zahl angegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird ein Bezug zu verwandten Einträgen hergestellt. Einträge von Schönberg-Werken enthalten zudem eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben.
 
 `
 Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedlichen Textautor:innen zusammenfassen, bedürfen einer entsprechend angepassten Codierung. Im `<note>`-Element werden für jedes Lied Informationen unter "bibliographic citation" (`bibl`) abgelegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor:in. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
