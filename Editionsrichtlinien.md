@@ -607,16 +607,17 @@ Web: Link zum jeweiligen Brief/Dokument
 
 **Kommentar**
 
-Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung nicht auf verbaler Erklärung, sondern auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von Links zu anderen verfügbaren Quellen und Datenbanken genutzt.
-
-Kommentare werden vom Element "arbitrary segment" mit Attribut @type="comment" umfasst, welches zwei Elemente beinhaltet: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element enthält den Kommentarinhalt. 
 ```
 <seg type="comment">
-    <orig>Das <orgName key="org.141">Rebner Quartett</orgName> wünscht <lb/>mein <bibl sameAs="werke.26">Fismoll Quartett op. 10</bibl></orig>
-    <note xml:id="nuyw_2hw_3tb">Konzert im Haus von Dr. Theodor Baer, <placeName key="place.2.13">Frankfurt am Main</placeName>. Dort wurde jedoch <bibl sameAs="werke.13">Verklärte Nacht op. 4</bibl> gegeben <ref target="http://archive.schoenberg.at/letters/letters.php?id_letters=10090&amp;action=view&amp;sortieren=id%20DESC&amp;vonBis=0-19">(ASCC 10090)</ref>.
-    </note>
+  <orig>Das Rebner Quartett wünscht >mein Fismoll Quartett op. 10</orig>
+  <note xml:id="nuyw_2hw_3tb">Adolf Rebner et al. an Arnold Schönberg, 7. März 1911 (<ref target="https://repo.schoenberg.at/urn:nbn:at:at-asc-B153041">ASCC 15304</ref>). Die Bestellung wurde vom Verlag Dreililien ausgeführt; <ref target="letter.12369">Verlag Dreililien an Arnold Schönberg, 13. März 1912</ref>
+  </note>
 </seg>
 ```
+Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von Links zu anderen verfügbaren Quellen und Datenbanken genutzt.
+
+Kommentare werden vom Element "arbitrary segment" mit Attribut @type="comment" umfasst, welches zwei Elemente beinhaltet: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element enthält den Kommentarinhalt. 
+
 
 ### Register
 
