@@ -22,8 +22,6 @@ Die im TEI-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die f�
 
 *  `<fileDesc>` Beschreibt die elektronische Datei bibliografisch
 
-1. Titel
-
 ```
 <titleStmt>
    <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title>
@@ -33,8 +31,6 @@ Die im TEI-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die f�
 Die Titelzeile des Xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form. Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben; fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt, ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 
 Web: Der Titel bildet die Repräsentation des Korrespondenzstücks in der Listenansicht aller Briefe und Überschrift der Detailansicht des Briefs
-
-2. Metadaten zu Projekt und Gesamtpublikation
 
 ```
 <respStmt>
@@ -69,7 +65,6 @@ Namen und Position/Zuständigkeit der Projektmitarbeiter:innen
 ```
 Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel
 
-3. Quellenbeschreibung
 
 ```
 <msDesc>
@@ -92,7 +87,6 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 
 Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Identifikator referenziert ebendort auf den entsprechenden Eintrag im Arnold Schönberg Center Briefverzeichnis.
 
-
 ```
 <listWit>
   <witness>
@@ -107,8 +101,6 @@ Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzie
 Web: In der Metadatenansicht erscheint entsprechend der Kurztitel mit Link zur Zotero-Bibliographie.
 
 * `<profileDesc>` Enthält Korrespondenz-spezifische Metadaten
-
-1. Absender:in Name, Ort und Datum; Empfänger:in Name, Ort und Datum
 
 ```
 <correspDesc>
@@ -125,32 +117,36 @@ Web: In der Metadatenansicht erscheint entsprechend der Kurztitel mit Link zur Z
    </correspAction> […]
 </correspDesc>
 ```
-Es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert; Datierungen erfolgt nach internationalem Standard (ISO 8601):
+
+Absender:in Name, Ort und Datum; Empfänger:in Name, Ort und Datum; es werden sämtliche substanziell für das Schreiben relevante Personen und Institutionen codiert 
+
 `<date when="JJJJ-MM-TT""/>` genaues Datum 
+
 `<date from="JJJJ-MM-TT" to="JJJJ-MM-TT"/>` genaue Zeitspanne
-`<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>`ungefährer Zeitraum 
 
-Sende- bzw. Empfangsort werden so genau wie aus dem Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
+`<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>` ungefährer Zeitraum 
+
+Datierungen erfolgen nach internationalem Standard (ISO 8601); Sende- bzw. Empfangsort werden so genau wie aus dem Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
+
 Web: Darstellung in der Metadatenansicht entsprechend.
-
-2. Anmerkungen zum Brief: Angaben zu erschlossenen Datierungen, Beilagen, Umschlägen, in der Quelle enthaltenen Entwürfen oder angeklebten Antwortbriefen, textkritische Befunde längere Passagen betreffend (z. B. Durchstreichung des gesamten Brieftextes) 
 
 `<note>Rückseite: Entwurf zu <ref target="letter.23855">Arnold Schönberg an F. M. Geidel, 6. Juni 1914</ref></note>`
 
+Anmerkungen zum Brief; Angaben zu erschlossenen Datierungen, Beilagen, Umschlägen, in der Quelle enthaltenen Entwürfen oder angeklebten Antwortbriefen, textkritische Befunde längere Passagen betreffend (z. B. Durchstreichung des gesamten Brieftextes) 
+
 Web: Darstellung als Text in der Metadatenansicht
 
-3. Korrespondenzkontext
-
-Weist einen Brief als Antwort auf einen oder mehrere andere Briefe aus.
 ```
 <correspContext>
+         <ref type="answered-by" target="letter.23857"/>
          <ref type="response-to" target="letter.23855"/>
+         <ref type="response-to" target="letter.23764"/>
 </correspContext>
 ```
-Web: Die beantworteten Briefe werden mit Ihrem Titel angezeigt und können per link aufgerufen werden. Durch die reziproke Verarbeitung der Codierung wird in der Metadatenansicht der Korrespondenzkontext jeweils nicht nur als "Antwort auf", sondern an entsprechender Stelle auch als "Beantwortet durch" angezeigt.
+Korrespondenzkontext; weist Bezugnahmen im Sinne der Beantwortung von vorangegangenen Schreiben bzw. durch nachfolgende aus
 
-4. Kategorisierung des Korrespondenzstücks
-Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, etc. Falls keine Originalquelle vorhanden wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
+Web: In der Metadatenansicht erscheinen Briefe mit vollständigem Titel als "Antwort auf" bzw. "Beantwortet durch" angezeigt und können per link aufgerufen werden
+
 ```
 <textClass>
    <keywords>
@@ -159,6 +155,8 @@ Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, et
    </keywords>
 </textClass>
 ```
+Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, etc.; falls keine Originalquelle vorhanden ist, wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
+
 Web: Darstellung als Text in der Metadatenansicht
  
 * Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert: 
