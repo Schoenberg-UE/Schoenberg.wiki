@@ -663,7 +663,7 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
  </location>
 </org>
 ```
-Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (Ensemble, Theater, Verlag, Verwertungsgesellschaft etc.). Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen sowie Standort(e) gemäß Ortsregister vor.
+Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (Ensemble, Theater, Verlag, Verwertungsgesellschaft etc.). Die Codierung sieht die Einbindung von Normdatenlinks ([GND](https://portal.dnb.de/opac.htm)), drei verschiedene Namenstypen sowie Standort(e) gemäß Ortsregister vor.
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu referenzierten Briefen und anderen Registern
 
@@ -679,10 +679,9 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
     <idno type="uri">http://sws.geonames.org/2808473</idno>
 </place>
 ```
-Einträge im Ortsregister sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (Land, Gemeinde, Bezirk, Gebäude) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bedingt jedoch Unschärfe hinsichtlich geopolitischer Veränderungen im Korrespondenzzeitraum. 
+Einträge im Ortsregister sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (Land, Gemeinde, Bezirk, Gebäude) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, geographischen Koordinaten sowie einem Normdatenlink zur Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bedingtjedoch Unschärfe hinsichtlich geopolitischer Veränderungen im Korrespondenzzeitraum. 
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit aktueller Landkarte und Verlinkung zu referenzierten Briefen 
-
 
 **Musikalische Werke**
 
