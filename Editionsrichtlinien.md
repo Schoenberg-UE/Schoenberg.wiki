@@ -216,6 +216,8 @@ Die kritische Fassung zielt auf eine originalnahe Wiedergabe des Brieftextes hin
 
 Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt; LF: ausgeblendet
 
+`<head>`Überschrift
+
 "paragraph"
 
 `<p/>` Absatz; Paragraphen erscheinen in der Korrespondenz unterschiedlich, meist durch verschieden große Einzüge von wenigen Zeichen bist zu einer halben Zeile oder durch Abstände zwischen den Absätzen gekennzeichnet.
