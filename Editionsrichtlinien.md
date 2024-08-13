@@ -154,7 +154,7 @@ Web: In der Metadatenansicht erscheinen Briefe mit vollständigem Titel als "Ant
    </keywords>
 </textClass>
 ```
-Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte, etc.; falls keine Originalquelle vorhanden ist, wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
+Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte etc.; falls keine Originalquelle vorhanden ist, wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
 
 Web: Darstellung als Text in der Metadatenansicht
  
@@ -663,7 +663,7 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
  </location>
 </org>
 ```
-Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (Ensemble, Theater, Verlag, Verwetungsgesellschaft, etc.). Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen sowie Standort(e) gemäß Ortsregister vor.
+Das Organisationsregister enthält Einträge zu Gruppierungen, Institutionen und Körperschaften (Ensemble, Theater, Verlag, Verwertungsgesellschaft etc.). Die Codierung sieht die Einbindung von Normdatenlinks (GND), drei verschiedene Namenstypen sowie Standort(e) gemäß Ortsregister vor.
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu referenzierten Briefen und anderen Registern
 
