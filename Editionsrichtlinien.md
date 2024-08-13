@@ -719,10 +719,7 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Landkarte Ver
  </note>
 </bibl>
 ```
-Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke und Bearbeitungen. Die Codierung von Autor:innen wird durch die Rollenzuweisung zu Komposition, Text, Übersetzung und Bearbeitung spezifiziert. Der Werktitel wird inklusive Opus-Zahl angegeben, für Schönberg-Werke ist außerdem ein `<idno>`-Element für die ASW-Nummer angelegt, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird ein Bezug zu verwandten Einträgen hergestellt. Einträge von Schönberg-Werken enthalten zudem eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben.
-
-`
-Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedlichen Textautor:innen zusammenfassen, bedürfen einer entsprechend angepassten Codierung. Im `<note>`-Element werden für jedes Lied Informationen unter "bibliographic citation" (`bibl`) abgelegt: die Nummer des jeweiligen Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor:in. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke und Bearbeitungen. Die Codierung von Autor:innen wird durch die Rollenzuweisung zu Komposition, Text, Übersetzung und Bearbeitung spezifiziert. Der Werktitel wird inklusive Opus-Zahl angegeben, für Schönberg-Werke ist außerdem eine Identifikation durch die ASW-Nummer vorgesehen, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird ein Bezug zu verwandten Einträgen hergestellt. Einträge von Schönberg-Werken enthalten zudem eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben. Jeder Schönberg-Werkeintrag wird zudem mit dem entsprechenden Eintrag der Arnold Schönberg Center Werk- und Quellendantenbank verlinkt.
 
 ```
 <note>
@@ -741,6 +738,7 @@ Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedl
     [...]                       
 </note>
 ```
+Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedlichen Textautor:innen zusammenfassen, bedürfen einer entsprechend angepassten Codierung. Hier werden für jeweils Nummer des Liedes in der Sammlung sowie Titel, Entstehungszeit und Textautor:in eingetragen. Links zur Werk- und Quellendatenbank des ASC verweisen ebenfalls auf Liedeinträge.
 
 **Schriften**
 
