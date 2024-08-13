@@ -681,7 +681,7 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
 ```
 Einträge im Ortsregister sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (Land, Gemeinde, Bezirk, Gebäude) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bedingt jedoch Unschärfe hinsichtlich geopolitischer Veränderungen im Korrespondenzzeitraum.
 
-Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Landkarte Verlinkung zu referenzierten Briefen 
+Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit aktueller Landkarte und Verlinkung zu referenzierten Briefen 
 
 
 **Musikalische Werke**
@@ -720,7 +720,7 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Landkarte Ver
  </note>
 </bibl>
 ```
-Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke und Bearbeitungen. Die Codierung von Autor:innen wird durch die Rollenzuweisung zu Komposition, Text, Übersetzung und Bearbeitung spezifiziert. Der Werktitel wird inklusive Opus-Zahl angegeben, für Schönberg-Werke ist außerdem eine Identifikation durch die ASW-Nummer vorgesehen, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird ein Bezug zu verwandten Einträgen hergestellt. Einträge von Schönberg-Werken enthalten zudem eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben. Jeder Schönberg-Werkeintrag wird zudem mit dem entsprechenden Eintrag der Arnold Schönberg Center Werk- und Quellendantenbank verlinkt.
+Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen für Originalwerke und Bearbeitungen. Die Codierung von Autor:innen wird durch die Rollenzuweisung zu Komposition, Text, Übersetzung und Bearbeitung spezifiziert. Der Werktitel wird inklusive Opus-Zahl angegeben, für Schönberg-Werke ist außerdem eine Identifikation durch die ASW-Nummer (Melkert 2023) vorgesehen, die nach Publikation des Arnold Schönberg Werkverzeichnisses ergänzt werden kann. Bei Bearbeitungen und Werken mit mehreren Fassungen wird ein Bezug zu verwandten Einträgen hergestellt. Einträge von Schönberg-Werken enthalten zudem eine bibliographische Auflistung der im Korrespondenzzeitraum bei Dreililien und UE erschienenen Druckausgaben. Jeder Schönberg-Werkeintrag wird zudem mit dem entsprechenden Eintrag der Arnold Schönberg Center Werk- und Quellendantenbank verlinkt.
 
 ```
 <note>
