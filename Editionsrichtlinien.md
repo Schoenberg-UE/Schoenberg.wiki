@@ -782,6 +782,8 @@ In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind
             <placeName>Wien</placeName>
  </creation>
 ```
-Ersetzt die Korrespondenzbeschreibung durch eine Liste aller Erstellung des Dokuments beteiligte relevante Personen und Institutionen
+Ersetzt die Korrespondenzbeschreibung durch eine Liste aller an der Erstellung des Dokuments beteiligte relevante Personen und Institutionen
+
+Web: Listenansicht und Detailansicht von Metadaten und Faksimile
 
 Diese Richtlinien sind lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/).
