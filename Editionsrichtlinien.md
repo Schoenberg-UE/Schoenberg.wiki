@@ -159,13 +159,14 @@ Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrie
 
 Web: Darstellung als Text in der Metadatenansicht
  
-* Nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen werden in der "revision description" `<revisionDesc>` dokumentiert: 
-`<revisionDesc>
+* `<revisionDesc>
      <change when="2021-09-07" who="PK">Datum korrigiert</change>
  </revisionDesc>`
 
+Dokumentation von nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen 
+
 ### Digitalisate
-* Die Einbindung von Digitalisaten erfolgt im Element `<facsimile>`. Die Digitalisate werden aus dem Repositorium des Arnold Schönberg Centers, in einzelnen Fällen auch anderer bestandshaltender Institutionen abgerufen. Die Systematik der zu Konvolute zusammengefassten Scans kann – insbesondere bei angeklebten Briefen und ähnlichen Sonderfällen – von der Systematik der Briefedition abweichen. Vakatseiten werden nicht berücksichtigt.  
+*  
 ```
 <facsimile>
         <graphic url="https://archive.schoenberg.at/manifest/letters/6538_po.json"
@@ -174,6 +175,8 @@ Web: Darstellung als Text in der Metadatenansicht
                  xml:id="manifest.6538_po"/>
 </facsimile>
 ```
+Die Einbindung von Digitalisaten; die Digitalisate werden aus dem Repositorium des Arnold Schönberg Centers, in einzelnen Fällen auch anderer bestandshaltender Institutionen abgerufen. Die Systematik der zu Konvolute zusammengefassten Scans kann – insbesondere bei angeklebten Briefen und ähnlichen Sonderfällen – von der Systematik der Briefedition abweichen. Vakatseiten werden nicht berücksichtigt. 
+
 Web: Synoptische Ansicht von Digitalisat und Transkription
 
 ### Textübertragung, Codierung und Textdarstellung
