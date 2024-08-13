@@ -205,7 +205,7 @@ Die mitgeteilte kritische Fassung zielt auf eine originalnahe Wiedergabe des Bri
 
 `<div type="writingSession" n="1">` Differenzierung von Schreibakten innerhalb des Briefes
 
-`<div type="writingSession" n="1" hand=“pers.123“>` Schreibakte, die anderen Personen als dem/der Autor:in zugeordnet werden können z.B. den Geschäftsbriefen gelegentlich handschriftlich hinzugefügte Grüße von UE-Mitarbeiter:innen) 
+`<div type="writingSession" n="1" hand=“pers.123“>` Schreibakte, die anderen Personen als dem/der Autor:in zugeordnet werden können z. B. den Geschäftsbriefen gelegentlich handschriftlich hinzugefügte Grüße von UE-Mitarbeiter:innen) 
 
 `<div type="appendix">` Listen, Tabellen und ähnliche Anhänge, die nicht den Status eines eigenen Dokuments im Sekundärkorpus aufweisen
 
@@ -223,7 +223,7 @@ Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
 
 "paragraph"
 
-`<p/>` Absatz; Paragraphen erscheinen in der Korrespondenz unterschiedlich, meist durch verschieden große Einzüge von wenigen Zeichen bist zu einer halben Zeile oder durch Abstände zwischen den Absätzen gekennzeichnet.
+`<p/>` Absatz; Paragraphen erscheinen in der Korrespondenz unterschiedlich, meist durch verschieden große Einzüge von wenigen Zeichen bis zu einer halben Zeile oder durch Abstände zwischen den Absätzen gekennzeichnet.
 
 Web: Abstand zum vorhergehenden/nachfolgenden Absatz, ohne Einzug 
 
@@ -232,13 +232,13 @@ Web: Abstand zum vorhergehenden/nachfolgenden Absatz, ohne Einzug
 <p rendition="#r">
 <p rendition="#l">
 ```
-Die Textausrichtung ist standardmäßig linksbündig (ausgenommen Datumszeile), Paragraphen und andere Textstrukturen können in Annäherung an den originale Fundort linkt, zentriert oder rechts positioniert werden
+Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Paragraphen und andere Textstrukturen können in Annäherung an den originale Fundort linkt, zentriert oder rechts positioniert werden
 
 Web: linksbündig, zentriert, rechtsbündig
 
 `<p rendition=“inline“/>` Absatz, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt (z. B. Grußformel)
 
-Web: Text setzt in derselben Zeile unmittelbar fort.
+Web: Text setzt in derselben Zeile unmittelbar fort
 
 `<milestone unit="section" rendition="#hr"/>` Trennlinien und andere graphische Markierungen von Textabschnitten
 
@@ -265,7 +265,7 @@ Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiederge
     <item>III. Pierrot lunaire.</item>
 </list>
 ```
-Listen und listenartige Kurzabschnitte; Einfache, gelegentlich auch zweifache Untergliederung von Listenpunkten weitere Listen wird entsprechend codiert. Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, diese werden nicht als Listen aufgefasst.  
+Listen und listenartige Kurzabschnitte; Einfache, gelegentlich auch zweifache Untergliederung von Listenpunkten weitere Listen wird entsprechend codiert. Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, diese werden nicht als Listen aufgefasst  
 
 Web: Listenpunkte erscheinen eingerückt 
 
