@@ -18,18 +18,18 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem B
 
 ### Metadaten
 
-Die im tei-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die Projekt-spezifisch für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
+Die im TEI-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
 
-* Das Segment "file description" `<fileDesc>` beschreibt die elektronische Datei bibliografisch:
+*  `<fileDesc>` Beschreibt die elektronische Datei bibliografisch
 
-1. Die Titelzeile des xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form.
-
-Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben, fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt; ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
 ```
 <titleStmt>
-   <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title> […]
+   <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title>
 <titleStmt>
 ```
+
+Die Titelzeile des Xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form. Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben; fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt, ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
+
 In der Webansicht bildet der Titel die Überschrift der Briefansicht sowie die Repräsentation des Korrespondenzstücks in der Listenansicht aller Briefe.
 
 2. Metadaten zu Projekt und Gesamtpublikation
