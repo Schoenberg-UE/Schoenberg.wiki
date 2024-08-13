@@ -745,7 +745,7 @@ Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedl
 ```
 <bibl xml:id="schriften.1">
     <author role="text">
-        <persName key="p_d1e70491">
+        <persName key="pers.3263">
             <surname>Schönberg</surname>
             <forename>Arnold</forename>
         </persName>
@@ -760,12 +760,12 @@ Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedl
     </note>
 </bibl>                      
 ```
-Im Schriftenregister sind Einträge in der Korrespondenz genannter Schriften hinterlegt. Struktur und Inhalt der Einträge orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis (Bungardt et al. 2011 (https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Autor:innen und Übersetzer:innen werden mit ihrer Rolle und Name codiert, Titel und ASSV-Nummer sowie innerhalb eines `<note>`-Elements Entstehungsdatum und im Korrespondenzzeitraum erschienene Druckausgaben codiert. Für Schriften anderer Autor:innen wird nur die im Korrespondenzzusammenhang relevante Ausgabe angegeben.
+Struktur und Inhalt der Einträge im Schriftenregister orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis (Bungardt et al. 2011 (https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Autor:innen und Übersetzer:innen werden mit ihrer Rolle und Name codiert, außer Titel und ASSV-Nummer enthält der Registereintrag Entstehungsdatum und im Korrespondenzzeitraum erschienene Druckausgaben. Für Schriften anderer Autor:innen wird nur die im Korrespondenzzusammenhang relevante Ausgabe angegeben.
 
 **[Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/library)**
 
-In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem zeitgenössische Texte, die nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag:  
 `<rs type="bibl" key="zotero-4528359-LLD84FJP">Zemlinsky 1995</rs>, S. 44`
+In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind Drucknachweise bereits veröffentlichter Briefe und Literatur, die im Zuge der Kommentierung nachzuweisen ist. Inkludiert werden außerdem zeitgenössische Texte, die nicht als Schriften im engeren Sinne definiert werden können (z. B. Zeitungsartikel). Die Zitation erfolgt durch Angabe von Kurztitel, Seitenangabe und Referenzierung auf den entsprechenden Zotero-Eintrag.  
 
 ### Abweichende Regeln für Dokumente des Sekundärkorpus
 
