@@ -174,13 +174,14 @@ Dokumentation von nach Veröffentlichung von den Herausgeber:innen vorgenommene 
                  xml:id="manifest.6538_po"/>
 </facsimile>
 ```
-Die Einbindung von Digitalisaten; die Digitalisate werden aus dem Repositorium des Arnold Schönberg Centers, in einzelnen Fällen auch anderer bestandshaltender Institutionen abgerufen. Die Systematik der zu Konvolute zusammengefassten Scans kann – insbesondere bei angeklebten Briefen und ähnlichen Sonderfällen – von der Systematik der Briefedition abweichen. Vakatseiten werden nicht berücksichtigt. 
+Die Einbindung von Digitalisaten; die Digitalisate werden aus dem Repositorium des Arnold Schönberg Centers, in einzelnen Fällen auch anderer bestandshaltender Institutionen abgerufen. Die Systematik der zu Konvoluten zusammengefassten Scans kann – insbesondere bei angeklebten Briefen und ähnlichen Sonderfällen – von der Systematik der Briefedition abweichen. Vakatseiten werden nicht berücksichtigt. 
 
 Web: Synoptische Ansicht von Digitalisat und Transkription
 
 ### Textübertragung, Codierung und Textdarstellung
 
-Die Transkription der edierten Quellen basiert generell auf digitalen Faksimiles, in unsicheren Fällen wurden die Originale eingesehen 
+Die Transkription der edierten Quellen basiert generell auf digitalen Faksimiles, in unsicheren Fällen wurden die Originale eingesehen
+ 
 Die Transkription umfasst:  
 * das Manuskript bzw. Typoskript der Verfasser:innen, Telegrammnachricht inkl. Sonderzeichen
 * Korrekturen und Annotationen von Verfasser:in, Empfänger:in sowie in die Korrespondenz involvierten Dritten  
@@ -232,7 +233,7 @@ Web: Abstand zum vorhergehenden/nachfolgenden Absatz, ohne Einzug
 <p rendition="#r">
 <p rendition="#l">
 ```
-Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Paragraphen und andere Textstrukturen können in Annäherung an den originale Fundort linkt, zentriert oder rechts positioniert werden
+Die Textausrichtung erfolgt standardmäßig linksbündig (ausgenommen Datumszeile), Paragraphen und andere Textstrukturen können in Annäherung an den originalen Fundort links, zentriert oder rechts positioniert werden
 
 Web: linksbündig, zentriert, rechtsbündig
 
@@ -252,12 +253,12 @@ Web: Eingerückter Paragraph
 
 `<lb/>` Zeilenbeginn laut originalem Zeilenfall
 
-`<g ref="#typoHyphen"/><lb break="no"/>` Worttrennung am Zeilenende mit Trennungsstrich; Trennungszeichen "-" und "=" werden vereinheitlicht.
+`<g ref="#typoHyphen"/><lb break="no"/>` Worttrennung am Zeilenende mit Trennungsstrich; Trennungszeichen "-" und "=" werden vereinheitlicht
  
 `<lb break="no"/>` Worttrennung am Zeilenende ohne Trennungsstrich
 
-Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegeben; durch dynamische Seitengestaltung und variable Seitenbreite auf verschiedenen Anzeigegeräten können zusätzliche, nicht editorisch bedingte Zeilenumbrüche entstehen
-"list"
+Web: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegeben; durch dynamische Seitengestaltung und variable Seitenbreite auf verschiedenen Anzeigegeräten können zusätzliche, nicht editorisch bedingte Zeilenumbrüche entstehen
+
 ```
 <list>
     <item>I. 6 Klavierstücke</item>
@@ -265,23 +266,19 @@ Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiederge
     <item>III. Pierrot lunaire.</item>
 </list>
 ```
-Listen und listenartige Kurzabschnitte; Einfache, gelegentlich auch zweifache Untergliederung von Listenpunkten weitere Listen wird entsprechend codiert. Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, diese werden nicht als Listen aufgefasst  
+Listen und listenartige Kurzabschnitte; einfache, gelegentlich auch zweifache Untergliederung von Listenpunkten in weitere Listen wird entsprechend codiert. Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, diese werden nicht als Listen aufgefasst  
 
-Web: Listenpunkte erscheinen eingerückt 
+Web: Listenpunkte erscheinen eingerückt ???
 
 "tables"
 
 ```
-<table rows="15" cols="6">
-                    <row role="label">
-                        <cell/>
-                        <cell/>
-                        <cell/>
-                        <cell/>
-                        <cell/>
-                        <cell>260.90</cell>
-                    </row>
-                    [...]
+<table rows="5" cols="3">
+     <row>
+        <cell>Klavierstücke></cell>
+        <cell>à 2 Mark</cell>
+        <cell>60.–</cell>
+     </row> [...]
 </table>
 ```
 Tabellen und tabellenartige Abschnitte
