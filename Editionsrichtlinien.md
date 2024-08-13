@@ -679,7 +679,7 @@ Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit Verlinkung zu
     <idno type="uri">http://sws.geonames.org/2808473</idno>
 </place>
 ```
-Einträge im Ortsregister sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (Land, Gemeinde, Bezirk, Gebäude) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bedingt jedoch Unschärfe hinsichtlich geopolitischer Veränderungen im Korrespondenzzeitraum.
+Einträge im Ortsregister sind in einer hierarchischen Struktur gegliedert, welche die Zuordnung geographischer Orte und Gebäude zu administrativen Einheiten abbildet. Jeder Ort ist durch die semantische Definition (Land, Gemeinde, Bezirk, Gebäude) und die Zifferfolge in seiner Position innerhalb der Hierarchie bestimmt. Jeder Eintrag wird mit Name, Daten der geographischen Länge und Breite sowie einem Normdatenlink zur geographischen Datenbank [Geonames](https://www.geonames.org/) codiert. Die hierarchische Anlage ermöglicht beim Tagging der kleinsten Einheit die Abfrage aller Informationen höherer Ordnung, bedingt jedoch Unschärfe hinsichtlich geopolitischer Veränderungen im Korrespondenzzeitraum. 
 
 Web: Listenansicht mit Such- und Filterfunktion; Detailansicht mit aktueller Landkarte und Verlinkung zu referenzierten Briefen 
 
@@ -762,6 +762,30 @@ Liederhefte, die als Einzelwerke komponierte Lieder bzw. Lieder mit unterschiedl
 </bibl>                      
 ```
 Struktur und Inhalt der Einträge im Schriftenregister orientieren sich am 2011 erschienenen Arnold Schönberg Schriften Verzeichnis (Bungardt et al. 2011 (https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list)). Autor:innen und Übersetzer:innen werden mit ihrer Rolle und Name codiert, außer Titel und ASSV-Nummer enthält der Registereintrag Entstehungsdatum und im Korrespondenzzeitraum erschienene Druckausgaben. Für Schriften anderer Autor:innen wird nur die im Korrespondenzzusammenhang relevante Ausgabe angegeben.
+
+** Ereignisse
+`<event xml:id="event.29">
+      <label><date when="1912-03-05">5. März 1912</date>, <placeName key="place.2.3">Berlin</placeName>, Bechstein-Saal, III. Kammermusik-Abend</label>
+            <desc>
+                <list type="program">
+                   <item><bibl sameAs="werke.42">Arnold Schönberg, Streichquartett Nr. 1 op. 7</bibl></item>
+                     <item><persName key="pers.331">Ludwig van Beethoven</persName>, Streichquartett Nr. 13 op. 130 </item>
+                </list>
+                <list type="participants">
+                   <item><orgName key="org.144">Rosé-Quartett</orgName>
+                  (<persName key="pers.3045">Arnold Rosé</persName>, Violine; Paul Fischer, Violine; Anton Ruzitska,
+                        Viola; Friedrich Buxbaum, Violoncello)</item>
+                </list>
+              </desc>
+                <bibl><rs type="bibl" key="zotero-4528359-3P6RGNDR">Berliner Börsen-Zeitung
+                  1912</rs></bibl>
+                <bibl><rs type="bibl" key="zotero-4528359-JJ7QYG8G">Norddeutsche Allgemeine Zeitung
+                     1912</rs></bibl>
+            </event>`
+
+Das Ereignisregister dient der systematischen Erfassung von Veranstaltungsdaten, insbesondere von Konzerten und Lesungen. Enthalten sind in der Titelzeile Datum, Veranstaltungstitel und Veranstaltungsort, darüber hinaus werden die Programmpunkte und Interpret:innen/Darsteller:innen in Listen erfasst. Jeder Eintrag enthält einen bibliographischen Nachweis der Quelle, aus der die daten recherchiert wurden. Häufig sind dies Kritiken oder Programmzettel aus dem Schönberg-Nachlass auf deren Digitalisate in den Datenbanken des ASC in dem Fall referenziert wird. Das Register erfüllt eine Hybridfunktion zwischen Verzeichnis und Stellenkommentar: Es dient der Auslagerung oft umfangreicher Daten aus dem Stellenkommentar und ermöglich zugleich durch die eindeutige Identifikation die Eingliederung dieser für einen Musikerbriefwechsel wesentlichen Daten in die Gesamtinfrastruktur der Edition. Events werden ausschließlich als leere Elemente im Stellenkommentar codiert.
+
+Web: Im Stellenkommentar zu einem erwähnten Ereignis erscheint die Titelzeile der Veranstaltung, ein link führt zum Detaileintrag im Register
 
 **[Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/library)**
 
