@@ -218,7 +218,7 @@ Die mitgeteilte kritische Fassung zielt auf eine originalnahe Wiedergabe des Bri
 
 `<pb n="3" sameAs="#p.1"/>`. Fortsetzung eines auf der verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
 
-Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
+Web: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
 
 `<head>` Überschrift
 
@@ -399,7 +399,7 @@ Web: Text
 
 `<hi rendition="#uda">` strichlierte Unterstreichung 
 
-Web KT: Einfache, doppelte, strichlierte oder gepunktete Unterstreichung
+Web Einfache, doppelte, strichlierte oder gepunktete Unterstreichung
 
 `<hi rendition="#o">` Überstrich
 
@@ -419,11 +419,11 @@ Web: hochgestellt
 
 `<hi rendition="#ll>` Randanstreichungen, die weniger als einen Absatz umfassen; Codierung gemäß originaler Position links, rechts oder beidseitig
 
-Web: KT: Einfache, doppelte/mehrfache Anstreichung laut Codierung 
+Web: Einfache, doppelte/mehrfache Anstreichung laut Codierung 
 
 `<hi rendition="#circle">, <hi rendition="#rectangle">` Textumrahmung rund/eckig
 
-Web: KT: Textumrahmung rund/eckig 
+Web: Textumrahmung rund/eckig 
 
 **Tilgungen und Hinzufügungen**
 
