@@ -769,26 +769,19 @@ In der Bibliographie wird hauptsächlich Sekundärliteratur verwaltet. Dies sind
 
 ### Abweichende Regeln für Dokumente des Sekundärkorpus
 
-Das Segment "profile description" `<profileDesc>` enthält dokumentenspezifische Metadaten.
+`<profileDesc>` Enthält dokumentenspezifische Metadaten:
 
-Es werden an der Erstellung beteiligte relevante Personen und Institutionen codiert; Daten werden nach internationalem Standard (ISO 8601) angegeben und können sowohl als genaues Datum mit dem Attribut @when als auch als genaue Zeitspanne mit den Attributen @from @to oder ungefährer Zeitraum (mit @notBefore @notAfter) definiert werden. Sende- bzw. Empfangsort werden so genau wie möglich angegeben, d. h. bei unvollständigen Angaben im Brief ggf. ergänzt.
+`<abstract>` Beschreibung des Dokuments und seiner Funktion im Korrespondenzkontext 
 ```
  <creation>
-            <persName key="pers.3290">Schönberg, Mathilde</persName>
-            <persName key="pers.3263">Schönberg, Arnold</persName>
+            <persName>>Schönberg, Mathilde</persName>
+            <persName>Schönberg, Arnold</persName>
             <persName>Greissle, Josef Rudolf Georg</persName>
             <persName>Greissle, Theresia Josefa</persName>
             <date notBefore="1921-11-01" notAfter="1921-11-10" cert="high"/>
-            <placeName key="place.9.11">Wien</placeName>
+            <placeName>Wien</placeName>
  </creation>
 ```
-Dokumentenkategorien: Abrechnung, Antrag, Arbeitsbestätigung, Bestimmungen, Brief, Empfangsbestätigung, Erklärung, Geburtsanzeige, Liste, Memorandum, Notiz, Postkarte, Protokoll, Quittung, Rechnung, Rundschreiben, Schrift, Schuldschein, Statut, Telegramm, Trauungsanzeige, Vereinbarung, Vertrag, Vertragsentwurf, Visitenkarte, Übersetzung; falls keine Originalquelle vorhanden ggf. Differenzierung von Kopie oder Entwurf. 
-```
-<textClass>
-   <keywords>
-      <term>Vertrag</term>
-      <term>Entwurf</term>
-   </keywords>
-</textClass>
-```
+Ersetzt die Korrespondenzbeschreibung durch eine Liste aller Erstellung des Dokuments beteiligte relevante Personen und Institutionen
+
 Diese Richtlinien sind lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/).
