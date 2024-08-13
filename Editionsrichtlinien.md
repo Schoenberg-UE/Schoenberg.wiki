@@ -217,7 +217,7 @@ Die mitgeteilte kritische Fassung zielt auf eine originalnahe Wiedergabe des Bri
 
 `<pb n="3" sameAs="#p.1"/>`. Fortsetzung eines auf der verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
 
-Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt; LF: ausgeblendet
+Web: KT: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
 
 `<head>` Überschrift
 
@@ -256,8 +256,7 @@ Web: Eingerückter Paragraph
  
 `<lb break="no"/>` Worttrennung am Zeilenende ohne Trennungsstrich
 
-Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegeben; durch dynamische Seitengestaltung und variable Seitenbreite auf verschiedenen Anzeigegeräten können zusätzliche, nicht editorisch bedingte Zeilenumbrüche entstehen. LF: Zeilenumbrüche und Abtrennungen werden aufgelöst
-
+Web: KT: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegeben; durch dynamische Seitengestaltung und variable Seitenbreite auf verschiedenen Anzeigegeräten können zusätzliche, nicht editorisch bedingte Zeilenumbrüche entstehen
 "list"
 ```
 <list>
@@ -299,7 +298,7 @@ Web: Darstellung gemäß definierter Attribute
 
 `<note place= place="mTop|left|right|mBottom|inline|across" hand="pers.123">` Anmerkungen von Autor:in, Empfänger:in oder anderen zeitgenössischen Bearbeiter:innen; Positionierung an der Textstelle, auf die sich die Anmerkung bezieht. Die Platzierung auf dem Manuskript wird als Attribut codiert. Die häufig entlang dem Seitenrand und daher zum Haupttext um 90 Grad abweichende Schreibrichtung wird nicht erfasst. Ist ein konkreter inhaltlicher Bezug nicht festzustellen, erfolgt die Positionierung am Seitenende. 
 
-Web: Click auf ein Stift-Symbol öffnet ein Pop-up Fenster, welches die Anmerkung samt Positionsangabe enthält. Weiterer Click schließt das Fenster wieder. LF: Anmerkungen von Empfänger oder Unbekannt werden ausgeblendet
+Web: Click auf ein Stift-Symbol öffnet ein Pop-up Fenster, welches die Anmerkung samt Positionsangabe enthält. Weiterer Click schließt das Fenster wieder
 
 `<metamark>1)</metamark>; <metamark/>` Einweisungszeichen bei Anmerkungen; Ziffern werden originalgetreu erfasst, andere Zeichen standardisiert
 
@@ -403,7 +402,7 @@ Web: Text
 
 `<hi rendition="#uda">` strichlierte Unterstreichung 
 
-Web KT: Einfache, doppelte, strichlierte oder gepunktete Unterstreichung, LF: kursiv
+Web KT: Einfache, doppelte, strichlierte oder gepunktete Unterstreichung
 
 `<hi rendition="#o">` Überstrich
 
@@ -411,7 +410,7 @@ Web: Überstrich
 
 `<hi rendition="#g">` gesperrter Text 
 
-Web: gesperrt LF kursiv
+Web: gesperrt 
 
 `<hi rendition="#sup>` hochgestellt
 
@@ -423,11 +422,11 @@ Web: hochgestellt
 
 `<hi rendition="#ll>` Randanstreichungen, die weniger als einen Absatz umfassen; Codierung gemäß originaler Position links, rechts oder beidseitig
 
-Web: KT: Einfache, doppelte/mehrfache Anstreichung laut Codierung LF: kursiv
+Web: KT: Einfache, doppelte/mehrfache Anstreichung laut Codierung 
 
 `<hi rendition="#circle">, <hi rendition="#rectangle">` Textumrahmung rund/eckig
 
-Web: KT: Textumrahmung rund/eckig LF: kursiv
+Web: KT: Textumrahmung rund/eckig 
 
 **Tilgungen und Hinzufügungen**
 
@@ -435,17 +434,17 @@ Web: KT: Textumrahmung rund/eckig LF: kursiv
 
 `<del rendition="#s">` Tilgung durch Streichung; die Art der Durchstreichung wird nicht codiert; Tilgungen gelten ohne zusätzliches Attribut als Änderungen durch den/die Autor:in und können durch das Attribut @hand="#addressee|pers.123|unknown" zeitgenössischen Bearbeitern zugeordnet werden.    
 
-Web: Standardisierte Darstellung der Durchstreichung LF emendierte Fassung
+Web: Standardisierte Darstellung der Durchstreichung 
 
 `<del rendition="#ow">` Tilgung durch Überschreibung 
 
-Web: KT Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; LF emendierte Fassung
+Web: KT Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; 
 
 "Hinzufügungen"
     
 `<add place="superlinear">, <add place="sublinear">, <add place="intralinear">, <add place="right">, <add place="left">, <add place="across">`  Einfügung über der Zeile, unter der Zeile, innerhalb der Zeile, rechts der Zeile, links der Zeile, über den ursprünglichen Text 
 
-Web: Einfügung innerhalb der Zeile, Textkritische Anmerkung durch Hover-Effekt; LF emendierte Fassung
+Web: Einfügung innerhalb der Zeile, Textkritische Anmerkung durch Hover-Effekt
 
 ```
 <subst>
@@ -455,11 +454,11 @@ Web: Einfügung innerhalb der Zeile, Textkritische Anmerkung durch Hover-Effekt;
 ```
 Hinzugefügter Text ersetzt einen gestrichenen
 
-Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; LF emendierte Fassung
+Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster; 
 
 `<metamark function="done" hand="#pers.123">&#10003;|&#9123;|&#9126;</metamark>` Abhaken; meist vom Empfänger/der Empfängerin als erledigt gekennzeichneter Text
 
-Web: KT Darstellung als Abhakung gemäß Vorlage, LF Empfängermarkierungen ausgeblendet
+Web: KT Darstellung als Abhakung gemäß Vorlage
 
 `<metamark function="done" hand="#XXX" spanTo="xyz">Text<anchor type="done" xmi:id="xyz">` Abstreichung mehrzeiliger Textpassagen; Abstreichung von ganzen Briefen oder längeren Textteilen wird in der Anmerkung des Metadatenansicht mitgeteilt 
 
@@ -515,12 +514,12 @@ Web: Anzeige "[...]" und textkritische Anmerkung in durch Hover-Effekt aktiviert
 "Unsichere Lesart"  
 `<unclear reason="illegible" cert="high|low">` Unsichere Lesart, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig
 
-Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF textkritische Auszeichnung durch "[?]"
+Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
 
 "Herausgeber:innenergänzung/ -streichung"
 `<supplied cert="high|low">` Herausgeber:innenergänzungen von fehlenden Wörtern oder Buchstaben, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig;  
 
-Web: [ergänzter Text] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF: emendierte Fassung
+Web: [ergänzter Text] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
 
 ```
 <choice>
@@ -530,7 +529,7 @@ Web: [ergänzter Text] und textkritische Anmerkung in durch Hover-Effekt aktivie
 ```
 Herausgeber:innenkorrektur, erfolgt nur bei sinnstörenden Fehlern, falschen Opuszahlen, Hausnummern und Datumsangaben; unkommentiert übernommen werden in der Regel alte Rechtschreibungen, Grammatikfehler, Austriazismen, falsch geschriebene Fremdwörter, falsche Groß- und Kleinschreibung am Wortbeginn
 
-Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF emendierte Fassung
+Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
 ```
 <choice>
      <sic>hatte</sic>
@@ -539,7 +538,7 @@ Web: KT: Textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfens
 ```
 Herausgeber:innenstreichung; Wort- und Zeichenwiederholungen am Zeilen- bzw. Seitenumbruch werden getilgt
 
-Web: [getilgter Text] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF emendierte Fassung
+Web: [getilgter Text] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
 
 
 Abkürzungen  
@@ -552,7 +551,7 @@ Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-El
 ```
 Auflösung von Abkürzungen, erfolgt nur bei nicht allgemein verständlichen Abkürzungen
 
-Web: Auflösung in durch Hover-Effekt aktiviertem Kommentarfenster LF emendierte Fassung
+Web: Auflösung in durch Hover-Effekt aktiviertem Kommentarfenster
 
 "Normalisierung Instrumente"
 
@@ -574,8 +573,7 @@ Abkürzungen/unterschiedliche Schreibweisen von Instrumentenbezeichnungen werden
 
 Unterführungszeichen; Schönberg verwendet häufig Unterführungszeichen als abgekürzte Schreibweise, welche aufgrund der hierfür wesentlichen räumlichen Positionierung unterhalb des zu wiederholenden Wortes zu Darstellungsproblemen führen können. Die Transkription des Unterführungszeichens wird deshalb durch eine Codierung der substituierten Wörter ergänzt.
 
-Web: Unterführungszeichen und [substituierte Wörter] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster LF emendierte Fassung
-
+Web: Unterführungszeichen und [substituierte Wörter] und textkritische Anmerkung in durch Hover-Effekt aktiviertem Kommentarfenster
 ### Auszeichnung von Textinhalten
 
 Die inhaltliche Erschließung und Kommentierung der Korrespondenz umfasst Daten, Personen, Organisationen, Orte, musikalische Werke und Schriften, Veranstaltungen sowie Verweise und Kommentare.
