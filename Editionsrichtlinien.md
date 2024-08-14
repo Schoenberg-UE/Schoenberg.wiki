@@ -211,13 +211,12 @@ Die mitgeteilte kritische Fassung zielt auf eine originalnahe Wiedergabe des Bri
 
 `<div type="appendix">` Listen, Tabellen und ähnliche Anhänge, die nicht den Status eines eigenen Dokuments im Sekundärkorpus aufweisen
 
-`<div type="envelope">` Briefumschlag
 
 "page beginning"
 
 `<pb n="1" xml:id="p.1"/>` Beginn einer neuen Seite, fortlaufende Seitenzahl und Verweis auf das Digitalisat der jeweiligen Seite; bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Adressstempel und/oder Adressfelder zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. 
 
-`<pb n="3" sameAs="#p.1"/>`. Fortsetzung eines verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
+`<pb n="3" sameAs="#p.1"/>` Fortsetzung eines verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
 
 Web: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
 
@@ -270,8 +269,6 @@ Web: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegebe
 Listen und listenartige Kurzabschnitte; einfache, gelegentlich auch zweifache Untergliederung von Listenpunkten in weitere Listen wird entsprechend codiert. Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, diese werden nicht als Listen aufgefasst.  
 
 Web: Listenpunkte mit einfachem Zeilenabstand
-
-"tables"
 
 ```
 <table rows="5" cols="3">
