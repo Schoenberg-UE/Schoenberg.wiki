@@ -96,9 +96,9 @@ Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Ident
   </witness>
 </listWit>
 ```
-Drucknachweise bereits publizierter Briefe werden durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library) nachgewiesen
+Drucknachweise bereits publizierter Briefe erfolgen durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library)
 
-Web: In der Metadatenansicht erscheint entsprechend der Kurztitel mit Link zur Zotero-Bibliographie.
+Web: In der Metadatenansicht erscheint der bibliographische Kurztitel mit Link zur Zotero-Bibliographie.
 
 * `<profileDesc>` Enthält Korrespondenz-spezifische Metadaten
 
@@ -111,7 +111,7 @@ Web: In der Metadatenansicht erscheint entsprechend der Kurztitel mit Link zur Z
    </correspAction>
    <correspAction type="received">
        <persName key="pers.1538">Hertzka, Emil</persName>
-       <persName key="pers.3067">Rothe, Betti</persName>
+       <persName key="pers.3067">Rothe, Barbara Maria Agnes</persName>
        <orgName key="org.1">Universal-Edition</orgName>
        <placeName key="place.9.11">Wien</placeName>
    </correspAction> […]
@@ -126,13 +126,13 @@ Absender:in Name, Ort und Datum; Empfänger:in Name, Ort und Datum; es werden s�
 
 `<date notBefore="JJJJ-MM-TT" notAfter="JJJJ-MM-TT"/>` ungefährer Zeitraum 
 
-Datierungen erfolgen nach internationalem Standard (ISO 8601); Sende- bzw. Empfangsort werden so genau wie aus dem Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt.
+Datierungen erfolgen nach internationalem Standard (ISO 8601); Sende- bzw. Empfangsort werden so genau wie aus dem Brief selbst ersichtlich angegeben, jedoch nicht durch recherchierte Aufenthaltsorte ergänzt
 
-Web: Darstellung in der Metadatenansicht entsprechend.
+Web: Darstellung in der Metadatenansicht entsprechend
 
 `<note>Rückseite: Entwurf zu <ref target="letter.23855">Arnold Schönberg an F. M. Geidel, 6. Juni 1914</ref></note>`
 
-Anmerkungen zum Brief; Angaben zu erschlossenen Datierungen, Beilagen, Umschlägen, in der Quelle enthaltenen Entwürfen oder angeklebten Antwortbriefen, textkritische Befunde längere Passagen betreffend (z. B. Durchstreichung des gesamten Brieftextes) 
+Anmerkungen zum Brief; Angaben zu erschlossenen Datierungen, Beilagen, Umschlägen, in der Quelle enthaltenen Entwürfen oder angeklebten Antwortbriefen, längere Passagen betreffende textkritische Befunde (z. B. Durchstreichung des gesamten Brieftextes) 
 
 Web: Darstellung als Text in der Metadatenansicht
 
@@ -145,7 +145,7 @@ Web: Darstellung als Text in der Metadatenansicht
 ```
 Korrespondenzkontext; weist Bezugnahmen im Sinne der Beantwortung von vorangegangenen Schreiben bzw. durch nachfolgende aus
 
-Web: In der Metadatenansicht erscheinen Briefe mit vollständigem Titel als "Antwort auf" bzw. "Beantwortet durch" angezeigt und können per link aufgerufen werden
+Web: In der Metadatenansicht erscheinen Briefe mit vollständigem Titel als "Antwort auf" bzw. "Beantwortet durch" und können per link aufgerufen werden
 
 ```
 <textClass>
@@ -155,15 +155,15 @@ Web: In der Metadatenansicht erscheinen Briefe mit vollständigem Titel als "Ant
    </keywords>
 </textClass>
 ```
-Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte etc.; falls keine Originalquelle vorhanden ist, wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen wird das Schriftstück nach Sendung als Original aufgefasst. 
+Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte etc.; falls keine Originalquelle vorhanden ist, wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen gilt das Schriftstück nach Sendung als Original 
 
 Web: Darstellung als Text in der Metadatenansicht
  
 * `<revisionDesc>
-     <change when="2021-09-07" who="PK">Datum korrigiert</change>
+     <change when="2024-09-13" who="PK">Datum korrigiert</change>
  </revisionDesc>`
 
-Dokumentation von nach Veröffentlichung von den Herausgeber:innen vorgenommene Änderungen und Korrekturen 
+Dokumentation von nach Veröffentlichung von den Editor:innen vorgenommene Änderungen und Korrekturen 
 
 ### Digitalisate
 *  
@@ -175,18 +175,18 @@ Dokumentation von nach Veröffentlichung von den Herausgeber:innen vorgenommene 
                  xml:id="manifest.6538_po"/>
 </facsimile>
 ```
-Die Einbindung von Digitalisaten; die Digitalisate werden aus dem Repositorium des Arnold Schönberg Centers, in einzelnen Fällen auch anderer bestandshaltender Institutionen abgerufen. Die Systematik der zu Konvoluten zusammengefassten Scans kann – insbesondere bei angeklebten Briefen und ähnlichen Sonderfällen – von der Systematik der Briefedition abweichen. Vakatseiten werden nicht berücksichtigt. 
+Einbindung von Digitalisaten; die Digitalisate werden aus dem Repositorium des Arnold Schönberg Center, in einzelnen Fällen auch anderer bestandshaltender Institutionen abgerufen. Die Systematik der zu Konvoluten zusammengefassten Scans kann – insbesondere bei angeklebten Briefen und ähnlichen Sonderfällen – von der Systematik der Briefedition abweichen. Vakatseiten werden nicht berücksichtigt. 
 
 Web: Synoptische Ansicht von Digitalisat und Transkription
 
 ### Textübertragung, Codierung und Textdarstellung
 
-Die Transkription der edierten Quellen basiert generell auf digitalen Faksimiles, in unsicheren Fällen wurden die Originale eingesehen
+Die Transkription der edierten Quellen basiert prinzipiell auf digitalen Faksimiles, in unsicheren Fällen wurden die Originale eingesehen
  
 Die Transkription umfasst:  
 * das Manuskript bzw. Typoskript der Verfasser:innen, Telegrammnachricht inkl. Sonderzeichen
 * Korrekturen und Annotationen von Verfasser:in, Empfänger:in sowie in die Korrespondenz involvierten Dritten  
-* Vordrucke von Briefköpfen und korrespondenzspezifischen Formularen sowie Stempel beim ersten Auftreten in der Quelle
+* Vordrucke von Briefköpfen und korrespondenzspezifischen Formularen sowie Stempel/Vordrucke beim ersten Auftreten in der Quelle
 * Bildunterschriften auf Ansichtskarten
 
 Nicht berücksichtigt werden:  
@@ -215,9 +215,9 @@ Die mitgeteilte kritische Fassung zielt auf eine originalnahe Wiedergabe des Bri
 
 "page beginning"
 
-`<pb n="1" xml:id="p.1"/>` Beginn einer neuen Seite, fortlaufende Seitenzahl; Verweis auf das Digitalisat der jeweiligen Seite; Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Stempel und Adressfeld zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. 
+`<pb n="1" xml:id="p.1"/>` Beginn einer neuen Seite, fortlaufende Seitenzahl und Verweis auf das Digitalisat der jeweiligen Seite; Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Adressstempel und/oder Adressfelder zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. 
 
-`<pb n="3" sameAs="#p.1"/>`. Fortsetzung eines auf der verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
+`<pb n="3" sameAs="#p.1"/>`. Fortsetzung eines verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
 
 Web: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
 
@@ -225,7 +225,7 @@ Web: Seitenumbrüche werden durch horizontale hellgraue Linien angezeigt
 
 "paragraph"
 
-`<p/>` Absatz; Paragraphen erscheinen in der Korrespondenz unterschiedlich, meist durch verschieden große Einzüge von wenigen Zeichen bis zu einer halben Zeile oder durch Abstände zwischen den Absätzen gekennzeichnet.
+`<p/>` Absatz; Paragraphen erscheinen in der Korrespondenz unterschiedlich, meist durch verschieden große Einzüge von wenigen Zeichen bis zu einer halben Zeile oder durch Abstände zwischen den Absätzen gekennzeichnet
 
 Web: Abstand zum vorhergehenden/nachfolgenden Absatz, ohne Einzug 
 
@@ -330,7 +330,7 @@ Web: Beschreibung durch Bildunterschrift (z. B. Ansichtskarten) oder editorisch 
      <lb/>bank. Wien. Postsparkassen Konto: 57557.
 </stamp>
 ``` 
-Adressstempel und Briefköpfe; projektspezifische Erweiterung des TEI-Stamp-Elements. Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adressbestandteile und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. jeder Stempel und Briefkopf erhält einen Identifier und einen Eintrag in einem Stempelregister ( siehe dort) und wird als solcher im jeweiligen Brief-Dokument codiert wird. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Codierung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes "segment" kenntlich gemacht
+Adressstempel und Briefköpfe; projektspezifische Erweiterung des TEI-Stamp-Elements. Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adressbestandteile und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. jeder Stempel und Briefkopf erhält einen Identifier und einen Eintrag in einem Stempelregister ( siehe dort) und wird als solcher im jeweiligen Brief-Dokument codiert. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Codierung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes "segment" kenntlich gemacht
 
 Web: Textblöcke werden linksbündig und untereinander gereiht. Der gesamte Stempel-/Vordruck-Block wird per Hover-Effekt mit einem Hintergrund hinterlegt, eingefügte Textteile bleiben hiervon ausgespart
 
@@ -353,7 +353,7 @@ Web: Text, Positionierung in Annäherung an originalen Fundort
         Halensee, <date when="1905-06-15">15.VI.05</date>
 </dateline>
 ```
-Datumszeile/Datum; Das Datum wird gemäß dem originalen Fundort codiert, die originale Schreibweise wird transkribiert sowie das Datum im Standardformat JJJJ-MM-DD codiert. 
+Datumszeile/Datum; das Datum wird gemäß dem originalen Fundort codiert, die originale Schreibweise wird transkribiert sowie das Datum im Standardformat JJJJ-MM-DD codiert. 
 
 Web: Text, Positionierung in Annäherung an originalen Fundort
 
@@ -378,7 +378,7 @@ Briefschluss mit Grußformel, Unterschrift des Verfassers/der Verfasserin, ggf. 
 
 Web: Text, Positionierung in Annäherung an originalen Fundort
 
-`<closer rendition="#inline">` Briefschluss, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt;  Geht die Grußformel aus einem Satz hervor (z. B. "Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn
+`<closer rendition="#inline">` Briefschluss, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt;  geht die Grußformel aus einem Satz hervor (z. B. "Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn
 
 Web: Text setzt in derselben Zeile unmittelbar fort.
 
@@ -394,7 +394,7 @@ Web: Text
 
 `<hi rendition="#u">` Einfache Unterstreichung; Teilweise unterstrichene Wörter werden in der Transkription als vollständig unterstrichen aufgefasst, es sei denn es ist ein inhaltlicher Sinn der partiellen Hervorhebung erkennbar (etwa bei zusammengesetzten Wörtern, Silbenbetonungen). Unterstreichungen mehrerer Wörter werden originalgetreu als durchgehend oder unterbrochen wiedergegeben. Unterstreichungen von Unterschriften werden nicht codiert.
  
-`<hi rendition="#uu">`  Doppelte und mehrfache Unterstreichung 
+`<hi rendition="#uu">` doppelte und mehrfache Unterstreichung 
 
 `<hi rendition="#ud">` gepunktete Unterstreichung
 
@@ -440,7 +440,7 @@ Web: Standardisierte Darstellung der Durchstreichung und Einfügung innerhalb de
 
 "Hinzufügungen"
     
-`<add place="superlinear">, <add place="sublinear">, <add place="intralinear">, <add place="right">, <add place="left">, <add place="across">`  Einfügung über der Zeile, unter der Zeile, innerhalb der Zeile, rechts der Zeile, links der Zeile, über den ursprünglichen Text 
+`<add place="superlinear">, <add place="sublinear">, <add place="intralinear">, <add place="right">, <add place="left">, <add place="across">` Einfügung über der Zeile, unter der Zeile, innerhalb der Zeile, rechts der Zeile, links der Zeile, über den ursprünglichen Text 
 
 Web: Einfügung innerhalb der Zeile, textkritische Anmerkung in Tooltipp
 ```
@@ -457,7 +457,7 @@ Web: Getilgter Text erscheint durchgestrichen, Einfügung innerhalb der Zeile, t
 
 Web: Darstellung als Abhakung gemäß Vorlage
 
-`<metamark function="done" hand="#XXX" spanTo="xyz">Text<anchor type="done" xmi:id="xyz">` Abstreichung mehrzeiliger Textpassagen; Abstreichung von ganzen Briefen oder längeren Textteilen wird in der Anmerkung des Metadatenansicht mitgeteilt 
+`<metamark function="done" hand="#XXX" spanTo="xyz">Text<anchor type="done" xmi:id="xyz">` Abstreichung mehrzeiliger Textpassagen; die Abstreichung von ganzen Briefen oder längeren Textteilen wird in der Anmerkung des Metadatenansicht mitgeteilt 
 
 Web: Markierter Text per Hover-Effekt mit einem Hintergrund unterlegt
 
@@ -478,23 +478,23 @@ Bei der Bezeichnung von Geldbeträgen (z.B. 1000.--) wird unabhängig von Anzahl
 
 Brüche werden mit Schrägstrich (1/2) wiedergegeben.
 
-Geminationsstriche über m und n werden aufgelöst, Umlaut-Striche bzw. -Punkte über ü, ö und ä werden im Zweifelsfall an den Sprachgebrauch angepasst bzw. ergänzt.
+Geminationsstriche über m und n werden aufgelöst, Umlaut-Striche bzw. -Punkte über ü, ö und ä im Zweifelsfall an den Sprachgebrauch angepasst bzw. ergänzt.
 
 Als Anführungsstiche werden unabhängig von der Erscheinungsform im Original immer deutsche typographische verwendet (`&#8222;` und `&#8220;`).
 
-Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit wird die an anderer Stelle vom Schreiber bevorzugte, sofern eine solche nicht eindeutig feststellbar ist, die orthographisch korrekte Variante verwendet.
+Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit wird die an anderer Stelle vom Schreiber bevorzugte, sofern eine solche nicht eindeutig feststellbar ist, die im Zeitkontext orthographisch korrekte Variante verwendet.
 
-Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe (auch handschriftliche) Korrekturen fehlender Satzzeichen und Zeichenabstände.
+Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe Korrekturen fehlender Satzzeichen und Zeichenabstände.
 
-Ersatzweise in Typoskripten verwendete Zeichen, wie z. B. "l" statt "1" oder "o" statt "0" werden normalisiert.
+Ersatzweise in Typoskripten verwendete Zeichen, wie z. B. "l" statt "1" oder "o" statt "0" werden normalisiert
 
-Eingefügte Formatierungszeichen werden in die jeweilige Formatierung aufgelöst.
+Eingefügte Formatierungszeichen werden in die jeweilige Formatierung aufgelöst
  
 Zeichenabstände werden normiert: handschriftliche Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall und in Typoskripten normiert zu "12.5.1913"; "!" und andere Satzzeichen ohne Abstand zum vorhergehenden Wort; Sonderzeichen, Abkürzungen, Namenskürzel und Symbole mit Abstand ("d. h."),  Abkürzungen ohne Punkt (z. B. PT, UE) werden originalgetreu übernommen, ebenso Abkürzungen für Institutionen, Eigennamen und Länder.
 
-In Manuskripten, die in Kurrentschrift verfasst sind, verwendet Schönberg häufig lateinische Schrift für Eigennamen, Werktitel und Orte. Diese Schriftwechsel werden in der Transkription nicht berücksichtigt.
+In Manuskripten, die in Kurrentschrift verfasst sind, verwendet Schönberg häufig lateinische Schrift für Eigennamen, Werktitel und Orte. Diese Schriftwechsel finden in der Transkription keine Berücksichtigung
 
-Punkte oder Striche, die gelegentlich in Tabellen die räumliche Zuordnung klären sollen, werden nicht transkribiert. 
+Punkte oder Striche, die gelegentlich in Tabellen die räumliche Zuordnung klären sollen, werden nicht transkribiert 
 
 **Textauszeichnungen**
 
@@ -539,7 +539,7 @@ Web: [getilgter Text] und textkritische Anmerkung in Tooltipp
 
 
 Abkürzungen  
-Nicht allgemein verständliche Abkürzungen werden innerhalb eines `<choice>`-Elements als "abbreviation" codiert, die Auflösung als "expansion". In der Transkription wird die originale Schreibweise angezeigt, die Auflösung erscheint als textkritische Anmerkung.
+
 ```
 <choice>
      <abbr>à. C.</abbr>
@@ -590,7 +590,7 @@ Sämtliche in der Korrespondenz direkt und indirekt genannte Personen, Organisat
 
 `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`, Ort; bei Adressen wird nicht jeder Adressbestandteil codiert, sondern die jeweils kleinste genannte Einheit
 
-`<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>` Musikalisches Werk; Bei umgangssprachlicher Werktitelei ("Dmoll Quartett") umfasst das Element den gesamten Ausdruck. Bei Werken, die in mehreren Fassungen/Bearbeitungen vorliegen, umfasst die Codierung nur den Titel `<bibl sameAs="werke.16">Gurrelieder</bibl>`-Klavierauszug. Indirekte Nennung (z. B. "das Sextett") wird lediglich beim ersten Auftreten ausgezeichnet.
+`<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>` Musikalisches Werk; Bei umgangssprachlicher Werktitelei ("Dmoll Quartett") umfasst das Element den gesamten Ausdruck. Bei Werken, die in mehreren Fassungen/Bearbeitungen vorliegen, umfasst die Codierung nur den Titel `<bibl sameAs="werke.16">Gurrelieder</bibl>`-Klavierauszug. Indirekte Nennung (z. B. "das Sextett") wird lediglich beim ersten Auftreten innerhalb eines Briefes ausgezeichnet.
 
 `<bibl sameAs="schriften.1">Harmonielehre</bibl>` Schrift 
 
@@ -613,10 +613,7 @@ Web: Link zum jeweiligen Brief/Dokument
   </note>
 </seg>
 ```
-Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung auf der Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von Links zu anderen verfügbaren Quellen und Datenbanken genutzt.
-
-Kommentare werden vom Element "arbitrary segment" mit Attribut @type="comment" umfasst, welches zwei Elemente beinhaltet: innerhalb des Elements `<orig>` steht der Text, auf den sich der Kommentar bezieht, ein `<note>`-Element enthält den Kommentarinhalt. 
-
+Kommentare erläutern Sachverhalte, die nicht aus dem Briefwechsel selbst hervorgehen. Thematische Einführung in den Briefwechsel und ausführlichere Themenkommentare sind Bestandteil der Buchausgabe. In der Online-Ausgabe liegt der wesentliche Fokus der Kommentierung auf Kontextualisierung und Vernetzung der Briefe mit anderen Quellen. Hierzu zählen insbesondere jene Quellen, die unmittelbar mit der Geschäftsbeziehung zwischen Schönberg und den Verlagen in Zusammenhang stehen: Zeugen des Druck- und Publikationsprozesses von musikalischen Werken und Schriften, Auflagen und Ausgaben, Drittbriefe von Zeitschriftenherausgebern, Veranstaltern und ausführenden Musikern, Konzertprogramme, Rezensionen etc. Die Formulierung der Kommentare wird daher knapp gehalten und die Möglichkeit der Einbindung von Links zu anderen verfügbaren Quellen und Datenbanken genutzt.
 
 ### Register
 
