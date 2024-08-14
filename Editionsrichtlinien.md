@@ -12,16 +12,16 @@ Briefe und Dokumente existieren häufig in mehreren Überlieferungsformen: in En
 
 Die Edition integriert auch Daten erschlossener Briefe. Als Kriterium für die Erschließung gelten jedenfalls Erwähnungen von gegenwärtig nicht verfügbaren Schreiben (z. B. "Ihr Geschätztes vom"). Erschlossene Briefe werden zudem angelegt, wenn Thematik und Formulierung konkrete Bezugnahme auf eine im verschollenen Gegenbrief getätigte Aussage nahelegen (z. B. "Sie haben ganz recht"). Erwähnte Sendungen von Notenmaterialien, Korrekturfahnen, Büchern und dergleichen sind nicht Teil des Briefwechsels.
 
-### Digitale Methodik allgemein
+### Digitale Methodik
 [Ediarum generell etc. Schema]
 
-Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem Basisformat des [Deutschen Textarchivs (DTA)](https://www.deutschestextarchiv.de/doku/basisformat/), auf Standards der [TEI-Guidelines P5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html) sowie den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Auszeichnungen. Spezifika der gegenständliche Korrespondenz erforderten gelegentlich Adaptionen und Erweiterungen.
+Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem Basisformat des [Deutschen Textarchivs (DTA)](https://www.deutschestextarchiv.de/doku/basisformat/), auf Standards der [TEI-Guidelines P5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html) sowie den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Auszeichnungen. Spezifika der gegenständlichen Korrespondenz erforderten gelegentlich Adaptionen und Erweiterungen.
 
 ### Metadaten
 
-Die im TEI-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, die der Beschreibung der konkreten Quelle dienen.
+Im TEI-Header festgeschriebene Daten enthalten allgemeine Metadaten, die für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, welche der Beschreibung der konkreten Quelle dienen.
 
-*  `<fileDesc>` Beschreibt die elektronische Datei bibliografisch
+*  `<fileDesc>` Header-Segment zur bibliographischen Beschreibung der elektronischen Datei
 
 ```
 <titleStmt>
@@ -29,9 +29,9 @@ Die im TEI-Header festgeschriebenen Daten enthalten allgemeine Metadaten, die f�
 <titleStmt>
 ```
 
-Die Titelzeile des Xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form. Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben; fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt, ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autoren/Empfänger:in im Titel genannt, weitere Personen werden unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig von Verfasser:in die Institution im Titel angegeben.
+Die Titelzeile des Xml-Dokuments enthält Absender:in, Empfänger:in und Schreibdatum in standardisierter Form. Ist das Schreibdatum ganz oder teilweise unbekannt, wird ein erschlossenes Datum angegeben; fehlende oder unsichere Datumsbestandteile werden durch "?" ergänzt, ist kein Datum eruierbar, lautet die Angabe "ohne Datum"; bei substanzieller Mehrfachautorschaft werden bis zu zwei Autor:innen/Empfänger:innen im Titel genannt, weitere Personen unter "et al." zusammengefasst. Bei Firmen und Institutionen wird unabhängig vom/von der Verfasser:in die Institution im Titel angegeben.
 
-Web: Der Titel bildet die Repräsentation des Korrespondenzstücks in der Listenansicht aller Briefe und Überschrift der Detailansicht des Briefs
+Web: Der Titel bildet Überschrift der Detailansicht des Briefs sowie die Repräsentation des Korrespondenzstücks in der Listenansicht aller Briefe 
 
 ```
 <respStmt>
@@ -59,12 +59,12 @@ Namen und Position/Zuständigkeit der Projektmitarbeiter:innen
     </availability>
 </publicationStmt>
 <seriesStmt>
-    <title>The Correspondence between Arnold Schönberg and his Publishers Universal-Edition and Verlag Dreililien. A Critical Hybrid Edition</title>
+    <title>Arnold Schönberg: Briefwechsel mit den Verlagen Universal-Edition und Dreililien</title>
        <editor>Therese Muxeneder</editor>
-       <editor>Katharina Bleier</editor>
+       [...]
 </seriesStmt>
 ```
-Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Projekt- und Publikationstitel
+Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzierung, Publikationstitel
 
 ```
 <msDesc>
@@ -85,7 +85,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 ```
 Überlieferung des Texts: Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen
 
-Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Identifikator referenziert ebendort auf den entsprechenden Eintrag im Arnold Schönberg Center Briefverzeichnis.
+Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Identifikator referenziert ebendort auf den entsprechenden Eintrag im Arnold Schönberg Center Korrespondenzverzeichnis (ASCC).
 
 ```
 <listWit>
