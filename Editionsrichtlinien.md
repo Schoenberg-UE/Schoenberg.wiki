@@ -215,7 +215,7 @@ Die mitgeteilte kritische Fassung zielt auf eine originalnahe Wiedergabe des Bri
 
 "page beginning"
 
-`<pb n="1" xml:id="p.1"/>` Beginn einer neuen Seite, fortlaufende Seitenzahl und Verweis auf das Digitalisat der jeweiligen Seite; Bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Adressstempel und/oder Adressfelder zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. 
+`<pb n="1" xml:id="p.1"/>` Beginn einer neuen Seite, fortlaufende Seitenzahl und Verweis auf das Digitalisat der jeweiligen Seite; bei Postkarten werden unabhängig von der Seiteneinteilung des Originaldokuments Adressstempel und/oder Adressfelder zuerst, danach der Nachrichtentext beginnend mit der Anrede codiert. 
 
 `<pb n="3" sameAs="#p.1"/>`. Fortsetzung eines verso begonnenen Texts auf der recto-Seite (z. B. bei Postkarten)
 
@@ -590,7 +590,7 @@ Sämtliche in der Korrespondenz direkt und indirekt genannte Personen, Organisat
 
 `<placeName key="place.9.11.5.3">Hietzinger Hauptstraße 113</placeName>`, Ort; bei Adressen wird nicht jeder Adressbestandteil codiert, sondern die jeweils kleinste genannte Einheit
 
-`<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>` Musikalisches Werk; Bei umgangssprachlicher Werktitelei ("Dmoll Quartett") umfasst das Element den gesamten Ausdruck. Bei Werken, die in mehreren Fassungen/Bearbeitungen vorliegen, umfasst die Codierung nur den Titel `<bibl sameAs="werke.16">Gurrelieder</bibl>`-Klavierauszug. Indirekte Nennung (z. B. "das Sextett") wird lediglich beim ersten Auftreten innerhalb eines Briefes ausgezeichnet.
+`<bibl sameAs="werke.9">Drei Klavierstücke op. 11</bibl>` Musikalisches Werk; bei umgangssprachlicher Werktitelei ("Dmoll Quartett") umfasst das Element den gesamten Ausdruck. Bei Werken, die in mehreren Fassungen/Bearbeitungen vorliegen, umfasst die Codierung nur den Titel `<bibl sameAs="werke.16">Gurrelieder</bibl>`-Klavierauszug. Indirekte Nennung (z. B. "das Sextett") wird lediglich beim ersten Auftreten innerhalb eines Briefes ausgezeichnet.
 
 `<bibl sameAs="schriften.1">Harmonielehre</bibl>` Schrift 
 
