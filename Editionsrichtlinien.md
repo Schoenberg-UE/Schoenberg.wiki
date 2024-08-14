@@ -285,7 +285,7 @@ Web: Tabellarische Textanordnung ohne Rahmung
 
 "segment"
 
-`<seg>` Segment; Textteil, dessen Eigenschaften sich von seiner übergeordneten Struktur (z.B. Absatz) unterscheiden
+`<seg/>` Segment; Textteil, dessen Eigenschaften sich von seiner übergeordneten Struktur (z.B. Absatz) unterscheiden
 
 Web: Darstellung gemäß definierter Attribute
 
