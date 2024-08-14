@@ -21,7 +21,7 @@ Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem B
 
 Im TEI-Header festgeschriebene Daten enthalten allgemeine Metadaten, die für alle Briefe und Dokumente weitgehend gleich lauten, sowie Korrespondenz-spezifische Metadaten, welche der Beschreibung der konkreten Quelle dienen.
 
-*  `<fileDesc>` Header-Segment zur bibliographischen Beschreibung der elektronischen Datei
+`<fileDesc>` Header-Segment zur bibliographischen Beschreibung der elektronischen Datei
 
 ```
 <titleStmt>
@@ -85,7 +85,7 @@ Informationen zur Gesamtpublikation: Projektträgerorganisationen, Ort, Lizenzie
 ```
 Überlieferung des Texts: Bestandshaltende Institution der edierten Quelle und Signatur laut Briefverzeichnis des Arnold Schönberg Center (ASCC = Arnold Schönberg Center Correspondence); die ASCC-Signatur wird als Identifikator in die digitale Edition übernommen
 
-Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Identifikator referenziert ebendort auf den entsprechenden Eintrag im Arnold Schönberg Center Korrespondenzverzeichnis (ASCC).
+Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Identifikator referenziert ebendort auf den entsprechenden Eintrag im Arnold Schönberg Center Korrespondenzverzeichnis (ASCC)
 
 ```
 <listWit>
@@ -98,9 +98,9 @@ Web: Der Quellenstandort wird in der Metadatenansicht mitgeteilt, der ASCC-Ident
 ```
 Drucknachweise bereits publizierter Briefe erfolgen durch Kurztitel und Referenzierung auf die [Zotero-Projektbibliographie](https://www.zotero.org/groups/4528359/schoenberg-ue/items/JTE8H4E2/library)
 
-Web: In der Metadatenansicht erscheint der bibliographische Kurztitel mit Link zur Zotero-Bibliographie.
+Web: In der Metadatenansicht erscheint der bibliographische Kurztitel mit Link zur Zotero-Bibliographie
 
-* `<profileDesc>` Enthält Korrespondenz-spezifische Metadaten
+`<profileDesc>` Enthält Korrespondenz-spezifische Metadaten
 
 ```
 <correspDesc>
@@ -159,14 +159,14 @@ Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrie
 
 Web: Darstellung als Text in der Metadatenansicht
  
-* `<revisionDesc>
+`<revisionDesc>
      <change when="2024-09-13" who="PK">Datum korrigiert</change>
  </revisionDesc>`
 
 Dokumentation von nach Veröffentlichung von den Editor:innen vorgenommene Änderungen und Korrekturen 
 
 ### Digitalisate
-*  
+  
 ```
 <facsimile>
         <graphic url="https://archive.schoenberg.at/manifest/letters/6538_po.json"
@@ -294,7 +294,7 @@ Web: Darstellung gemäß definierter Attribute
 
 "Anmerkungen"
 
-`<note place= place="mTop|left|right|mBottom|inline|across" hand="pers.123">` Anmerkungen von Autor:in, Empfänger:in oder anderen zeitgenössischen Bearbeiter:innen; Positionierung an der Textstelle, auf die sich die Anmerkung bezieht. Die Platzierung auf dem Manuskript wird als Attribut codiert. Die häufig entlang dem Seitenrand und daher zum Haupttext um 90 Grad abweichende Schreibrichtung wird nicht erfasst. Ist ein konkreter inhaltlicher Bezug nicht festzustellen, erfolgt die Positionierung am Seitenende. 
+`<note place= place="mTop|left|right|mBottom|inline|across" hand="pers.123">` Anmerkungen von Autor:in, Empfänger:in oder anderen zeitgenössischen Bearbeiter:innen; Positionierung an der Textstelle, auf die sich die Anmerkung bezieht. Die Platzierung auf dem Manuskript wird als Attribut codiert. Die häufig entlang dem Seitenrand und daher zum Haupttext um 90 Grad abweichende Schreibrichtung wird nicht erfasst. Ist ein konkreter inhaltlicher Bezug nicht festzustellen, erfolgt die Positionierung am Seitenende 
 
 Web: Click auf ein Stift-Symbol öffnet ein Pop-up Fenster, welches die Anmerkung samt Positionsangabe enthält. Weiterer Click schließt das Fenster wieder
 
@@ -330,7 +330,7 @@ Web: Beschreibung durch Bildunterschrift (z. B. Ansichtskarten) oder editorisch 
      <lb/>bank. Wien. Postsparkassen Konto: 57557.
 </stamp>
 ``` 
-Adressstempel und Briefköpfe; projektspezifische Erweiterung des TEI-Stamp-Elements. Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adressbestandteile und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. jeder Stempel und Briefkopf erhält einen Identifier und einen Eintrag in einem Stempelregister ( siehe dort) und wird als solcher im jeweiligen Brief-Dokument codiert. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Codierung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes "segment" kenntlich gemacht
+Adressstempel und Briefköpfe; projektspezifische Erweiterung des TEI-Stamp-Elements. Ein für die Geschäftskorrespondenz typischer Bestandteil der Textstruktur sind vorgedruckte Briefköpfe, die Adressinformationen sowie die Corporate Identity des Unternehmens darstellen. Ihre Anordnung der Adressbestandteile und aufwändige graphische Gestaltung als strukturelle Einheit bedingen Kompromisse zwischen der Codierung semantischer und typografischer Zuordnung. Ähnlich – wenngleich weniger komplex – stellt sich die Situation bei Adressstempeln dar. In der vorliegenden Edition wird das Hauptaugenmerk auf die Identität in der Gesamtheit gelegt, d. h. jeder Stempel und Briefkopf erhält einen Identifier und einen Eintrag in einem Stempelregister ( siehe dort) und wird als solcher im jeweiligen Brief-Dokument codiert. Damit wird die eindeutige Zuordenbarkeit, die für die Datierung relevant sein kann, gewahrt. Das graphische Erscheinungsbild erschließt sich über das Digitalisat, somit auf eine graphisch originalgetreue Codierung verzichtet wird. Ergänzte Angaben (z. B. Schreibdatum) werden durch ein der Schreiberhand zugordnetes "segment" kenntlich gemacht.
 
 Web: Textblöcke werden linksbündig und untereinander gereiht. Der gesamte Stempel-/Vordruck-Block wird per Hover-Effekt mit einem Hintergrund hinterlegt, eingefügte Textteile bleiben hiervon ausgespart
 
@@ -374,13 +374,13 @@ Web: Text, Positionierung in Annäherung an originalen Fundort
   2 Beilagen
 </closer>
 ```
-Briefschluss mit Grußformel, Unterschrift des Verfassers/der Verfasserin, ggf. Stempel/Vordruck, Datumszeile, Beilagenvermerk.
+Briefschluss mit Grußformel, Unterschrift des Verfassers/der Verfasserin, ggf. Stempel/Vordruck, Datumszeile, Beilagenvermerk
 
 Web: Text, Positionierung in Annäherung an originalen Fundort
 
-`<closer rendition="#inline">` Briefschluss, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt;  geht die Grußformel aus einem Satz hervor (z. B. "Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn
+`<closer rendition="#inline">` Briefschluss, welcher ohne Zeilenumbruch und Abstand direkt an das vorherige Textstrukturelement anschließt; geht die Grußformel aus einem Satz hervor (z. B. "Ich bitte Sie um eine baldige Antwort und grüße [...]"), beginnt der "Closer" mit Satzbeginn
 
-Web: Text setzt in derselben Zeile unmittelbar fort.
+Web: Text setzt in derselben Zeile unmittelbar fort
 
 "Postskriptum"
 
