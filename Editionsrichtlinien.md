@@ -155,7 +155,7 @@ Web: In der Metadatenansicht erscheinen Briefe mit vollständigem Titel als "Ant
    </keywords>
 </textClass>
 ```
-Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte etc.; falls keine Originalquelle vorhanden ist, wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen gilt das Schriftstück nach Sendung als Original 
+Kategorisierung des Korrespondenzstücks als Brief, Telegramm, Karte, Kartenbrief, Ansichtskarte, Postkarte, Visitenkarte etc.; falls keine Originalquelle vorhanden ist, wird eine Differenzierung von Kopie oder Entwurf ergänzt. Bei Telegrammen gilt das Schriftstück nach Sendung als Original. 
 
 Web: Darstellung als Text in der Metadatenansicht
  
@@ -267,9 +267,9 @@ Web: Zeilenfall und ggf. Art der Worttrennung werden originalgetreu wiedergegebe
     <item>III. Pierrot lunaire.</item>
 </list>
 ```
-Listen und listenartige Kurzabschnitte; einfache, gelegentlich auch zweifache Untergliederung von Listenpunkten in weitere Listen wird entsprechend codiert. Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, diese werden nicht als Listen aufgefasst  
+Listen und listenartige Kurzabschnitte; einfache, gelegentlich auch zweifache Untergliederung von Listenpunkten in weitere Listen wird entsprechend codiert. Schönberg nummeriert häufig während des Schreibens oder auch nachträglich Paragraphen und größere, inhaltlich zusammengehörige Abschnitte, diese werden nicht als Listen aufgefasst.  
 
-Web: Listenpunkte erscheinen eingerückt ???
+Web: Listenpunkte mit einfachem Zeilenabstand
 
 "tables"
 
@@ -294,7 +294,7 @@ Web: Darstellung gemäß definierter Attribute
 
 "Anmerkungen"
 
-`<note place= place="mTop|left|right|mBottom|inline|across" hand="pers.123">` Anmerkungen von Autor:in, Empfänger:in oder anderen zeitgenössischen Bearbeiter:innen; Positionierung an der Textstelle, auf die sich die Anmerkung bezieht. Die Platzierung auf dem Manuskript wird als Attribut codiert. Die häufig entlang dem Seitenrand und daher zum Haupttext um 90 Grad abweichende Schreibrichtung wird nicht erfasst. Ist ein konkreter inhaltlicher Bezug nicht festzustellen, erfolgt die Positionierung am Seitenende 
+`<note place= place="mTop|left|right|mBottom|inline|across" hand="pers.123">` Anmerkungen von Autor:in, Empfänger:in oder anderen zeitgenössischen Bearbeiter:innen; Positionierung an der Textstelle, auf die sich die Anmerkung bezieht. Die Platzierung auf dem Manuskript wird als Attribut codiert. Die häufig entlang dem Seitenrand und daher zum Haupttext um 90 Grad abweichende Schreibrichtung wird nicht erfasst. Ist ein konkreter inhaltlicher Bezug nicht festzustellen, erfolgt die Positionierung am Seitenende. 
 
 Web: Click auf ein Stift-Symbol öffnet ein Pop-up Fenster, welches die Anmerkung samt Positionsangabe enthält. Weiterer Click schließt das Fenster wieder
 
@@ -486,15 +486,15 @@ Groß-Kleinschreibung sowie die Schreibweise von "ß" und "ss": Bei Unsicherheit
 
 Änderungen einzelner Buchstaben werden nur ausgezeichnet, wenn diese Auswirkungen auf Wortbedeutung oder Grammatik haben. Insbesondere bei Typoskripten werden fehlende Zeichenabstände, versehentliche Buchstabenüberschreibungen durch technische Fehler, versehentliche Buchstabendreher und versehentlich hochgestellte Buchstaben usw. stillschweigend korrigiert. Ebenfalls stillschweigend übernommen werden autographe Korrekturen fehlender Satzzeichen und Zeichenabstände.
 
-Ersatzweise in Typoskripten verwendete Zeichen, wie z. B. "l" statt "1" oder "o" statt "0" werden normalisiert
+Ersatzweise in Typoskripten verwendete Zeichen, wie z. B. "l" statt "1" oder "o" statt "0" werden normalisiert.
 
-Eingefügte Formatierungszeichen werden in die jeweilige Formatierung aufgelöst
+Eingefügte Formatierungszeichen werden in die jeweilige Formatierung aufgelöst.
  
 Zeichenabstände werden normiert: handschriftliche Daten werden in originaler Schreibweise wiedergegeben, Abstände nur im Zweifelsfall und in Typoskripten normiert zu "12.5.1913"; "!" und andere Satzzeichen ohne Abstand zum vorhergehenden Wort; Sonderzeichen, Abkürzungen, Namenskürzel und Symbole mit Abstand ("d. h."),  Abkürzungen ohne Punkt (z. B. PT, UE) werden originalgetreu übernommen, ebenso Abkürzungen für Institutionen, Eigennamen und Länder.
 
-In Manuskripten, die in Kurrentschrift verfasst sind, verwendet Schönberg häufig lateinische Schrift für Eigennamen, Werktitel und Orte. Diese Schriftwechsel finden in der Transkription keine Berücksichtigung
+In Manuskripten, die in Kurrentschrift verfasst sind, verwendet Schönberg häufig lateinische Schrift für Eigennamen, Werktitel und Orte. Diese Schriftwechsel finden in der Transkription keine Berücksichtigung.
 
-Punkte oder Striche, die gelegentlich in Tabellen die räumliche Zuordnung klären sollen, werden nicht transkribiert 
+Punkte oder Striche, die gelegentlich in Tabellen die räumliche Zuordnung klären sollen, werden nicht transkribiert. 
 
 **Textauszeichnungen**
 
