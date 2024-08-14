@@ -506,7 +506,11 @@ Web: Anzeige "[...]" und textkritische Anmerkung in Tooltipp
 
 `<del rendition="#s"><gap reason="illegible" quantity="2" unit="char"/></del>` durch Durchstreichung unleserliche Buchstaben/Wörter in angegebener Anzahl
  
- Web: Anzeige "[...]" und textkritische Anmerkung in Tooltipp
+Web: Anzeige "[...]" und textkritische Anmerkung in Tooltipp
+
+`<gap reason="steno"/>` stenographische Textteile (Ergänzung zu einem späteren Zeitpunkt)
+
+Web: Anzeige "[...]" und textkritische Anmerkung in Tooltipp
 
 "Unsichere Lesart"  
 `<unclear reason="illegible" cert="high|low">` Unsichere Lesart, Wahrscheinlichkeit zutreffender Transkription hoch/niedrig
