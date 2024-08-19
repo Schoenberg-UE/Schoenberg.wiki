@@ -583,7 +583,7 @@ Sämtliche in der Korrespondenz direkt und indirekt genannte Personen, Organisat
 
 `<persName key="pers.1538">Hertzka</persName>` namentlich genannte Person
 
-`<rs @type="person" key="p_1538">Direktor</rs>` eindeutig identifizierbare, indirekt genannte Person; nur bei jeweils erster Nennung 
+`<rs @type="person" key="pers.1538">Direktor</rs>` eindeutig identifizierbare, indirekt genannte Person; nur bei jeweils erster Nennung 
 
 `<orgName key="org.178">Verein für musikalische Privataufführungen<orgName>` namentlich genannte Organisation
 
@@ -725,7 +725,7 @@ Das Register musikalischer Werke differenziert prinzipiell zwischen Einträgen f
     <bibl n="1">
         <title ref="[...]">Erwartung</title>
         <date when="1899-08-09"/> 
-        Text: <persName role="text" key="p_842">Richard Dehmel</persName>
+        Text: <persName role="text" key="pers.842">Richard Dehmel</persName>
     </bibl>
     [...]
     <bibl n="4">
