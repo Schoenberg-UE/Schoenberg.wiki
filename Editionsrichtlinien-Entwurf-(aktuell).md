@@ -589,11 +589,11 @@ wir hatten mal den Fall dass hinter den Interpreten noch das jeweils gemeinte we
 ### Material
 
 Bsp:
-Arnold Schönberg, Pelleas und Melisande op. 5 [wenn nicht aus Kontext zu erschliessen], Erstdruck der Partitur, 1. Ausgabe (GA B 20, Quelle Ea). Erscheinungsdatum Restauflage: 4. Oktober 1910.
+Arnold Schönberg, Pelleas und Melisande op. 5 [wenn nicht aus Kontext zu erschliessen], Erstdruck der Partitur, 1. Ausgabe (ASGA B 20, Quelle Ea). Erscheinungsdatum Restauflage: 4. Oktober 1910.
 
 "Nachgewiesene Quellen:
-Partiturreinschrift, autograph ([GA B 10, Quelle C](https://archive2.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=571&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke))
-Partiturabschrift, möglicherweise autograph; zugleich Autographiervorlage für den Erstdruck, verschollen ([GA B 10, Quelle G*](https://archive2.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=575&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke)).
+Partiturreinschrift, autograph ([ASGA B 10, Quelle C](https://archive2.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=571&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke))
+Partiturabschrift, möglicherweise autograph; zugleich Autographiervorlage für den Erstdruck, verschollen ([ASGA B 10, Quelle G*](https://archive2.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=575&werke_id=223&id_gatt=&id_untergatt=&herkunft=allewerke)).
 Weitere Quellen:
 Partiturabschrift (nicht in GA, unsicher)
 Partiturabschrift (nicht in GA, unsicher)"
@@ -602,7 +602,7 @@ Partiturabschrift (nicht in GA, unsicher)"
     <orig>Partitur</orig>
     <note xml:id="nnly_qsv_3tb">Erstdruck der Partitur, 1. Ausgabe (
         <ref target="http://archive.schoenberg.at/compositions/quellen_einzelansicht.php?id_quelle=1150&amp;werke_id=404&amp;id_gatt=&amp;id_untergatt=&amp;herkunft=allewerke">
-            GA B 20, Quelle Ea</ref>). Erscheinungsdatum Restauflage: 4. Oktober 1910 (Buchon 2015, S. ##).
+            ASGA B 20, Quelle Ea</ref>). Erscheinungsdatum Restauflage: 4. Oktober 1910 (Buchon 2015, S. ##).
     </note>
 </seg>
 `
@@ -610,7 +610,7 @@ Partiturabschrift (nicht in GA, unsicher)"
 * NB: Die GA-Quellenangabe in Klammern für eine Schönberg-Quelle bekommt keinen eigenen Zotero-link, sondern gehört semantisch quasi zum Name der Quelle.
 
 `
-Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (GA B 18/2, Quelle C).
+Arnold Schönberg, Vier Stücke für gemischten Chor op. 27: Unentrinnbar op. 27/1, Reinschrift. Stichvorlage für den Originaldruck (ASGA B 18/2, Quelle C).
 `
 * Fotos:
 `Portrait, aufgenommen von Man Ray, 1927 (<ref target=“http://archive.schoenberg.at/resources/pages/view.php?search=man+ray&k=&modal=&display=thumbs&order_by=relevance&offset=0&per_page=48&archive=0&sort=DESC&restypes=&recentdaylimit=&foredit=&noreload=true&access=&ref=2862“>ASCI 2862</ref>).`
