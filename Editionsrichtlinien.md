@@ -24,8 +24,7 @@ Im TEI-Header festgeschriebene Daten enthalten allgemeine Metadaten, die für al
 `<fileDesc>` Header-Segment zur bibliographischen Beschreibung der elektronischen Datei
 
 ```
-<titleStmt>
-   <title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title>
+<titleStmt><title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title>
 <titleStmt>
 ```
 
