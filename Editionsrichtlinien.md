@@ -1,4 +1,4 @@
-Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Die vorliegende [Website](Schoenberg-ue.at) repräsentiert den digitalen Part der hybrid konzipierten Edition. Dieser erfüllt die Funktion der vollständigen Verfügbarmachung der edierten Korrespondenz sowie der mehrdimensionalen Vernetzung mit internen und kommentarrelevanten Quellen. 
+Die Editionsrichtlinien erläutern editorische Prinzipien der historisch-kritischen Ausgabe der Korrespondenz Arnold Schönbergs mit den Verlagen Universal-Edition und Dreililien aus den Jahren 1902 bis 1951. Die vorliegende [Website](www.schoenberg-ue.at) repräsentiert den digitalen Part der hybrid konzipierten Edition. Dieser erfüllt die Funktion der vollständigen Verfügbarmachung der edierten Korrespondenz sowie der mehrdimensionalen Vernetzung mit internen und kommentarrelevanten Quellen. 
 
 ### Edierte Textsorten
  
