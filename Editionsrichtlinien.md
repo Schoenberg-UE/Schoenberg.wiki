@@ -13,7 +13,6 @@ Briefe und Dokumente existieren häufig in mehreren Überlieferungsformen: in En
 Die Edition integriert auch Daten erschlossener Briefe. Als Kriterium für die Erschließung gelten jedenfalls Erwähnungen von gegenwärtig nicht verfügbaren Schreiben (z. B. "Ihr Geschätztes vom"). Erschlossene Briefe werden zudem angelegt, wenn Thematik und Formulierung konkrete Bezugnahme auf eine im verschollenen Gegenbrief getätigte Aussage nahelegen (z. B. "Sie haben ganz recht"). Erwähnte Sendungen von Notenmaterialien, Korrekturfahnen, Büchern und dergleichen sind nicht Teil des Briefwechsels.
 
 ### Digitale Methodik
-[Ediarum generell etc. Schema]
 
 Die Codierung von Metadaten, Texten, Kommentaren und Registern basiert auf dem Basisformat des [Deutschen Textarchivs (DTA)](https://www.deutschestextarchiv.de/doku/basisformat/), auf Standards der [TEI-Guidelines P5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html) sowie den im [ediarum.BASE.manual](https://www.ediarum.org/docs/ediarum.BASE.manual/) aufgeführten TEI-konformen Auszeichnungen. Spezifika der gegenständlichen Korrespondenz erforderten gelegentlich Adaptionen und Erweiterungen.
 
