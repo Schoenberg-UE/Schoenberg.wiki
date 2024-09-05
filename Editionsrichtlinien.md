@@ -812,4 +812,12 @@ Ersetzt die Korrespondenzbeschreibung durch eine Liste aller an der Erstellung d
 
 Web: Listenansicht und Detailansicht von Metadaten und Faksimile
 
+### Abkürzungen
+ASC	Arnold Schönberg Center Privatstiftung, Wien
+ASCC	Arnold Schönberg Center Correspondence Database
+ASCI	Arnold Schönberg Center Image Archive
+ASSV	Arnold Schönberg Schriftenverzeichnis ([Bungardt et al. 2011](https://www.zotero.org/groups/4528359/schoenberg-ue/items/XYWAN8II/item-list))
+ASW	Arnold Schönberg Werkverzeichnis ([Melkert 2023](https://www.zotero.org/groups/4528359/schoenberg-ue/search/melkert/titleCreatorYear/items/UCF6QZEI/item-list))
+ASGA	Arnold Schönberg Gesamtausgabe (https://www.schoenberg-gesamtausgabe.de/informationen.html)
+
 Diese Richtlinien sind lizenziert unter [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/).
